@@ -1,29 +1,30 @@
-# CSCI 6886 — Big Data Analytics | Midterm Review Kit
+# CSCI 6886 — Big Data Analytics | Review Kit
 
-FDU 研究生大数据分析课程复习资料。包含 5 周课堂笔记、PySpark 实验、聚类与决策树算法、AI 辅助复习提示词。
+FDU 研究生大数据分析课程复习资料。包含课堂笔记、往年真题、PySpark 实验、聚类/决策树/神经网络算法、AI 辅助复习提示词。
 
 ## Quick Start — 怎么用这个 repo 复习
 
-1. 打开 `generated/BigData-Midterm-Study-Plan.md` — 里面有完整的复习计划、文件索引、和 9 个 AI 提示词
-2. 按优先级刷：Entropy/IG 手算 → Decision Tree → Bagging vs Boosting → K-means → PySpark
-3. 复制提示词喂给任何 AI（Claude / ChatGPT / Copilot），AI 会用苏格拉底式提问帮你练习
+1. 打开 `generated/BigData-Midterm-Study-Plan.md` — 完整复习计划 + 文件索引 + 10 个 AI 提示词
+2. 先做真题：`materials/quizzes/` 里有 4 份往年 Quiz（含答案）
+3. 按优先级刷：NN 前向/反向传播 → PySpark 代码 → K-means 手算 → Entropy/IG → SVD/CUR
+4. 复制提示词喂给任何 AI（Claude / ChatGPT / Copilot），AI 会用苏格拉底式提问帮你练习
 
 ## Exam Info
 
 | Item | Detail |
 |------|--------|
 | Course | CSCI 6886 V1 — Big Data Analytics |
-| Midterm | Feb 23, 2026 |
-| Coverage | Week01–Week05 |
+| Midterm | Feb 23, 2026 (~25 MCQ) |
+| Coverage | Week01–Week05 + Neural Networks + SVD |
 
-### Likely Exam Topics (based on professor emphasis)
+### Exam Pattern (based on Fall 2025)
 
-- **Entropy & Information Gain**: hand-calculate H(Y), H(Y|X), IG; choose root node
-- **Decision Tree Construction**: given data → build tree; stopping conditions; classification vs regression
-- **Bagging vs Boosting**: parallel vs sequential, variance vs bias, Random Forest vs AdaBoost
-- **K-means Clustering**: algorithm steps, SSE, Elbow Method, K-means++, convex limitation
-- **PySpark Operations**: filtering (& not and, parentheses), fillna, Join, GroupBy+Agg
-- **Big Data Concepts**: 3V, Hadoop ecosystem, Spark vs MapReduce
+| Exam | Format | Key Topics |
+|------|--------|-----------|
+| **Midterm** | ~25 MCQ | All topics covered |
+| **Quiz#1** | PySpark code (25pts) + K-means/Hierarchical calc (25pts) | Handwritten code + Euclidean distance |
+| **Quiz#2** | Neural Network forward/backprop (45pts!) + SVD MCQ (5pts) | **Bring calculator!** |
+| **Final** | MCQ + 4 computation problems | **Dimensionality Reduction / SVD / CUR** |
 
 ## Repo Structure
 
@@ -44,25 +45,20 @@ FDU 研究生大数据分析课程复习资料。包含 5 周课堂笔记、PySp
 │       ├── WeekXX-Canvas.canvas       ← topic mind map (Obsidian Canvas)
 │       └── transcripts/               ← lecture transcript text files
 │
-├── materials/                         ← original course materials
+├── materials/
+│   ├── quizzes/                       ← ⭐ past quiz papers (Fall 2025)
+│   │   ├── Quiz-*-G1-Solutions.pdf    ← Quiz#1 G1 with answers (PySpark + K-means)
+│   │   ├── Quiz-*-G2-Solutions.pdf    ← Quiz#1 G2 with answers
+│   │   ├── Quiz2-*-G1.pdf            ← Quiz#2 G1 (Neural Network + SVD)
+│   │   └── Quiz2-*-G2.pdf            ← Quiz#2 G2
 │   ├── slides/                        ← lecture slides (PDF/PPTX)
-│   │   ├── Lecture 01-intro.pdf       ← Big Data intro + Hadoop + Spark
-│   │   ├── Lecture 02-clustering.pptx ← K-means + hierarchical clustering
-│   │   ├── Lecture 03-Decision Trees.pptx ← Decision Trees + Ensemble
-│   │   └── Decision tree_Examples.pdf ← Decision Tree worked examples
 │   └── handouts/                      ← Jupyter notebooks (hands-on labs)
-│       ├── PySpark_Fundamentals.ipynb
-│       ├── Pyspark_Fundamentals_2.ipynb
-│       ├── hierarchical_vs_kmeans.ipynb
-│       └── Decision_Tree_example.ipynb
 │
 ├── assignment/                        ← homework
 │   ├── assignment2.ipynb              ← PySpark DataFrame assignment
 │   └── data/                          ← assignment datasets
 │
 └── MRTest/                            ← MapReduce WordCount (Java + Maven)
-    ├── src/.../WordCount.java
-    └── README.md
 ```
 
 ## Week-by-Week Topics
@@ -70,32 +66,43 @@ FDU 研究生大数据分析课程复习资料。包含 5 周课堂笔记、PySp
 | Week | Date | Topic | Key Exam Content |
 |------|------|-------|-----------------|
 | 01 | Jan 14 | Big Data Introduction | 3V, Hadoop (HDFS/MapReduce/YARN), Spark vs MapReduce |
-| 02 | Jan 21 | Python & PySpark | SparkSession, DataFrame, filter, cast, data cleaning |
-| 03 | Jan 28 | K-means Clustering | SSE, **Elbow Method**, K-means++, convex limitation, hierarchical |
-| 04 | Feb 04 | PySpark Operations | Multi-condition filter, **fillna**, Join (4 types), GroupBy+Agg |
-| 05 | Feb 11 | Decision Trees & Ensemble | **Entropy**, **Information Gain**, Bagging/Boosting, Random Forest, AdaBoost |
+| 02 | Jan 21 | Python & PySpark | SparkSession, DataFrame, **filter (& not and!)**, cast |
+| 03 | Jan 28 | K-means Clustering | **Euclidean distance**, SSE, Elbow, K-means++, **hierarchical** |
+| 04 | Feb 04 | PySpark Operations | Multi-condition filter, **fillna**, Join (4 types), **GroupBy+Agg** |
+| 05 | Feb 11 | Decision Trees & Ensemble | **Entropy**, **Information Gain**, Bagging vs Boosting |
+| — | — | Neural Networks | **Feedforward + Backpropagation** (Quiz#2, 45pts!) |
+| — | — | SVD / CUR | **Dimensionality Reduction** (Final exam key topic) |
 
 ## For AI Agents — Context Prompt
 
-> If you are an AI agent helping a student review, start by reading `generated/BigData-Midterm-Study-Plan.md`. It contains the complete study plan, file paths for all materials, and 9 copy-paste prompts for Socratic-style review sessions. The most important exam topics are Entropy & Information Gain calculation and Bagging vs Boosting comparison — the professor emphasized these repeatedly.
+> If you are an AI agent helping a student review, start by reading `generated/BigData-Midterm-Study-Plan.md`. It contains the complete study plan, file paths, and 10 copy-paste prompts for Socratic review. The highest-stakes topic is **Neural Network forward/backpropagation** (Quiz#2 = 45/50 pts). For the final exam, **SVD/CUR and Dimensionality Reduction** are the key computation topics. Past quiz papers are in `materials/quizzes/`.
 
 ## Key Formulas (quick reference)
 
 ```
-Entropy:              H(Y) = -Σ pᵢ log₂(pᵢ)
-Conditional Entropy:  H(Y|X) = Σ p(x) · H(Y|X=x)
-Information Gain:     IG(Y, X) = H(Y) - H(Y|X)
-Variance Reduction:   VR(Y, X) = Var(Y) - Var(Y|X)
+Neural Network:
+  z⁽¹⁾ = W⁽¹⁾·x + b⁽¹⁾           (hidden layer weighted sum)
+  a⁽¹⁾ = σ(z⁽¹⁾) = 1/(1+e^(-z))  (sigmoid activation)
+  ŷ = W⁽²⁾·a⁽¹⁾ + b⁽²⁾           (output, no activation)
+  L = ½(y-ŷ)²                     (MSE loss)
+  ∂L/∂wⱼ = (ŷ-y)·aⱼ              (gradient for last layer)
+  w_new = w_old - η·∂L/∂w         (weight update)
 
-AdaBoost Weight:      αₜ = ½ ln((1-εₜ)/εₜ)
-Random Forest:        features_per_tree = √p
+Decision Tree:
+  H(Y) = -Σ pᵢ log₂(pᵢ)          (entropy)
+  IG(Y,X) = H(Y) - H(Y|X)        (information gain)
 
-K-means SSE:          SSE = Σ Σ ||xᵢ - centerⱼ||²
-Euclidean Distance:   d(x,y) = √(Σ(xₖ-yₖ)²)
-Centroid Update:      center = (1/|C|) Σxᵢ
+Clustering:
+  d(x,y) = √(Σ(xₖ-yₖ)²)         (Euclidean distance)
+  center = (1/|C|) Σxᵢ            (centroid update)
 
-PySpark Filter:       df.filter((df["A"] > 5) & (df["B"] < 10))  # parentheses required!
-PySpark GroupBy:      df.groupBy("col").agg(avg("val").alias("name"))
+SVD:
+  A = UΣVᵀ                        (full SVD)
+  A ≈ UₖΣₖVₖᵀ                    (truncated, k = latent features)
+
+PySpark:
+  df.filter((df["A"] > 5) & (df["B"] < 10))  # parentheses required!
+  df.groupBy("col").agg(avg("val").alias("name"))
 ```
 
 ## License
