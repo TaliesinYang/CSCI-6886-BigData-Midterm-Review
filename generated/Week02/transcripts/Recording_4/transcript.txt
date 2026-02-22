@@ -1,0 +1,857 @@
+Now it's done because it's created Spark session on the other hand.
+So the version on Spark here is 4.01.
+So now we have our Spark session.
+It's created.
+We can go and work here.
+So the first thing here is that we need to know how to create our data structure, our table.
+Okay, the type of table we have here is called DataFrame.
+Okay, DataFrame we have here, and also I'm not supposed to be called that for the DataFrame.
+There are a couple of ways to create the DataFrame.
+You can create DataFrame from an array, or you can create your DataFrame from Excel file,
+CSV file, which is the Excel file.
+You need to just upload that one and then load that CSV file into your data frame.
+Okay? Or to your data structure.
+And also maybe you can create your data frame as Pandas data frame and to make that one through Christ Okay so I mentioned three links And I going to go one by one there
+a way to create this data frame. So first
+thing is that how you can create data frame from a list or
+let's say array. Ok, so I have it
+list here. So I call
+call that one as data. Okay, so this is defined by bracket. Okay, so, and then you have in
+parentheses the first record, the second record, the third record, the fourth record,
+the fifth record. And I mentioned that, like the column saying, the first one is the name,
+the second one is age, the third one is occupation, and the last one is the salad. Okay, now I have
+this one. But that's in the format of the list.
+If I print the data off, like just the data itself,
+it going to show me something like this So the first record our first tuffle
+second tuffle,
+and other space.
+Ok?
+So,
+the only thing you need to do is that
+you need to write start
+that creates data frames.
+auto what? auto keystay. And who are you calling me? So, and then, if you do that one, you
+can assign that one to a rival like here, and then you can print here. But if you print
+print the df it doesn't show properly. I say that print here. Okay? So it doesn't show
+the data frame. It just shows the columns. So to do so, what you need to do, rather than
+So, if you want to read it, you need to write df.show.
+So always df shows you what you have in your data function So it shows you the data
+Sometimes you want to show like just some data of this data, right?
+So for example, just two records.
+What you need to do is inside of show, if you like to,
+So this will be only two records.
+Two head rows.
+Okay, or top record.
+You remove that one.
+So, it shows all the
+you know, this file.
+So, let me create one more.
+Here.
+One more record.
+I'm adding one more record.
+I believe we have this file in the
+than the campers.
+So OK.
+So, to show all the problems here, again, I added this one more.
+I'm thinking of the three or whatever you want to do.
+Anyway, okay. So, that's one way to create from the list.
+The second way is you want to create the data frame from a pandas data frame.
+To create that one, first you need to import pandas.
+Import pandas as PD.
+This PD is their allies name.
+If next time you want to use a panda, you don't need to write pandas dot.
+Just say td dot.
+Okay?
+So, and I define a dictionary.
+Okay?
+This is a dictionary.
+I use this dictionary to create my data frame.
+So here rather than like already if you remember we had a list and then we introduced a column Here we can introduce the columns or yeah like the column name here has the key and you have one value
+Okay and the second key, the value. Head key and then value is that here.
+But you need to know that if you have this one is 3, this one is also 3 to match.
+And then after this creation of this dictionary, just say pandas.dataframe
+I know that it should be capital D and capital F, or beta B, and provide the name of the restriction
+A. I call that for the Pandas data.
+Okay, so I can print the Pandas here.
+Okay, if you print Pandas here, let me show you.
+So for now suppose that we just want to create a pandas data dataframe I want to have the spark dataframe
+So, it's easy. Just write spark dot create data frame, like the one is for the list, and inside of the parentheses, add it on this,
+it's the Pandas VN.
+Okay? And then you can show that.
+So, interesting point here is that you can show the Pandas here just by print, but for a high spark data frame,
+We need to write .
+Okay, so
+that's what
+like this one, both of them are
+in a lot of points.
+Like this one is
+just for some
+linebackers
+from the
+pen.
+Any questions?
+Yes.
+What is this?
+1 part H we need to combine one part OK let see what going on If you miss this one something like this right
+So, it's going to be different.
+Otherwise, you need to say, for example, it's nan.
+You need to get nan's word here, or maybe pv.
+I will wake up.
+so you can write something
+But if you click like this, it will be done.
+That's why I mentioned that this slide should be same as this.
+We have three labels.
+We need to have main and not be.
+So let's change this one to the previous value, which was the place.
+OK.
+So sometimes, but this one is for what?
+So manual creation of data, right?
+It could be time consuming sometimes, right?
+like to create your data frame manually.
+Sometimes we have our data in a CSV folder.
+Suppose that you have a feed data, and you already saved that file.
+You generated that CSV file.
+I can feed that one
+directly to our data frame What I need here is something like this So let me do this
+Okay, so,
+we can create a data frame like a,
+let me go over there.
+Let's see that
+I can find the CSV file.
+For example, CSV file.
+OK, CSV file.
+OK, for example, this is fine.
+Oh, this is not really.
+So let's see that.
+Now, I just wanted to go to the next video.
+Now, for now, before working, okay, so I save this data set.
+What I need to do, I need to load this data to our ID, right?
+Because I'm in clock.
+So I can give the exact ad if I write c like c and then the ad It doesn know that what is it So what I need to do I need to first go and find upload
+I'm going to have something here.
+Yeah, all right.
+Okay.
+And then upload.
+And then you can go here.
+and just pull this fly
+and I have this one, right?
+It's called a e. So what I need to do
+is
+you just put it here and
+press button A, and creating new cell
+produce. So what you need to do is
+and copy hat.
+And then if you say that
+spark
+spark spark and here just provide the path for data
+Ok, so the path for data is Topia.
+Topia, copy the path and...
+Ok, so we have to add these two as well, like header is equal to 2 and n.
+I can show you that it goes, you know, like this, two parameters, and two, or set that
+what I knew was going to have one, but for now consider this one, and then I call this
+one as, for example, I s bar T y T f 1, or whatever, like a post-par H 2.
+So, post-tar, let's say here.
+Okay?
+Let's make it true.
+And then,
+A, and then N.
+Okay?
+So, I can show this part.
+Okay?
+So,
+okay,
+I loaded that paper to my data frame and what I can do right now I can work with this paper.
+I can do analysis, find the average of column age, let's see which one is the maximum, which one is the minimum, I don't know.
+So try to filter and so on and so forth that I think is going to work on.
+So you need to try to add.
+So maybe some easy way here is that you can try to add.
+And copy this.
+And copy that.
+And then put right here as that.
+Okay, so just let me show you this.
+What if we don't have this?
+Let me just control it.
+Let me show you the data but you can use the header
+The default value is false.
+If I remove that one, it considers as false.
+That's why it doesn't show fully.
+Okay, so this one is not necessary, but this one is necessary.
+Header equals true.
+Let's make it simple.
+Header equals true.
+So you see that the first person is 1928.
+If I remove this one and run it, I see that one, but it shows one extra, let's say, column.
+Right?
+I don't know that.
+This one should be as the column, but I see it as the value.
+That why that it all please And is there any calls Any questions why like always add either equal any questions i have a question but usually we use the big data framework we will
+use data from the hdfs right from hdfs but you
+only show us like you csv format so how can we use
+data from the DFS.
+Like as I'm working on Google Code Apps,
+that's where I am building the data.
+Yeah.
+Otherwise, I don't need to run, for example, the pie chart.
+And here, I just need to provide the path of your device.
+Yeah.
+So if I want to show that one, I better
+show that one later when I talking about the data OK thank you
+Yeah, and we have the pass.
+Yeah.
+The 100% is in the middle.
+OK?
+So.
+OK.
+This is an example that we have.
+OK, as you see, it shows the whole, like if I want to find
+records here.
+Maybe sometimes what we have, or this is very big.
+Like, suppose that you have millions of records,
+and you want to have a quick view of the data.
+You don't want to load all the data shown here.
+You don't have enough space here.
+OK, now I'm talking about the memory work.
+It's a few months to show it's going to be very big, right?
+So you can see that it's close.
+In that time, we limit that time to talk
+And we can say like in pandas, rather than .show, we have .h.
+Okay, it's doing the same. .h5 is a show me the file.
+Okay.
+So for now, I just ignore this.
+Okay.
+Okay, here there is another example that we have California housing data.
+I think we have this data always, if you check you have this data automatically in your,
+so we have some data sets, like California housing, and so on and so forth, right?
+So you can again, if you have the sample maker, automatically you have that.
+Again, what you need to do is to copy paste the tag here and paste it.
+Okay So this one is going to go hard here And okay
+Let's see how we have.
+Okay, so.
+I'm going to remove this one.
+So, maybe the easy way to load the data is that we don't need to load it manually.
+create a CSV file, right? Outside, create a CSV file.
+Keep the column name, value, and save that one as CSV.
+And then just load this.
+Because in programming, we need to do, okay, what is this dictionary, what is that?
+rather than
+to prevent those complexities
+it is clear to your PSP file
+outside and
+say that for an end-to-end
+if it's Excel file
+I believe it's also possible to
+load from Excel file
+load from Excel file H0 2 I star 3 So we can go from h05 to ice bar
+Okay, so what we need is similar, just you need to make something like this.
+So, save this part, create.format, provide you to accurate Excel file, and then set this
+plan to .
+Okay, so that's why I majorly, we are working with CSV.
+But anyway, if your user is not in the CSV format, you can, or, let's see, make so,
+So again, we can go through the .
+OK, so I have another data set here.
+Just reload the test.
+And OK so this is the data set about housing right So some houses data what is the activity and longitude of that house What is the median age I think these are some information of house prices in the human post code
+Let's suppose that you have a post-salm code, and the central post-salm code has its own latitude and longitude, right?
+You know that for each point, the one that I have here, it has its own latitude and longitude.
+This is for the central post-alcoholic.
+For example, in downtown Vancouver, the post-alcoholic, you take one of those, and the central
+post-alcoholic is here.
+The median age of housing in that post-alcoholic is 27.
+average total number of rooms is 3800
+but it cannot be just for one house
+that's why you see like four of the houses
+but this one is like a big yard
+and total bedrooms and
+some information
+other information like
+population
+and that will start with household, median income, and median house value.
+Okay, the value is equal.
+Okay, so I'm not sure what I did.
+Are you going to see this one?
+It's 0.6, but anyway, that's the data that we want to load.
+And I'll just show the telecode of that one.
+Okay, so I want to know that how many records do I have.
+Okay, so what is that?
+Go to the CSV file and open that one and read how many records I have.
+Okay, it's not a practical rate.
+So after I load the data here to CSV file, I can read the number of rows.
+In Adults we just say dot shape. Here in dot shape it shows number of rows and number of columns.
+But here rather than that one you have the name of data frame df This one shows the number of rows And df
+shows the columns that you have, like the format of this.
+format of this. If you say I want to let off that form, it shows the number of columns.
+That's why if you print df.columns and print let off df.columns, it's going to show you
+how many records and how many columns you have. So, I'm doing the same thing here. So,
+I call this one a DSDSB which treats as something bigger like what we call this one is
+So, I'm going to add it for the other thing, add it for, you know, it will be a something.
+Okay.
+And then...
+Okay So I have 3000 red codes and I have 9 columns
+You have 9 columns in white.
+It makes 6.
+You have 9 columns.
+And 3000.
+You don't load all of them here.
+Don't show that form.
+It shows all the top right here.
+Alright.
+So, you can see only that 3000.
+By this one you can get the image.
+This is where you can get the information.
+You can have both of your data, so you can have access to each of the data.
+Okay?
+So, any questions?
+So far Okay I might just run through this one rather than what it shows me like a parallel
+number of columns, it shows a list of columns, and I say no, I don't want to list of columns,
+I want to link some of this list.
+The link of this list is just the number of columns.
+If you want to see that which columns you have in your data, just write the name of data frame, dot com.
+That's it.
+Let me see that.
+Yeah, maybe I can print the columns itself as we view that columns here.
+Here's the precinct to list the columns names.
+Okay?
+And I have.
+I want to be a chosen precinct.
+I'll put it here, but I'm going to finish it.
+So, this is this.
+I want to finish this thing.
+Let me see how this word here.
+I write this.
+List here housing.
+This doesn't show that properly.
+This doesn't show that.
+Rather than here, it's got columns.
+This here.
+Yeah, it's cool that we still go much, you see that it's not very good at extra-coverable.
+That's not the general thing, it's a CFF file.
+Okay, any questions so far?
+Do we have this CSV file on the campus?
+Seeing your situation or when you say probably Some know what On this CSD5 Yeah on webcam Oh we have that Similarly if you go to Moodle code Similar date You have it
+Yeah, it's like you both can have this.
+But the other one that I loaded is the soundboard.
+Like this one.
+Yeah, this one is just a soundboard, right?
+You can load any.
+Okay, question? Okay, let's move on this again, on this data frame. I want to do what I have done. So, that's the first thing. Later, if you have a data set, the first thing is that you load that data frame, check that's how many records you have, how many columns you have, okay, to get the idea about the data.
+and then you start to working with that data.
+So what we have learned is how to load the data.
+We are going to do some basic data frame operations.
+So we know that here is the show shows the topic course we can provide here we don
+provide, since this is all this way, and here's the columns, just for the, okay.
+We have one more thing, I think we talked about this, or for this part, let's explain
+So I'm going to explain that.
+I'm going to explain this one.
+So this is the first state of the data frame
+that we have, right?
+So OK.
+So what I have, I'm going to explain this one.
+So if we say Df.show, it shows the data frame.
+But if we say that Df.show is defined, let's see what it says.
+So it shows that each color is some statistic.
+For example and those statistics are counts So how many names do I have How many names do I have
+Average of, let's focus on the H, which is the name of the screen.
+So I have six H here in my data.
+I activate this one.
+So you see that we have six values here.
+This one is the average, this one is the standard union, okay, and this one is the minimum and maximum.
+So we see that for A the minimum is 18 and the maximum is 52.
+How many records do I have?
+And what is that range is, okay, so I can do the same thing for other teachers or other
+common learnings, but the occupation of some of the teachers doesn't have, right?
+So this is do not, okay, you can take a mean of occupation, that's extreme.
+So that's why you don't have some that range.
+But mean and max makes sense, because mean and max is sorting based on the
+as people based on their character.
+Right?
+So, what's started in the first, and the last one is then,
+action.
+You know, we have a .
+Okay?
+So, this one is also a very nice function.
+So, I'm going to suggest that I remove the parts.
+I don't want to show you that one.
+This one itself is a data print.
+If you want to see that data print, you need to write .show.
+So, okay, so here . describe,
+So you can try the parentheses, like a 3-8 type of parentheses, and it does show some statistics about this.
+So you can try for the previous one.
+Like, I want to see that rather than...
+This goes about first already so I can add PFS pulsing
+So, for PFS pulsing, I want to describe it to see that average of the system has somewhat
+So, okay.
+So, because the idea of bringing in here are many values,
+which is for all of them, and which is for all of them,
+which is for the information.
+Okay, we have that book.
+Okay, for now, I think we can stop here.
+I ask you to...
+Okay.
+Maybe we can go to the same slide.
+Let see what we have here
+Let's see if we're ready to open up this one.
+Okay, that's the wall.
+It's more.
+Oh, we have all the new numbers, the two values, the how many, all the almonds, etc.
+So, we can use this one.
+Yeah, this one is good.
+Okay, so I'm not sure how I can share, but just go to this side.
+Okay.
+Just Google Sample CSV the first thing You see that from a tool list of information Everyone can see this name
+And then we're going to go to here, and load ct.csp.
+Okay?
+Which one?
+Ct.
+Ct.csp.
+Okay.
+Okay, so when you have this data, what I'm going to do, what you need to do, so...
+Okay, so you will have everything. Let me know that, just load this data with CSP.
+Like the data phrase. Okay, this is a vice part data phrase.
+And let me know the name of the columns. It shows something like this.
+Number of records, number of columns, and this is the number of columns.
+Okay, so load the data, show me table columns, program rows.
+Okay, let me write.
+So, the people at the back, so it's not easy to see.
+So, first step.
+Load, it is dot CSV.
+CSV, it is dot CSV and show first n record this
+columns print show number of rows number of columns and at the end describe stats
+Okay?
+One practice.
+Is there both a team of two people?
+Or just both individuals?
+I just want to find the first one
+This is the sample of CSB file
+And the second is Florida State University
+And the city of CSB
+OK So this is just writing Thank you
+Thank you.
+Okay it clear for everyone Thank you
+Thank you.
+Thank you.
+Thank you.
+下面
+I don know Thank you
+There is noilded
+And it's opening it up
+No, don't work too bad
+You know?
+Okay, super망
+Um
+What are you doing?
+You're here to bring me that
+Jed camera
+YSS
+人
+Practice
+.
+.
+.
+You speed up Novakop and tell them, so quick is it?
+Thank you
+Thank you.
+Just
+Just
+Do you have any emails?
+Okay.
+Hold up.
+And then,
+and sign in.
+Okay, let's do it now.
+Okay, yes?
+No, no, no.
+No, no.
+No, no.
+No, no.
+No, no.
+No, no.
+Okay, yes.
+athead
+oh i think you should insert the
+This is the part that LTE will break I don idea anything It is
+do
+you know
+That the one that actually
+...
+...
+...
+...
+...
+...
+...
+Are you guys getting error for loading that CSV file?
+No.
+No.
+Who's getting the error?
+When you are loading from...
+Did you load that file?
+I don't want to try it.
+Yeah.
+Oh, just here.
+Go here.
+Go here.
+Go here.
+Okay.
+Yeah do that one Who was given it Has your Thank you
+This one, you have this thing, I don't need to take this one.
+Okay?
+You don't need to go.
+Okay?
+You can't take the pass.
+No, no, this is a copycat.
+Copycat.
+Copycat.
+RPEASH
+Ok, now let me check there's a ghost
+P Snow
+So I can't.
+Otherwise, it can.
+Because now you have a big thing here.
+Yeah.
+Yeah.
+Yeah.
+I think you are not sure.
+You are getting a camera thing.
+But.
+Yeah, you can focus on this.
+You can focus on this.
+You can focus on this.
+You can focus on this.
+You can focus on this.
+You can focus on this.
+Thank you
+Thank you.
+I want to do it Thank you
+I don't know how to go.
+Why are you talking about the same thing?
+I'm going to go to the same place.
+I'm going to go to the same place.
+I'm going to go to the same place.
+I'm going to go to the same place.
+You can buy a new song.
+So you can do a bunch of things.
+It's a bunch of things that you can do.
+What do you think?
+How do you do it?
+You have to do it.
+You can do it.
+Do you know what you do?
+Do you know what you do?
+Is there a lot of things in the world I don know I don know I don know I don know the North I don know the North
+Why?
+Why?
+I'm still here.
+I'm still here.
+I'm in a post.
+Wow.
+Wow.
+Oh, yeah.
+Oh.
+Oh.
+Oh, oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Thank you.
+Okay.
+Okay.
+The people who did that, when they work together, right?
+If you have a question, just ask your friends.
+I can't, I can't just go over.
+I haven't got my two.
+Okay.
+So.
+Let's go.
+10 columns and this test.
+What's the average for column?
+What's the average for column?
+Less 10 35 25 35 uh
+30. almost 30 okay 31 okay all right so for this guy it should show the average missing
+Okay, so this data set as an example, alright, so let's continue, and we can get them to
+the same data frame.
+And for now just keep your work, I mean just hold that work, hold on, and continue to see
+So what else do we have?
+So I'm working on the data frame that we have here closing.
+Okay, so I think I'm working on the .
+But it is necessary that sometimes I see that some of you guys work is that if you created a session you didn run that If you don create a session for this part you can run the other code The same is the creation of this session
+Okay? Here. It's necessary.
+Otherwise, loading is not possible.
+Okay, so,
+The other thing that is important and we use a lot that one is the...
+I think it's going to be much better.
+So, I can't do this here.
+I'll say...
+I'll say...
+I'll say...
+Okay, so the information that we want.
+Now I want to...
+So what I going to do most of the time there a a question like that You want to do some get some query on top of our data frame
+Okay.
+We call that one as integer.
+Okay.
+So, for example, I don't know how many records do we have on this data frame?
+100, no, 3,000.
+3,000 records.
+But I don't need all of this.
+Somebody asked me that, okay, can you show me only the houses, which are new ones, right?
+The ones which are under pennies.
+Okay?
+Because I see here, average age is 27, 43, and so on.
+I don't want to see all of this.
+Okay?
+What I can do.
+I want to filter my data frame.
+To what? To the ones that is less than
+the ages, less than, for example, 10, or equal 10.
+Okay? So it's called filtering.
+So, for now, can you press that button to move that?
+Yeah. Okay.
+So what I mean is like this. I have a data frame like here, okay, so our DF underlying
+CSV, and it has some problems. Somebody asked me that, okay, can you show me only the records
+for which this feature is less than 5 or greater than 5 or equal something.
+Okay? So the question can be, like the equation we can use between any of this.
+For equal, we use double equal. Okay? For not equal, we use not equal. Right?
+Or maybe we can add this one.
+These are the comparison operator we have.
+Okay? It could be, depends on the request, we can use the draw.
+So the question here is that can you show me those under the age of under the 10 So what I can do here just I need to simply write the name of the data frame and inside
+of the bracket, okay, so let's start from here, df underline csv, and then again, df
+underline C, Sv dot, Csv dot, let me see that it's dot, or you can bring it to the game like it.
+Yeah, okay.
+Okay, so dot, let's say this column is just H.
+Okay, so dot h, okay?
+So this h is less than or equal 10.
+That's it.
+And I can assign this one So what I mean here is that from here from here CSV I want the record for each column
+A, here we have dot, is less than that.
+Okay?
+And I can't show this one.
+I have two ways. .show, or assign that one as new df or whatever, like just a df, as well as df1, and then df1.show.
+Okay, that's it.
+So, this is very practical.
+Very practical.
+And depends on the question, request we can change this.
+Sometimes, this condition is a combined condition.
+For example I asked that all the houses under 10 years and the total rooms is the greater than I don know greater than 1 Okay
+So, two-one.
+Or, 80 less than 10, and total bedroom is, I don't know, like an equal 100.
+Depends on the question, right?
+So here we have AND, right?
+True, true condition.
+That's the next step that I'm going to show, but let's see how we can run this code.
+So what I'm talking about is loading this, okay, and...
+Okay, so
+So that's when selecting what you're carrying
+and then you want to
+find the dfcse dot
+like this, again dfcse
+dot age is withstand change.
+Ok, and then I call that one as here one.
+And I want to see that, first I want to see that,
+let's show that one.
+Plus the error.
+So attribute age is not, so the name of the column is not age.
+hal Mohr
+hal
+hal
+hal
+hal
+e
+What better the value of is this thing or something That why it over Okay
+Let's see that.
+So, the example.
+Okay.
+And this one, let me see that.
+Okay.
+Probably the c type is something that we can't.
+Okay, so let's move on the population.
+Okay, so I have a population.
+So rather than this, I'm using the population of
+... rather than this, I use the population.
+population
+the name of population is population
+population less than 1000
+ok
+I got the same name
+maybe arrow comes from
+I think it the name We have similar CPUs The cool But let name is not right The name is not right
+The value of 5 to scene cannot be cast to be here.
+That's right.
+Okay.
+No.
+Um, it's not to be used to this.
+It's not to be used to be used to be used to be used to be used to.
+Yeah, I know.
+It's okay.
+Okay, so, let me start the A.
+Because this value for A is the same, that's why I need to raise A.
+So, what's the name for the name?
+I'll say the median.
+Okay, done.
+I'll say median.
+Okay, so the reason is that, like, if I want to show this, this is inside of the penny flux.
+Okay here we are This one shows all the ones for which it less than any Yeah like this one is in the format of a screen that what
+Maybe it didn't show all of them, right?
+We might have some.
+Let's add something like V.
+Yeah, I think it shows all of them.
+Okay.
+Okay, so what I did, that's the same thing because our data is a screen.
+In this condition, I need to put my value to any or whatever inside of it.
+If it's integer, I don't need one.
+If our data types are integer, we don't need to do that wrong.
+Let me see if I can show the data types.
+So, D drives, yeah, here.
+this side
+you see now all of them are string
+Okay, so if you write the name of data for any types, it shows that all of them are string.
+If that was integer, you don't need to put things inside of the question.
+Okay, that's what we were getting here.
+But for now, it's better to check the d type first.
+And I got that one, it's string.
+So I put my condition inside of there.
+Okay, so now I want to see that how many records do I have.
+It just shows that you prints that what?
+I need to print, right?
+Okay I have 654 Okay So and then I can say if one does only five of those
+For example, and all of them ages under 20.
+I have a little bit.
+So you go.
+We call this one as .
+Okay.
+So.
+I'm going to move on.
+Okay, so there is another example here.
+It shows that population gradients is 3000 Again here I going to take quotations Okay so for all of this for example population is
+Okay, population is greater than 3,000, but this one is...
+I think the reason here is that because of these seals, it doesn't show well.
+You know why? Because here, if I want to make it clear, I should add something like this.
+Or otherwise, I need to first come right to integer, not to have decisions.
+See, right here.
+So, we have this much shape.
+So, let's back to this example.
+here.
+OK here we don get the error because yeah if you want this number you just
+Okay, this is one way and the other way is using the filter.
+This method.
+So rather than this, I'm using this similar thing but using the filter.
+if you can.
+OK.
+So let's do it here.
+OK.
+So I'm going to mention how I can use the .
+Okay, so I have the same code, but I'll be basing.
+So I have dfcse, df underline cse, and then I can say enter,
+And inside of the parentheses, as you see, like we just mentioned, similar things, power
+condition.
+Okay?
+So that's exactly the same as this one.
+I call this one as GF2.
+Okay?
+But what's the difference here?
+Here I have inside of the bracket, but here rather than having inside of the bracket, I use
+Pinch it.
+Ok?
+So similar.
+So then I can say that pinch pinch and just throw the polygons And that the same Ok So both of the way is possible This is the right there
+Approach 1, way 1.
+Okay, way 1.
+And this is way 2.
+Okay, we'll take that one.
+So here we have filter keyboard and everything should be inside of the parentheses.
+But this one is inside of the bracket.
+Like majorly this is the standard, okay?
+We have exactly the same thing in Pandas.
+Okay, so in Pandas if you want to filter, we don't use a dot filter.
+We use just one.
+Um?
+I don't know.
+I don't know.
+I don't know.
+Yeah.
+Yeah, this is a good question.
+I don't know.
+I don know But I don know Oh I sorry I know there Oh
+OK.
+OK so is there one saying
+all right you need to make that.
+Even I believe this one
+let's have to create a thousand
+Yeah.
+This one is green So this is Okay Yeah We gonna make it
+Okay.
+And...
+I think
+about
+for example...
+Okay.
+So, the other
+question here is that, what if
+I want to
+male's white conditions.
+Okay?
+So I want to have
+the one house
+median age is less than 20
+and
+other conditions.
+Okay? So in that case
+so these are the operators
+that we're going to use
+it's and
+this is or
+okay and
+like ampersine
+and this one is 4
+so this one is 10
+and this one is 4
+so what I need to do
+I just print
+like 5
+I need to add
+something like
+Suppose that I want to see the records will reach the age of less than 20 and the total
+loss is greater than something.
+And.
+Okay?
+So I'm going to have the same thing, but here I have this one and the second dimension.
+Okay?
+Let me see that I have examples like that.
+So what I mean is like this.
+Let's go here.
+Okay, so.
+Okay.
+So.
+This is the first condition.
+I have to put this side of the campuses and then say, and.
+And this is the second condition So the format is like this And then I want to have second condition like futile room is less than something
+So what I need to do is write the list if cst.totalTones is greater than 1000.
+Okay, and I'll run the .
+Because our data otherwise is better to .
+Okay, so this is the first condition, and this is the second condition.
+Now I can run it.
+Call this one as df3 and df3 and df3.
+Let's see that.
+Okay.
+I will have the number part Let see that as 2000 Okay I changed to 2000
+We see that the number decreased from 654 to 501.
+This is how we can combine our conditions.
+Okay, so exactly the same as before,
+but we can add more conditions.
+Let's put inside of the practices, this one, and this one, and then add second one.
+Okay? Or you can say four.
+So four. Second one.
+Okay?
+But if you have only one condition, this parenthesis is not
+.
+You can have or it's not .
+OK?
+Question OK Let take a break and then we can take a break at work after that
+Thank you.
+Thank you.

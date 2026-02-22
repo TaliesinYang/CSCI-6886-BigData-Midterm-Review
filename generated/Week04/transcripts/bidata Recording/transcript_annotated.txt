@@ -1,0 +1,779 @@
+[00:00:12.750] [UNKNOWN] And then like you load the data to the data frame, right?
+[00:00:30.850] [UNKNOWN] Okay, and what else?
+[00:00:33.909] [UNKNOWN] If you want to add normal condition here, okay?
+[00:00:49.460] [UNKNOWN] Yeah, we want to see, for example, quantity greater than 5 plus price under 15.
+[00:00:59.210] [UNKNOWN] My question is that.
+[00:01:09.049] [UNKNOWN] Suppose you have this query, right?
+[00:01:12.689] [UNKNOWN] And then we want to add another condition to see if there's more.
+[00:01:19.189] [UNKNOWN] That means that we want to quantity greater than 5 and the price is under 15, 5, 0.
+[00:01:33.030] [UNKNOWN] We need column.
+[00:01:58.540] [UNKNOWN] We keep on column before column.
+[00:02:02.299] [UNKNOWN] We want quantity.
+[00:02:03.299] [UNKNOWN] Maybe we can like say here, right?
+[00:02:06.299] [UNKNOWN] Before price.
+[00:02:22.889] [UNKNOWN] You see?
+[00:02:23.889] [UNKNOWN] Like if we have column here, do we need column again here or not?
+[00:02:27.889] [UNKNOWN] I don't know.
+[00:02:37.979] [UNKNOWN] Do we require?
+[00:02:38.979] [UNKNOWN] We might require, right?
+[00:02:43.759] [UNKNOWN] Because you see here column.
+[00:02:45.759] [UNKNOWN] So again, you have column here.
+[00:02:47.789] [UNKNOWN] We need to add column before.
+[00:02:49.789] [UNKNOWN] Okay.
+[00:02:50.789] [UNKNOWN] What is this?
+[00:03:03.020] [UNKNOWN] I asked you like the quantity greater than 5 and price is less than 5.
+[00:03:10.020] [UNKNOWN] We can't precise.
+[00:03:18.060] [UNKNOWN] Yeah.
+[00:03:27.479] [UNKNOWN] Yeah.
+[00:03:28.479] [UNKNOWN] I'm in space.
+[00:03:29.479] [UNKNOWN] Okay.
+[00:03:30.479] [UNKNOWN] I believe you need to have parentheses for each condition.
+[00:03:38.000] [UNKNOWN] Each condition and for the other one, you need to have two parentheses.
+[00:03:43.539] [UNKNOWN] Each column should be side of parentheses.
+[00:03:48.340] [UNKNOWN] You need to add that one as well.
+[00:03:51.500] [UNKNOWN] Before each column.
+[00:03:52.819] [UNKNOWN] Yeah.
+[00:03:53.819] [UNKNOWN] Before column and after column.
+[00:03:56.300] [UNKNOWN] And the same thing.
+[00:04:18.100] [UNKNOWN] Yeah.
+[00:04:19.100] [UNKNOWN] You can't run that.
+[00:04:20.970] [UNKNOWN] All right?
+[00:04:22.029] [UNKNOWN] You don't need to run.
+[00:04:23.029] [UNKNOWN] Okay.
+[00:04:24.029] [UNKNOWN] No.
+[00:04:25.420] [UNKNOWN] Don't run.
+[00:04:26.420] [UNKNOWN] Okay.
+[00:04:30.810] [UNKNOWN] Keep doing.
+[00:04:31.810] [UNKNOWN] Okay.
+[00:04:33.509] [UNKNOWN] So keep going.
+[00:04:34.509] [UNKNOWN] So what is this?
+[00:04:35.509] [UNKNOWN] What does this column do?
+[00:04:39.839] [UNKNOWN] What does this do?
+[00:04:40.839] [UNKNOWN] Okay.
+[00:04:41.839] [UNKNOWN] Like you have some value.
+[00:04:45.779] [UNKNOWN] All right?
+[00:04:49.220] [UNKNOWN] Value.
+[00:05:07.660] [UNKNOWN] You are missing value.
+[00:05:08.660] [UNKNOWN] You want to field those.
+[00:05:13.819] [UNKNOWN] Then you can call function.
+[00:05:17.060] [UNKNOWN] In the end.
+[00:05:18.060] [UNKNOWN] Value.
+[00:05:19.060] [UNKNOWN] And you can call function.
+[00:05:20.060] [UNKNOWN] In the end.
+[00:05:21.600] [UNKNOWN] And you can call function.
+[00:05:22.600] [UNKNOWN] Okay.
+[00:05:23.600] [UNKNOWN] Thank you.
+[00:05:24.600] [UNKNOWN] Thank you.
+[00:05:27.939] [UNKNOWN] Thank you.
+[00:05:29.319] [UNKNOWN] Thank you.
+[00:05:30.319] [UNKNOWN] Thank you.
+[00:05:31.319] [UNKNOWN] Thank you.
+[00:05:34.300] [UNKNOWN] And here what you have done, you have used the mean price, okay, average.
+[00:05:55.379] [UNKNOWN] Thank you.
+[00:05:56.379] [UNKNOWN] Please go and find your code.
+[00:06:07.899] [UNKNOWN] If we have two data frames, how we can merge them, okay?
+[00:18:50.980] [UNKNOWN] So that you have data frame classes, data frame students.
+[00:18:58.619] [UNKNOWN] You want to then, like, merge them together,
+[00:19:01.779] [UNKNOWN] not seeing any other data frame.
+[00:19:07.880] [UNKNOWN] The other thing which is important, for example,
+[00:19:13.470] [UNKNOWN] in this data set, I want to know that for the people who is,
+[00:19:23.569] [UNKNOWN] for the male people, what is the average of age, okay?
+[00:19:30.160] [UNKNOWN] Then what we need to do, we need to group gender, okay,
+[00:19:34.539] [UNKNOWN] and then find the average of age.
+[00:19:38.230] [UNKNOWN] So this is another thing that we want to review.
+[00:19:41.230] [UNKNOWN] Or I want to know that for Ali, how many people,
+[00:19:47.410] [UNKNOWN] Ali, what is the average of age?
+[00:19:55.079] [UNKNOWN] More than one?
+[00:20:24.559] [UNKNOWN] I just want to quickly review.
+[00:20:27.880] [UNKNOWN] So we have,
+[00:20:42.930] [UNKNOWN] let me know if you,
+[00:20:43.930] [UNKNOWN] first thing, as I mentioned,
+[00:21:05.160] [UNKNOWN] as your friend also mentioned,
+[00:21:07.160] [UNKNOWN] is that we need to create a session, okay?
+[00:21:11.640] [UNKNOWN] I call the session name as basic, right here.
+[00:21:17.779] [UNKNOWN] And we assign that to the rival spot, old.
+[00:21:24.289] [UNKNOWN] And we're going to use this one.
+[00:21:31.019] [UNKNOWN] I have a data frame here.
+[00:21:33.019] [UNKNOWN] I created manually.
+[00:21:35.380] [UNKNOWN] But you can load from CSV bar, okay?
+[00:21:39.589] [UNKNOWN] So I created this.
+[00:21:50.779] [UNKNOWN] I created this data.
+[00:21:56.049] [UNKNOWN] And the next step here is that
+[00:22:00.130] [UNKNOWN] you want to just select some columns and show those, okay?
+[00:22:04.130] [UNKNOWN] So I want to just see the name and age.
+[00:22:07.259] [UNKNOWN] You can say, okay, select.
+[00:22:09.259] [UNKNOWN] Here, select either of these features.
+[00:22:12.259] [UNKNOWN] And when you do like this, it's a new data.
+[00:22:18.759] [UNKNOWN] So you can assign that data frame to here.
+[00:22:24.039] [UNKNOWN] Let's say short.
+[00:22:27.000] [UNKNOWN] And then show the year.
+[00:22:33.069] [UNKNOWN] Okay?
+[00:22:35.799] [UNKNOWN] You want to do kind of like projection, okay?
+[00:22:38.799] [UNKNOWN] We're doing projection, some columns now.
+[00:22:40.799] [UNKNOWN] Only show the some columns.
+[00:22:42.799] [UNKNOWN] And this is exactly what we had discussed, right?
+[00:22:49.039] [UNKNOWN] So you want to do filter, okay?
+[00:22:52.579] [UNKNOWN] So you want to see the people whose age is greater than five, okay?
+[00:23:00.130] [UNKNOWN] And gender is not known.
+[00:23:04.089] [UNKNOWN] Gender is not known.
+[00:23:07.200] [UNKNOWN] Gender is not known, okay?
+[00:23:09.200] [UNKNOWN] So this condition, even you don't need to add this, you know, column here.
+[00:23:15.490] [UNKNOWN] Okay?
+[00:23:16.490] [UNKNOWN] You can say df.compare.
+[00:23:18.490] [UNKNOWN] Inside of parentheses say df.h.
+[00:23:22.579] [UNKNOWN] Or maybe you can do similar things like this.
+[00:23:25.579] [UNKNOWN] So I call it as e11, okay?
+[00:23:41.380] [UNKNOWN] And then I change this to something like this.
+[00:23:46.470] [UNKNOWN] Okay?
+[00:23:47.470] [UNKNOWN] So without using the filter.
+[00:23:51.589] [UNKNOWN] So you can say df.inside of this h is greater than 25.
+[00:24:12.420] [UNKNOWN] And then let's throw that.
+[00:24:15.900] [UNKNOWN] So what it's drawing is .
+[00:24:40.759] [UNKNOWN] Okay.
+[00:24:42.299] [UNKNOWN] So just inside of the bracket, right?
+[00:24:48.059] [UNKNOWN] You don't need to add filter or something like that.
+[00:24:51.859] [UNKNOWN] This is exactly what we have in Pandas Sensing.
+[00:24:54.859] [UNKNOWN] All right?
+[00:24:57.019] [UNKNOWN] In Pandas, you're using the same syntax.
+[00:25:00.019] [UNKNOWN] Okay?
+[00:25:01.700] [UNKNOWN] If you want to add the next condition, you can say and.
+[00:25:09.069] [UNKNOWN] And bring your next condition here.
+[00:25:12.069] [UNKNOWN] Okay?
+[00:25:14.509] [UNKNOWN] For example, I want to say that here, gender equals s.
+[00:25:39.180] [UNKNOWN] Okay?
+[00:25:40.180] [UNKNOWN] In this list, greater than 25.
+[00:25:42.180] [UNKNOWN] And female is 1.
+[00:25:46.059] [UNKNOWN] Okay.
+[00:25:47.059] [UNKNOWN] So I can say and and little bit more, because all these are not.
+[00:25:58.069] [UNKNOWN] Or maybe you can say df.gender is not null.
+[00:26:01.069] [UNKNOWN] Okay?
+[00:26:02.779] [UNKNOWN] Same thing.
+[00:26:03.779] [UNKNOWN] Is null.
+[00:26:12.500] [UNKNOWN] Okay?
+[00:26:14.740] [UNKNOWN] When we use this one, this is exactly the same as the one above.
+[00:26:18.839] [UNKNOWN] Okay?
+[00:26:19.839] [UNKNOWN] So greater than 25 and gender can be anything but not null.
+[00:26:26.640] [UNKNOWN] Okay?
+[00:26:27.640] [UNKNOWN] Again, these are operators for and, for or, for negative.
+[00:26:37.309] [UNKNOWN] Or for negation, like for example, if I add this one, what does it show?
+[00:26:45.049] [UNKNOWN] It's greater than 25, but gender is not null, it's negation, it means null, right?
+[00:26:54.140] [UNKNOWN] You just see the negation.
+[00:26:55.579] [UNKNOWN] So, or, if I add here, that means that equals is not greater than 25, it means less than 25.
+[00:27:05.200] [UNKNOWN] Okay, so do I have anything?
+[00:27:07.519] [UNKNOWN] Yes.
+[00:27:07.880] [UNKNOWN] Yes, less than 25, they're not greater than 25, it's less or equal 25, and their gender is not null.
+[00:27:19.730] [UNKNOWN] So, that means that this negation can be added wherever you want, okay?
+[00:27:28.299] [UNKNOWN] We have other examples here.
+[00:27:32.579] [UNKNOWN] So, we just wanted to give you an idea that rather than here, I like to use this.
+[00:27:39.539] [UNKNOWN] Personally, I use this way, but still, you can use this.
+[00:27:43.160] [UNKNOWN] You can use this filter, or you can use filter, column, post, right?
+[00:27:49.960] [UNKNOWN] Maybe it makes it a little bit complicated, but anyway.
+[00:27:54.500] [UNKNOWN] So, here I have this one.
+[00:28:01.990] [UNKNOWN] The age is not 28.
+[00:28:03.630] [UNKNOWN] Rather than this, you can write like this.
+[00:28:07.059] [UNKNOWN] If it's equal to 28, it's negation.
+[00:28:10.140] [UNKNOWN] It's not equal, right?
+[00:28:26.619] [UNKNOWN] Any questions?
+[00:28:36.259] [UNKNOWN] All right.
+[00:28:36.740] [UNKNOWN] Okay.
+[00:28:37.640] [UNKNOWN] So, I think we discussed already how to...
+[00:28:40.619] [UNKNOWN] So, okay.
+[00:28:45.990] [UNKNOWN] I have added a new column here to our data as the age plus one.
+[00:28:53.170] [UNKNOWN] What I did is just a new column, use a new column, okay?
+[00:28:57.720] [UNKNOWN] So, anyone is...
+[00:29:01.549] [UNKNOWN] Someone over there.
+[00:29:04.190] [UNKNOWN] The parent out there.
+[00:29:15.430] [UNKNOWN] So, it's okay if she wants to say, it's okay.
+[00:29:23.890] [UNKNOWN] So, we have column age.
+[00:29:29.369] [UNKNOWN] I do plus one, and then...
+[00:29:34.359] [UNKNOWN] Assign that one to column age plus one, and leave the name on it.
+[00:29:39.140] [UNKNOWN] So, after that, if I do like this, and I run that one, then I show something like this.
+[00:29:51.599] [UNKNOWN] Age, age plus one.
+[00:29:54.380] [UNKNOWN] I want to call this one as age original.
+[00:29:56.960] [UNKNOWN] I just want to rename it, okay?
+[00:29:59.700] [UNKNOWN] I want to rename it.
+[00:30:01.319] [UNKNOWN] So, to do so, you can use, again, with column, but with column rename, and convert age to...
+[00:30:11.059] [UNKNOWN] Change age.
+[00:30:11.940] [UNKNOWN] Change to age original.
+[00:30:14.859] [UNKNOWN] If you want to change more columns, also it's possible.
+[00:30:21.589] [UNKNOWN] Okay.
+[00:30:22.369] [UNKNOWN] Sometimes you want to drop the columns.
+[00:30:24.829] [UNKNOWN] For example, I want to drop the age plus one.
+[00:30:27.630] [UNKNOWN] I want to drop age original.
+[00:30:29.210] [UNKNOWN] Just keep the name and gender.
+[00:30:31.809] [UNKNOWN] Okay?
+[00:30:32.329] [UNKNOWN] So, what I can do is here, dot, drop.
+[00:30:36.660] [UNKNOWN] You want to drop more than one column.
+[00:30:38.980] [UNKNOWN] I believe we need to put inside of the list.
+[00:30:43.670] [UNKNOWN] And, age...
+[00:30:46.170] [UNKNOWN] Origin, okay?
+[00:30:49.259] [UNKNOWN] Inside of the quotation, and add bracket.
+[00:30:56.539] [UNKNOWN] Because this one tells that that's a list.
+[00:30:59.539] [UNKNOWN] I want to drop this list, okay?
+[00:31:01.539] [UNKNOWN] Not just one column.
+[00:31:03.539] [UNKNOWN] It didn't work.
+[00:31:05.599] [UNKNOWN] So, what's the reason?
+[00:31:10.779] [UNKNOWN] If dot, drop should be column or a CR, you've got the list.
+[00:31:16.990] [UNKNOWN] So, it means that we need to do two lists.
+[00:31:21.150] [UNKNOWN] Okay?
+[00:31:21.650] [UNKNOWN] Not just one list.
+[00:31:24.799] [UNKNOWN] So, drop the first one, then drop the second.
+[00:31:31.980] [UNKNOWN] And, it's cool by now.
+[00:31:35.730] [UNKNOWN] Sometimes it can be just one.
+[00:31:40.359] [UNKNOWN] Okay.
+[00:31:43.160] [UNKNOWN] What I'm going to explain is...
+[00:31:46.160] [UNKNOWN] First, it's getting the end values.
+[00:31:53.160] [UNKNOWN] Okay?
+[00:32:01.680] [UNKNOWN] Just...
+[00:32:02.680] [UNKNOWN] I think we're having new practice.
+[00:32:05.710] [UNKNOWN] So, you can review this.
+[00:32:07.710] [UNKNOWN] What I'm going to explain is...
+[00:32:10.900] [UNKNOWN] First...
+[00:32:12.349] [UNKNOWN] This is our data frame.
+[00:32:19.450] [UNKNOWN] If dot show.
+[00:33:03.119] [UNKNOWN] Okay.
+[00:33:04.410] [UNKNOWN] I have if dot show.
+[00:33:06.509] [UNKNOWN] And then, what I'm going to do...
+[00:33:08.509] [UNKNOWN] I'm going to sort.
+[00:33:12.779] [UNKNOWN] So, just want to...
+[00:33:33.349] [UNKNOWN] Yeah.
+[00:33:55.769] [UNKNOWN] Exactly.
+[00:33:56.769] [UNKNOWN] That's in the descent.
+[00:33:58.769] [UNKNOWN] Okay?
+[00:33:59.769] [UNKNOWN] So, I said that...
+[00:34:01.769] [UNKNOWN] Like, get the data frame.
+[00:34:03.769] [UNKNOWN] Order that one.
+[00:34:04.769] [UNKNOWN] We sort that one.
+[00:34:07.599] [UNKNOWN] Here, we say by which column.
+[00:34:09.599] [UNKNOWN] Okay?
+[00:34:10.599] [UNKNOWN] By column name.
+[00:34:12.920] [UNKNOWN] And then, the ascending is 1.
+[00:34:16.440] [UNKNOWN] This 2 means that it's going to be ascending.
+[00:34:19.440] [UNKNOWN] Otherwise, it's descending.
+[00:34:22.440] [UNKNOWN] Right?
+[00:34:23.440] [UNKNOWN] That's why you see that it's descending.
+[00:34:24.440] [UNKNOWN] Right?
+[00:34:25.440] [UNKNOWN] So, Alice, Anna, David, Emma.
+[00:34:28.440] [UNKNOWN] It should be this one and this one.
+[00:34:30.440] [UNKNOWN] The reason...
+[00:34:32.440] [UNKNOWN] What is the reason here?
+[00:34:35.440] [UNKNOWN] We have...
+[00:34:37.719] [UNKNOWN] Let's change it to true.
+[00:34:39.980] [UNKNOWN] Okay.
+[00:34:43.349] [UNKNOWN] Okay.
+[00:34:45.659] [UNKNOWN] To...
+[00:34:46.659] [UNKNOWN] Yeah.
+[00:34:47.789] [UNKNOWN] A, B, C, D, E, F.
+[00:34:48.789] [UNKNOWN] Yeah.
+[00:34:49.789] [UNKNOWN] That's true.
+[00:34:50.789] [UNKNOWN] Okay.
+[00:34:51.789] [UNKNOWN] Yeah.
+[00:34:55.639] [UNKNOWN] All right.
+[00:34:59.199] [UNKNOWN] Okay.
+[00:35:00.199] [UNKNOWN] Any question?
+[00:35:01.199] [UNKNOWN] Yes, sir.
+[00:35:02.610] [UNKNOWN] For the...
+[00:35:05.079] [UNKNOWN] The ending...
+[00:35:06.079] [UNKNOWN] Sorry.
+[00:35:08.039] [UNKNOWN] Okay.
+[00:35:09.039] [UNKNOWN] You say...
+[00:35:10.039] [UNKNOWN] What you add a column with the integer.
+[00:35:13.039] [UNKNOWN] What's the parameter of adding a integer for...
+[00:35:19.539] [UNKNOWN] Integer for column.
+[00:35:20.539] [UNKNOWN] Yes.
+[00:35:21.539] [UNKNOWN] You said you can follow the same way.
+[00:35:22.539] [UNKNOWN] Add...
+[00:35:23.539] [UNKNOWN] This is referencing another column with the integer.
+[00:35:26.139] [UNKNOWN] What if you want to add another new one?
+[00:35:27.139] [UNKNOWN] What do you mean by new one?
+[00:35:28.139] [UNKNOWN] You want to add new column?
+[00:35:29.139] [UNKNOWN] Yes.
+[00:35:30.360] [UNKNOWN] And that column with the value I should add is the integer.
+[00:35:31.360] [UNKNOWN] Okay.
+[00:35:32.360] [UNKNOWN] So, you can do that one like David.
+[00:35:35.570] [UNKNOWN] Number 5.
+[00:35:36.570] [UNKNOWN] There was one example here.
+[00:35:37.570] [UNKNOWN] Right?
+[00:35:38.570] [UNKNOWN] Okay.
+[00:35:39.570] [UNKNOWN] With column.
+[00:35:40.570] [UNKNOWN] Okay.
+[00:35:41.960] [UNKNOWN] So, you can do the similar thing.
+[00:35:43.980] [UNKNOWN] Number 5.
+[00:35:45.460] [UNKNOWN] Number 5.
+[00:35:46.460] [UNKNOWN] Number 5.
+[00:35:47.460] [UNKNOWN] Number 5.
+[00:35:48.460] [UNKNOWN] Number 5.
+[00:35:50.360] [UNKNOWN] Number 5.
+[00:35:53.469] [UNKNOWN] Number 5.
+[00:35:54.469] [UNKNOWN] Number 5.
+[00:35:59.210] [UNKNOWN] Number 5.
+[00:36:00.210] [UNKNOWN] Number 5.
+[00:36:02.880] [UNKNOWN] Number 5.
+[00:36:03.880] [UNKNOWN] Number 5.
+[00:36:07.150] [UNKNOWN] Number 5.
+[00:36:08.150] [UNKNOWN] Number 5.
+[00:36:09.150] [UNKNOWN] Number 5.
+[00:36:10.599] [UNKNOWN] Number 5.
+[00:36:14.599] [UNKNOWN] Number 5.
+[00:36:15.599] [UNKNOWN] Number 5.
+[00:36:19.389] [UNKNOWN] Number 5.
+[00:36:20.389] [UNKNOWN] Number 5.
+[00:36:21.389] [UNKNOWN] Number 5.
+[00:36:22.389] [UNKNOWN] Number 5.
+[00:36:23.389] [UNKNOWN] Number 5.
+[00:36:24.389] [UNKNOWN] Number 5.
+[00:36:26.920] [UNKNOWN] Number 5.
+[00:36:29.300] [UNKNOWN] Number 5.
+[00:36:30.300] [UNKNOWN] Number 5.
+[00:36:31.300] [UNKNOWN] Number 5.
+[00:36:32.300] [UNKNOWN] Number 5.
+[00:36:33.300] [UNKNOWN] Number 5.
+[00:36:35.519] [UNKNOWN] Number 5.
+[00:36:36.519] [UNKNOWN] Number 5.
+[00:36:37.519] [UNKNOWN] Number 5.
+[00:36:38.519] [UNKNOWN] Number 5.
+[00:36:39.519] [UNKNOWN] Number 5.
+[00:36:43.880] [UNKNOWN] Number 5.
+[00:36:44.880] [UNKNOWN] Number 5.
+[00:36:45.880] [UNKNOWN] Number 5.
+[00:36:46.880] [UNKNOWN] Number 5.
+[00:36:47.880] [UNKNOWN] Number 5.
+[00:36:48.880] [UNKNOWN] Number 5.
+[00:36:49.880] [UNKNOWN] I think you need to add
+[00:36:58.800] [UNKNOWN] in different or with columns.
+[00:37:01.849] [UNKNOWN] If you want to add two columns,
+[00:37:05.980] [UNKNOWN] you can use the read columns.
+[00:37:08.460] [UNKNOWN] I think last time we discussed about that.
+[00:37:11.119] [UNKNOWN] Well, I think in this question five,
+[00:37:18.000] [UNKNOWN] I used your BF, not H,
+[00:37:20.679] [UNKNOWN] but it says the entrepreneur is not supported.
+[00:37:23.199] [UNKNOWN] Yeah, just check and see that what's there.
+[00:37:29.230] [UNKNOWN] Yeah, maybe I can check after.
+[00:37:34.420] [UNKNOWN] Okay.
+[00:37:37.170] [UNKNOWN] Okay, so for sorting,
+[00:37:40.230] [UNKNOWN] you need to use the order, order by.
+[00:37:44.690] [UNKNOWN] Okay.
+[00:37:49.320] [UNKNOWN] Okay, so I want to finish on something
+[00:37:52.420] [UNKNOWN] which is very, very useful.
+[00:37:55.139] [UNKNOWN] Okay, some of the operations are,
+[00:37:57.480] [UNKNOWN] this one is very, very useful.
+[00:38:00.190] [UNKNOWN] Okay, so I have EF1.
+[00:38:02.349] [UNKNOWN] Suppose I have EF1, EF1.show.
+[00:38:07.760] [UNKNOWN] I have EF, okay.
+[00:38:18.719] [UNKNOWN] Yeah, EF.
+[00:38:19.599] [UNKNOWN] Okay, EF.show.
+[00:38:21.800] [UNKNOWN] This is EF.show.
+[00:38:24.300] [UNKNOWN] And I have a new data frame, data two.
+[00:38:28.400] [UNKNOWN] And this is like this one.
+[00:38:31.880] [UNKNOWN] Okay.
+[00:38:33.050] [UNKNOWN] Here, I want you to group by name
+[00:38:38.420] [UNKNOWN] and take the average.
+[00:38:44.059] [UNKNOWN] Okay.
+[00:38:58.449] [UNKNOWN] So let me tell you what I'm doing.
+[00:39:01.840] [UNKNOWN] Okay.
+[00:39:04.730] [UNKNOWN] We can get back to this.
+[00:39:09.570] [UNKNOWN] What I'm going to do,
+[00:39:11.889] [UNKNOWN] I want to aggregate by name.
+[00:39:21.480] [UNKNOWN] This here will be one.
+[00:39:28.590] [UNKNOWN] Yeah, okay, yeah, okay.
+[00:39:32.179] [UNKNOWN] I want to aggregate by name, okay,
+[00:39:35.500] [UNKNOWN] and take the average of, for example,
+[00:39:41.960] [UNKNOWN] Ali has this code, 8085.
+[00:39:45.989] [UNKNOWN] It's going to be an average of this.
+[00:39:47.289] [UNKNOWN] Sarah has only, yeah, has 9095.
+[00:39:55.150] [UNKNOWN] It's going to be average, okay.
+[00:39:56.469] [UNKNOWN] This is the question.
+[00:39:58.320] [UNKNOWN] So what we can do here, we can say, okay, here,
+[00:40:02.800] [UNKNOWN] or here, too, here, too,
+[00:40:06.610] [UNKNOWN] and then group by, okay, group by the column that we want to do,
+[00:40:20.610] [UNKNOWN] and after that, aggregate.
+[00:40:29.150] [UNKNOWN] In aggregation, we say that we want to aggregate
+[00:40:34.369] [UNKNOWN] aggregate.
+[00:40:35.369] [UNKNOWN] So what we can do here, we can say, okay, here, too, here, too,
+[00:40:37.880] [UNKNOWN] and then group by name of column, for example, score,
+[00:40:38.679] [UNKNOWN] and what would be that aggregation?
+[00:40:43.130] [UNKNOWN] It's going to be 80, the average, okay?
+[00:40:47.969] [UNKNOWN] So, and then I can not show, assign to rival and true, okay.
+[00:41:06.059] [UNKNOWN] What is the error for not show?
+[00:41:17.019] [UNKNOWN] I want to see that we can use the doubt, meaning the query can be okay.
+[00:41:23.619] [UNKNOWN] Okay.
+[00:41:23.699] [UNKNOWN] Okay.
+[00:41:23.960] [UNKNOWN] Okay.
+[00:41:24.019] [UNKNOWN] Okay.
+[00:41:25.329] [UNKNOWN] Okay.
+[00:41:25.369] [UNKNOWN] Okay.
+[00:41:25.510] [UNKNOWN] Okay.
+[00:41:25.570] [UNKNOWN] Okay.
+[00:41:25.670] [UNKNOWN] Okay.
+[00:41:25.710] [UNKNOWN] Okay.
+[00:41:26.230] [UNKNOWN] Okay.
+[00:41:26.769] [UNKNOWN] Okay.
+[00:41:26.829] [UNKNOWN] Okay.
+[00:41:27.469] [UNKNOWN] Okay.
+[00:41:27.530] [UNKNOWN] Okay.
+[00:41:27.590] [UNKNOWN] Okay.
+[00:41:27.710] [UNKNOWN] Okay.
+[00:41:27.969] [UNKNOWN] So you need to add inside of, okay.
+[00:41:41.539] [UNKNOWN] I said that I want to get the average on a score, and it shows that,
+[00:41:49.619] [UNKNOWN] like average of score for each person, okay.
+[00:41:53.780] [UNKNOWN] Maybe you want to see that at the same time, you want to see that average
+[00:41:58.179] [UNKNOWN] of score and number of courses, okay.
+[00:42:04.380] [UNKNOWN] And you can say that subject as another aggregation.
+[00:42:10.139] [UNKNOWN] And subject, for subject, I want to see the, not the average, because I can't take the average of this, I want to see the font, okay?
+[00:42:24.400] [UNKNOWN] And then you see that for each person, for the first one, it shows the average, and for the second one, it shows how many courses we have.
+[00:42:33.679] [UNKNOWN] So inside the dictionary, you have to type the name of the column.
+[00:42:38.960] [UNKNOWN] Name of the column, the operator that you want to apply, and then, like, if you want the second column, then the operator.
+[00:42:48.969] [UNKNOWN] Can I name that aggregated column?
+[00:42:52.309] [UNKNOWN] Anyone?
+[00:42:53.719] [UNKNOWN] Can I specify the name of the resulting column in the tree?
+[00:43:01.780] [UNKNOWN] If I want to save this, then you do that, right?
+[00:43:04.239] [UNKNOWN] Yeah, we can save it in the new data frame, and just print that.
+[00:43:09.679] [UNKNOWN] We have three, and then print.
+[00:43:12.000] [UNKNOWN] Right here, three dots, like this?
+[00:43:21.280] [UNKNOWN] Yeah, yeah, it's the, yeah, header one, okay?
+[00:43:28.119] [UNKNOWN] So that means that we can add different operators here.
+[00:43:34.400] [UNKNOWN] So, yeah, but the average of the column may be, for example, you want to know the number of products,
+[00:43:45.949] [UNKNOWN] like in the example that we discussed, right?
+[00:43:49.530] [UNKNOWN] Your graph we discussed, right?
+[00:43:52.269] [UNKNOWN] The number of.
+[00:43:53.010] [UNKNOWN] The number of products, so we can, again, group by type of product, and then aggregate on this, then other column.
+[00:44:04.500] [UNKNOWN] But what we require, it is, it is the inside of this.
+[00:44:10.369] [UNKNOWN] So this one and this one is the same, right?
+[00:44:14.730] [UNKNOWN] This here, one arrival, and then use the same one.
+[00:44:21.889] [UNKNOWN] So we can add mini, max, I don't know, like, you want to know that what is the, for each person,
+[00:44:29.150] [UNKNOWN] you want to know that what is the minimum, okay?
+[00:44:35.139] [UNKNOWN] So, again, you can say score, and then, okay?
+[00:44:49.710] [UNKNOWN] So, but at the same time, because you are doing two operations on the same column, it shows only one of those, you see?
+[00:44:59.739] [UNKNOWN] I, I need two aggregations, but it shows only one of those, okay?
+[00:45:06.429] [UNKNOWN] So you can, you can apply here more than one operation on the same column.
+[00:45:11.349] [UNKNOWN] If you want to do that one, you need to.
+[00:45:13.389] [UNKNOWN] Okay, that's why, like, you, you can have this one, or this one.
+[00:45:22.000] [UNKNOWN] Apply a demo, test, and then you can, just keep on doing it.
+[00:45:29.489] [UNKNOWN] Just, just, that's it, just by score.
+[00:45:33.519] [UNKNOWN] You don't have this limitation in, in Canvas.
+[00:45:39.000] [UNKNOWN] You don't have it, okay?
+[00:45:40.559] [UNKNOWN] Sometimes, three, right?
+[00:45:43.489] [UNKNOWN] So that's, okay.
+[00:45:47.150] [UNKNOWN] But anyway.
+[00:45:48.550] [UNKNOWN] Maybe, right?
+[00:45:49.150] [UNKNOWN] Rather than average, or rather than, want to see this sum, some of this score, or whatever.
+[00:45:57.679] [UNKNOWN] Just use this sum, S-U-M.
+[00:46:00.039] [UNKNOWN] Let's see, does it work?
+[00:46:02.869] [UNKNOWN] Yeah, some of this score, okay?
+[00:46:07.329] [UNKNOWN] Any of this operation can be used.
+[00:46:10.699] [UNKNOWN] And this is, this is really useful.
+[00:46:13.670] [UNKNOWN] Move by, and then apply the, okay.
+[00:46:20.199] [UNKNOWN] So, for example, here, in this example, let's see here, right?
+[00:46:28.369] [UNKNOWN] So, group by gender, another data frame, we are doing group by gender, and then, for
+[00:46:42.239] [UNKNOWN] each gender, we want to know the average of people, and number, number of people, okay?
+[00:46:48.159] [UNKNOWN] Number of needs, okay?
+[00:46:50.929] [UNKNOWN] So, here, for example, it shows that, okay, for, you know, for this, this is how, okay.
+[00:47:01.820] [UNKNOWN] Yeah.
+[00:47:02.820] [UNKNOWN] For each gender, it shows that average of age.
+[00:47:04.820] [UNKNOWN] And how many people.
+[00:47:05.820] [UNKNOWN] Okay.
+[00:47:06.820] [UNKNOWN] How many people.
+[00:47:16.880] [UNKNOWN] Okay.
+[00:47:21.519] [UNKNOWN] So, small part is doing.
+[00:47:22.519] [UNKNOWN] Okay.
+[00:47:24.929] [UNKNOWN] How you can join to data frame.
+[00:47:25.929] [UNKNOWN] Okay.
+[00:47:27.409] [UNKNOWN] Any, any question on this?
+[00:47:28.409] [UNKNOWN] On group by.
+[00:47:29.440] [UNKNOWN] Okay.
+[00:47:30.440] [UNKNOWN] Can you use this one?
+[00:47:31.860] [UNKNOWN] Just take the, uh, simple.
+[00:47:32.860] [UNKNOWN] Okay.
+[00:47:34.949] [UNKNOWN] Let's take this data frame.
+[00:47:35.949] [UNKNOWN] Group by gender.
+[00:47:36.949] [UNKNOWN] Gender.
+[00:47:37.949] [UNKNOWN] For each gender, male or female.
+[00:47:41.510] [UNKNOWN] Find the youngest people.
+[00:47:45.929] [UNKNOWN] Okay.
+[00:47:46.929] [UNKNOWN] Okay.
+[00:47:47.929] [UNKNOWN] Okay.
+[00:47:48.929] [UNKNOWN] Okay.
+[00:47:53.159] [UNKNOWN] Okay.
+[00:47:54.159] [UNKNOWN] Okay.
+[00:48:00.889] [UNKNOWN] Okay.
+[00:48:02.119] [UNKNOWN] Okay.
+[00:48:03.119] [UNKNOWN] Okay.
+[00:48:04.119] [UNKNOWN] Okay.
+[00:48:05.119] [UNKNOWN] Okay.
+[00:48:06.119] [UNKNOWN] Okay.
+[00:48:08.239] [UNKNOWN] Okay.
+[00:48:09.500] [UNKNOWN] Okay.
+[00:48:10.500] [UNKNOWN] You know, age of youngest people.
+[00:48:11.699] [UNKNOWN] Okay.
+[00:48:12.699] [UNKNOWN] Okay.
+[00:48:14.719] [UNKNOWN] Okay.
+[00:48:15.719] [UNKNOWN] So the question is here.
+[00:48:16.719] [UNKNOWN] For each gender, you want to know the age of youngest people.
+[00:48:17.719] [UNKNOWN] Youngest men.
+[00:48:19.969] [UNKNOWN] стеages minimum.
+[00:48:20.969] [UNKNOWN] Okay.
+[00:48:23.090] [UNKNOWN] You want to stay clear and put group by.
+[00:49:11.789] [UNKNOWN] Group by what?
+[00:49:19.780] [UNKNOWN] Gender.
+[00:49:20.780] [UNKNOWN] want to see here okay and then you can show this
+[00:49:55.630] [UNKNOWN] okay okay so the female is this based on the data the youngest
+[00:50:04.539] [UNKNOWN] person is 30 uh male is 22 and knowledge we have three categories that's why okay this one is
+[00:50:23.900] [UNKNOWN] the youngest and okay i want to know that how many how many male and how many female do i have
+[00:50:52.000] [UNKNOWN] my name is my date of birth add this right so maybe i can add here
+[00:51:04.090] [UNKNOWN] come to us
+[00:51:07.550] [UNKNOWN] one two again or age each one you want to better like already group by gender and each group
+[00:51:17.099] [UNKNOWN] you can see that how many names okay or how many things do i have okay so that's why i say name
+[00:51:28.730] [UNKNOWN] and then okay so we have three people the youngest people is in this group is 30. again three people
+[00:51:44.039] [UNKNOWN] the youngest
+[00:51:45.079] [UNKNOWN] 27
+[00:52:55.530] [UNKNOWN] for each age how many people do we have
+[00:53:03.210] [UNKNOWN] a for example say 27 check
+[00:53:05.610] [UNKNOWN] 4 people. 28, 5 people.
+[00:53:09.289] [UNKNOWN] What we want to do is
+[00:53:18.719] [UNKNOWN] okay, can you do that one? For each age
+[00:53:23.329] [UNKNOWN] and the data is like this.
+[00:53:27.679] [UNKNOWN] So, each age I want to find the number of
+[00:53:32.099] [UNKNOWN] people. So, simply we need to do
+[00:53:37.260] [UNKNOWN] what's this step? Group by age and then
+[00:53:43.550] [UNKNOWN] content age, right? Group by age, group by age
+[00:53:58.380] [UNKNOWN] and then aggregated by, 22, we have only
+[00:54:20.920] [UNKNOWN] one person. 25, one person. And 27, one.
+[00:54:31.840] [UNKNOWN] The reason is that probably I haven't
+[00:54:33.780] [UNKNOWN] found it. Okay, that's fine.
+[00:54:42.820] [UNKNOWN] We have 27, one, two. Any questions on
+[00:54:52.940] [UNKNOWN] group by? I use this for everything.
+[00:54:58.000] [UNKNOWN] I get daily work. I use, for example,
+[00:55:02.610] [UNKNOWN] group by. I use sorting, but they really
+[00:55:05.789] [UNKNOWN] aren't. Okay? That's why I'm focusing on
+[00:55:09.690] [UNKNOWN] this part. Okay? So, it's something that
+[00:55:14.019] [UNKNOWN] is used in practice. Okay. All right.
+[00:55:26.230] [UNKNOWN] Okay. So, also PMA is something that you
+[00:55:30.170] [UNKNOWN] can look at that one. I'm going to
+[00:55:35.619] [UNKNOWN] explain this part. It's very important.
+[00:55:41.019] [UNKNOWN] Boys, join up today. Okay. Okay.
+[00:55:45.969] [UNKNOWN] So, suppose that I have this table.
+[00:55:59.150] [UNKNOWN] When you are creating a table, click here
+[00:56:19.349] [UNKNOWN] and then click E to create a new table.
+[00:56:23.719] [UNKNOWN] Okay? So, okay. So, what I have here, I
+[00:56:30.800] [UNKNOWN] have two data frames.
+[00:56:33.159] [UNKNOWN] is this thing of rain, the other one is this thing, okay? For each person, I know the age
+[00:56:39.619] [UNKNOWN] and another table, I know the gender, okay? I want to merge them together, okay? So, there
+[00:56:50.820] [UNKNOWN] are three ways for joy, okay? Three inner joys. It could be, we have three ways of joy,
+[00:57:26.369] [UNKNOWN] okay? So, joy, inner joy, inner, could be left joy, could be right joy, okay? So, inner
+[00:57:56.630] [UNKNOWN] joy, we want to join two tables. Let me tell that on which. Apparently, here, we want to
+[00:58:10.460] [UNKNOWN] join on name, right? Because this one has name, this one has also name, okay?
+[00:58:18.099] [UNKNOWN] So, it's a shared column. To look at this data, we have Ali, Sarah, Mike. Here, we have
+[00:58:27.409] [UNKNOWN] Ali, John, Mike. If I want to join this one with this one, okay? For one of this guy,
+[00:58:37.260] [UNKNOWN] which is, like, for Sarah, we don't have information about the gender, okay? That means that what's
+[00:58:45.099] [UNKNOWN] going to happen? For Ali and Mike, I can find the gender, okay, after marriage. So,
+[00:58:56.800] [UNKNOWN] for one of the rows, there isn't any shared name in both of them. Only two of these rows
+[00:59:06.280] [UNKNOWN] are going to be there. It's called inner joy, okay? Inner joy means just keep the shared
+[00:59:14.219] [UNKNOWN] records, okay? The records that, for real, for, in those records, you have shared values,
+[00:59:26.969] [UNKNOWN] okay? So, what I made here, okay. So, it's called the inner joy. In left joy,
+[00:59:37.010] [UNKNOWN] it's exactly inner joy. Plus, for the ones which is not joy, like for Sarah, it's going
+[00:59:48.400] [UNKNOWN] to be non-right, okay? It's going to be Sarah, 30, non. But in inner joy, you don't see any
+[00:59:56.469] [UNKNOWN] information for Sarah, okay? And the right joy is that. That's the same sort of joy name,
+[01:00:06.860] [UNKNOWN] but the information on the right-hand side is going to be non.
+[01:00:15.840] [UNKNOWN] Let me show you what I mean. So, we have GF1, and this is GF2, okay? And then I want
+[01:00:35.570] [UNKNOWN] to apply inner joy, okay? Okay. How we can do inner joy, or any sort of joy? So, we
+[01:00:51.800] [UNKNOWN] say this first data frame, dot join. Here, we have three parameters. The first parameter
+[01:01:00.340] [UNKNOWN] is the data frame that you have. So, we have the data frame that you have. So, we have
+[01:01:04.079] [UNKNOWN] the data frame that you have. So, we have the data frame that you have. So, we have
+[01:01:04.179] [UNKNOWN] the data frame that you want to join with the second data frame. On is there your key
+[01:01:10.650] [UNKNOWN] that shares with each other. Let's just base on that when you want to combine this. And
+[01:01:16.670] [UNKNOWN] half is G1. You want to have inner, you want to have left, or right. It could be three
+[01:01:24.519] [UNKNOWN] values. Inner, left, or right, okay? So, I do this one, and I apply it to left, inner,
+[01:01:40.489] [UNKNOWN] and right.
+[01:01:41.190] [UNKNOWN] Okay, and then frame here, yeah, inner view function.
+[01:01:52.059] [UNKNOWN] So, the inner view is not defined, okay.
+[01:02:11.500] [UNKNOWN] Like, what I did is, it shows two functions.
+[01:02:17.849] [UNKNOWN] So, here, here's one, two, and then, two things.
+[01:02:34.940] [UNKNOWN] Okay.
+[01:02:35.159] [UNKNOWN] So, here is, it's the data frame one, data frame two, and then inner view is only 25 mils.
+[01:02:49.199] [UNKNOWN] Sorry, it's not here, so it's not here, but, you know, and then Y28, let's change this to left.
+[01:03:02.750] [UNKNOWN] If I change it to left, okay, it should be in here.
+[01:03:13.320] [UNKNOWN] Let's go here, okay.
+[01:03:15.610] [UNKNOWN] So, on left join, same thing.
+[01:03:23.079] [UNKNOWN] It's the, it's probably to change to left, okay.
+[01:03:28.340] [UNKNOWN] So, you see the output, okay.
+[01:03:31.579] [UNKNOWN] For Sarah, we have the record of Sarah, but gender is unknown.
+[01:03:41.909] [UNKNOWN] So, if I do the other side, okay.
+[01:04:03.230] [UNKNOWN] So, what happened?
+[01:04:05.949] [UNKNOWN] Okay.
+[01:04:09.099] [UNKNOWN] So, if I want to see what happened, let's just go first.
+[01:04:17.059] [UNKNOWN] And.
+[01:04:18.199] [UNKNOWN] Okay.
+[01:04:21.869] [UNKNOWN] This is data frame one, data frame two, and then we are doing join, the right join,
+[01:04:36.510] [UNKNOWN] means that we are running from this, means that name, gender, we're going to have all
+[01:04:44.840] [UNKNOWN] of this information, okay, name, gender, of course, age, of John, we don't have here,
+[01:04:59.179] [UNKNOWN] John here is not available, so age of John is going to be here.
+[01:05:03.019] [UNKNOWN] Okay.
+[01:05:03.280] [UNKNOWN] So, we're going to be changing the data frame, both on the left side, we are joining the other side
+[01:05:10.739] [UNKNOWN] from right side, and we are doing right join, means that all the rows in the right-hand side should be kept.
+[01:05:19.920] [UNKNOWN] And we are doing right, left join, means that all the records in the left data frame should be kept.
+[01:05:31.449] [UNKNOWN] And inner join, is that, what did you say?
+[01:05:35.030] [UNKNOWN] Dead, shared.
+[01:05:36.570] [UNKNOWN] There's also a full join, right?
+[01:05:40.670] [UNKNOWN] It's a full join.
+[01:05:42.380] [UNKNOWN] Full join means, full join, I don't know, like, what is the exact, like, a normal join,
+[01:05:55.929] [UNKNOWN] natural join that we have in database is an enum, so we want to just keep the shared.
+[01:06:06.389] [UNKNOWN] But left and right is kind of like, full join means that we keep all the rows, both from left and right.
+[01:06:18.559] [UNKNOWN] It's going to be, okay, partitioned product.
+[01:06:20.780] [UNKNOWN] We don't have such a thing.
+[01:06:22.949] [UNKNOWN] Right.
+[01:06:24.090] [UNKNOWN] Cool.
+[01:06:24.730] [UNKNOWN] I was saying value.
+[01:06:27.230] [UNKNOWN] I haven't used that one.
+[01:06:31.800] [UNKNOWN] Maybe it takes some time.
+[01:06:33.860] [UNKNOWN] Okay.
+[01:06:35.239] [UNKNOWN] So, we're changing the pool.
+[01:06:44.760] [UNKNOWN] Let's get rid of, I think it's going to be, but exactly.
+[01:07:05.400] [UNKNOWN] All the records in both sides.
+[01:07:10.469] [UNKNOWN] In fact, we don't need that.
+[01:07:14.260] [UNKNOWN] Okay, but still, okay, let's call it that.
+[01:07:17.559] [UNKNOWN] I don't want to bring this one.
+[01:07:20.780] [UNKNOWN] Maybe it's, okay.
+[01:07:22.199] [UNKNOWN] a little bit confusing, but it's still
+[01:07:26.199] [UNKNOWN] all the rows here, all the rows here should be kept.
+[01:07:31.030] [UNKNOWN] Yeah, let's keep it.
+[01:07:41.170] [UNKNOWN] Any questions? How to specify the output columns?
+[01:07:46.639] [UNKNOWN] For example, first one has ten columns, second one ten columns.
+[01:07:51.860] [UNKNOWN] Yeah, if this is for example,
+[01:07:55.860] [UNKNOWN] here is name, but here is name one.
+[01:08:01.300] [UNKNOWN] The naming is different. Are you talking something like that?
+[01:08:05.909] [UNKNOWN] In the result table, I don't want to show
+[01:08:10.039] [UNKNOWN] all the columns from both places. Select.
+[01:08:19.569] [UNKNOWN] So first one has ten columns. Then you can select. Select.
+[01:08:23.569] [UNKNOWN] Select the column that you want. Okay. Yeah. It is a new data frame.
+[01:08:27.670] [UNKNOWN] Whatever you want, you can use. Sometimes maybe the name is different.
+[01:08:33.460] [UNKNOWN] For example, this name, here is name one. Okay.
+[01:08:37.460] [UNKNOWN] Like name, name one.
+[01:08:39.840] [UNKNOWN] You can say that left on, right on. Okay.
+[01:08:44.579] [UNKNOWN] Left on name, right on name one. For example.
+[01:08:49.760] [UNKNOWN] Something like this. This is our data frame. Both of them have the
+[01:08:54.500] [UNKNOWN] same name. Okay. Same column. This is another example.
+[01:09:02.239] [UNKNOWN] We have a data frame for employees. Okay.
+[01:09:07.300] [UNKNOWN] And we have another data frame for
+[01:09:12.100] [UNKNOWN] departments. Okay. Maybe you want to join these two
+[01:09:16.640] [UNKNOWN] using ID.
+[01:09:19.029] [UNKNOWN] Okay. The only thing is that. Employee.join
+[01:09:25.960] [UNKNOWN] salaryDF on ID
+[01:09:31.909] [UNKNOWN] and then the type is
+[01:09:38.050] [UNKNOWN] how is the example. Okay. So we have
+[01:09:43.909] [UNKNOWN] that one, I believe. Yeah. Okay.
+[01:09:52.579] [UNKNOWN] Employee.salaryDF.show
+[01:10:09.350] [UNKNOWN] and then employee.assignDistribute.
+[01:10:16.159] [UNKNOWN] I want to join here.
+[01:10:18.770] [UNKNOWN] And then print or show join here.
+[01:10:29.140] [UNKNOWN] Join here.
+[01:10:32.229] [UNKNOWN] This is first data frame. This is the second data frame.
+[01:10:40.760] [UNKNOWN] If I want to join
+[01:10:42.760] [UNKNOWN] based on ID, I am going to
+[01:10:44.760] [UNKNOWN] see all here. I don't have
+[01:10:46.760] [UNKNOWN] people. Right?
+[01:10:50.800] [UNKNOWN] It's going to be just one and two.
+[01:10:53.029] [UNKNOWN] One and two and five.
+[01:10:55.890] [UNKNOWN] That's why you see here. One and one.
+[01:10:57.890] [UNKNOWN] Okay.
+[01:11:01.619] [UNKNOWN] If I want to see
+[01:11:03.619] [UNKNOWN] all the rows from
+[01:11:05.619] [UNKNOWN] the left to the left one
+[01:11:07.619] [UNKNOWN] change it to
+[01:11:09.619] [UNKNOWN] something like this.
+[01:11:11.680] [UNKNOWN] You see all the rows from the first one
+[01:11:13.680] [UNKNOWN] here and
+[01:11:16.260] [UNKNOWN] but these two are
+[01:11:19.829] [UNKNOWN] null because we don't have
+[01:11:21.829] [UNKNOWN] three and four in the first one.
+[01:11:23.829] [UNKNOWN] Okay.
+[01:11:37.569] [UNKNOWN] Oh, yeah.
+[01:11:39.699] [UNKNOWN] Is it like a combined?
+[01:11:41.699] [UNKNOWN] You mean like this?
+[01:11:46.260] [UNKNOWN] By the end
+[01:11:51.840] [UNKNOWN] second. Yeah.
+[01:11:54.680] [UNKNOWN] Like, for example, based on
+[01:11:57.829] [UNKNOWN] ID and here
+[01:11:59.829] [UNKNOWN] we don't have anything because we don't have
+[01:12:01.829] [UNKNOWN] name. If you have the name
+[01:12:03.829] [UNKNOWN] here, also
+[01:12:05.829] [UNKNOWN] I think it's doable.
+[01:12:08.149] [UNKNOWN] Sometimes you do that one.
+[01:12:10.149] [UNKNOWN] And here
+[01:12:12.760] [UNKNOWN] what if
+[01:12:16.899] [UNKNOWN] we want to have
+[01:12:18.899] [UNKNOWN] one. Okay.
+[01:12:26.119] [UNKNOWN] But
+[01:12:28.630] [UNKNOWN] check it out.
+[01:12:46.239] [UNKNOWN] Okay.
+[01:12:48.310] [UNKNOWN] Column.
+[01:12:51.430] [UNKNOWN] Okay.
+[01:12:53.430] [UNKNOWN] Let's see.
+[01:12:56.550] [UNKNOWN] Okay.
+[01:13:00.119] [UNKNOWN] And
+[01:13:02.119] [UNKNOWN] and
+[01:13:04.119] [UNKNOWN] and
+[01:13:06.500] [UNKNOWN] and
+[01:13:12.180] [UNKNOWN] and
+[01:13:14.180] [UNKNOWN] and
+[01:13:16.180] [UNKNOWN] and
+[01:13:18.180] [UNKNOWN] and
+[01:13:25.430] [UNKNOWN] and
+[01:13:27.430] [UNKNOWN] and
+[01:13:34.100] [UNKNOWN] and
+[01:13:36.100] [UNKNOWN] and
+[01:13:38.840] [UNKNOWN] It should be new one, but yeah, complete that one for this session.
+[01:13:45.859] [UNKNOWN] Okay, again, it's going to be a two-run musical.
+[01:13:48.939] [UNKNOWN] No question? Okay.
+[01:14:04.659] [UNKNOWN] Take a break.
+[01:14:07.270] [UNKNOWN] There are a few cells that seem to be running out of problems.
+[01:14:18.100] [UNKNOWN] This is the sample.
+[01:14:23.479] [UNKNOWN] But he doesn't have any.
+[01:14:26.500] [UNKNOWN] None.
+[01:14:26.979] [UNKNOWN] It's okay, we'll do it like this.
+[01:15:16.789] [UNKNOWN] I have to see how I choose. I don't remember.
+[01:15:23.409] [UNKNOWN] Who remembers? Circles, right?
+[01:15:59.779] [UNKNOWN] 48th. Oh, Pisces.
+[01:16:01.439] [UNKNOWN] 48th.
+[01:16:39.609] [UNKNOWN] 48th.
+[01:16:42.229] [UNKNOWN] 48th.
+[01:16:44.010] [UNKNOWN] All right.
+[01:16:45.390] [UNKNOWN] So we're going to use Pisces, right?
+[01:16:50.289] [UNKNOWN] I'm going to ask you, what is this sample?
+[01:16:53.449] [UNKNOWN] This S is actually my own life-saving sample.
+[01:16:59.029] [UNKNOWN] So, in addition to that, can we also use this sample as a name for this sample?
+[01:17:05.229] [UNKNOWN] Or, which sample can we use for this sample?
+[01:17:08.229] [UNKNOWN] The original.
+[01:17:09.609] [UNKNOWN] So you have to name it yourself.
+[01:17:16.060] [UNKNOWN] It's the same as the original system.
+[01:17:18.060] [UNKNOWN] Python, the original system,
+[01:17:20.060] [UNKNOWN] has a name.
+[01:17:22.060] [UNKNOWN] So you have to name it yourself.
+[01:17:24.060] [UNKNOWN] It won't have a special meaning.
+[01:17:26.060] [UNKNOWN] So this sum is...
+[01:17:28.060] [UNKNOWN] Because you only use it in Python,
+[01:17:30.060] [UNKNOWN] so you can't use it in Python.
+[01:17:32.060] [UNKNOWN] Python isn't the sum made in LispR.
+[01:17:34.060] [UNKNOWN] So you have to use the sum in LispR.
+[01:17:36.060] [UNKNOWN] That's the reason.
+[01:17:38.060] [UNKNOWN] You can't use the sum in Python.
+[01:17:40.060] [UNKNOWN] That's the reason.
+[01:17:42.890] [UNKNOWN] ...
+[01:17:44.890] [UNKNOWN] This line here...
+[01:17:46.890] [UNKNOWN] Is there a sum in here?
+[01:17:48.890] [UNKNOWN] No.
+[01:17:50.890] [UNKNOWN] We can't use it.
+[01:17:54.649] [UNKNOWN] You've written this line already, haven't you?
+[01:17:56.649] [UNKNOWN] Yea, the rest is not listed.
+[01:17:58.649] [UNKNOWN] All important things are listed.
+[01:18:00.649] [UNKNOWN] But in the last line,
+[01:18:02.649] [UNKNOWN] I have already imported it.
+[01:18:04.649] [UNKNOWN] Last line,
+[01:18:06.649] [UNKNOWN] last line,
+[01:18:08.649] [UNKNOWN] So in this case,
+[01:18:10.649] [UNKNOWN] you don't need to import it anymore.
+[01:18:12.649] [UNKNOWN] Yes.
+[01:18:23.029] [UNKNOWN] If you use your tongue, it will be easier.
+[01:18:26.029] [UNKNOWN] Just use your tongue.
+[01:18:30.239] [UNKNOWN] Just use your tongue.
+[01:18:31.239] [UNKNOWN] Yes.
+[01:19:17.449] [UNKNOWN] It doesn't matter if you're saying something directly.

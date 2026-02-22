@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# Week 05\n# Decision Trees &\n# Ensemble Methods\n\n决策树与集成学习\n\n[[Week05/notes|完整笔记]]","x":0,"y":250,"width":280,"height":200,"color":"6"},
+		{"id":"branch1","type":"text","text":"## Decision Trees\n决策树\n\n组成：\n- Root Node（根节点）\n- Internal Nodes\n- Leaf Nodes\n- Branches\n\n优势：可解释、易实现\n劣势：易过拟合、贪心\n\n[[Week05/notes#1) Decision Trees 简介|详细说明]]","x":350,"y":-40,"width":300,"height":380,"color":"3"},
+		{"id":"branch2","type":"text","text":"## Entropy & Info Gain\n熵与信息增益\n\nEntropy：\nH(Y) = -Σ pi log₂(pi)\n- 0 = 完全纯\n- 1 = 完全不纯\n\nInformation Gain：\nIG(Y,X) = H(Y) - H(Y|X)\n- 选 IG 最大的特征分裂\n\n[[Week05/notes#2) Entropy|详细内容]]","x":350,"y":380,"width":300,"height":400,"color":"2"},
+		{"id":"branch3","type":"text","text":"## Bagging\n自助聚合\n\n- Bootstrap 采样\n- 多模型并行训练\n- 投票/平均\n- 减少 Variance\n\nRandom Forest：\n- 多棵决策树\n- 随机特征子集 √p\n- 最常用的集成方法\n\n[[Week05/notes#Bagging|详细内容]]","x":720,"y":-40,"width":300,"height":380,"color":"5"},
+		{"id":"branch4","type":"text","text":"## Boosting\n提升法\n\n- 串行训练\n- 每轮关注上轮错误\n- 减少 Bias\n\nAdaBoost：\n- Weak learner = Stump\n- 加权投票\n\n\"Bagging = 民主\nBoosting = 从错误学习\"\n\n[[Week05/notes#Boosting|详细内容]]","x":720,"y":380,"width":300,"height":380,"color":"4"},
+		{"id":"branch5","type":"text","text":"## 考试重点\n\n必考：\n- Entropy 计算 ⭐⭐⭐\n- Information Gain ⭐⭐⭐\n- 决策树构建 ⭐⭐⭐\n\n重要：\n- Bagging vs Boosting\n- 过拟合识别\n\n期中：Feb 23\n范围：Week 1-5\n\n[[Week05/Reminders|重点提醒]]\n[[Week05/vocabulary|术语表]]","x":1090,"y":120,"width":300,"height":400,"color":"1"}
+	],
+	"edges":[
+		{"id":"c-b1","fromNode":"center","toNode":"branch1","fromSide":"right","toSide":"left"},
+		{"id":"c-b2","fromNode":"center","toNode":"branch2","fromSide":"right","toSide":"left"},
+		{"id":"b1-b3","fromNode":"branch1","toNode":"branch3","fromSide":"right","toSide":"left"},
+		{"id":"b2-b4","fromNode":"branch2","toNode":"branch4","fromSide":"right","toSide":"left"},
+		{"id":"b3-b5","fromNode":"branch3","toNode":"branch5","fromSide":"right","toSide":"left"},
+		{"id":"b4-b5","fromNode":"branch4","toNode":"branch5","fromSide":"right","toSide":"left"}
+	]
+}

@@ -1,0 +1,148 @@
+project:
+  name: CSCI 6886 Big Data Analytics
+  profile: academic
+  language: en
+  created: '2026-01-14'
+roles:
+  SPEAKER_00: professor
+  SPEAKER_01: student
+markers:
+- exam
+- quiz
+- assignment
+- important
+- due date
+- homework
+- project
+- midterm
+- final
+sessions:
+- id: Week01
+  topic: Week01 - Introduction to Big Data
+  date: '2026-01-14'
+  status: completed
+  recordings:
+  - file: materials/recordings/Recording.m4a
+    status: completed
+    transcript: generated/Week01/transcripts/Recording_1/Recording.json
+    note: transcript broken (0 useful segments)
+  - file: materials/recordings/Recording_2.m4a
+    status: completed
+    transcript: generated/Week01/transcripts/Recording_2/Recording_2.json
+    note: transcript broken (minimal content)
+  - file: materials/recordings/Recording_3.m4a
+    status: completed
+    transcript: generated/Week01/transcripts/Recording_3/Recording_3.json
+    note: transcript broken (minimal content)
+  slides:
+  - file: materials/slides/Lecture 01-intro.pdf
+    status: completed
+  - file: materials/slides/CSCI 6886 V1_1 -Big Data analytics.pdf
+    status: completed
+  outputs:
+    mindmap: generated/Week01/Week01-MindMap.md
+    canvas: generated/Week01/Week01-Canvas.canvas
+
+- id: Week02
+  topic: Week02 - Python & PySpark Fundamentals
+  date: '2026-01-21'
+  status: completed
+  recordings:
+  - file: materials/recordings/Recording_4.m4a
+    status: completed
+    transcript: generated/Week02/transcripts/Recording_4/transcript.json
+  - file: materials/recordings/Recording_5.m4a
+    status: completed
+    transcript: generated/Week02/transcripts/Recording_5/transcript.json
+  handouts:
+  - file: materials/handouts/Python_Fundamentals_for_AI (2).ipynb
+    status: completed
+  - file: materials/handouts/PySpark_Fundamentals.ipynb
+    status: completed
+  - file: materials/handouts/Pyspark_Fundamentals_2.ipynb
+    status: completed
+  outputs:
+    notes: generated/Week02/notes.md
+    vocabulary: generated/Week02/vocabulary.md
+    qa-summary: generated/Week02/qa-summary.md
+    reminders: generated/Week02/Reminders.md
+    mindmap: generated/Week02/Week02-MindMap.md
+    canvas: generated/Week02/Week02-Canvas.canvas
+
+- id: Week03
+  topic: Week03 - K-means Clustering & Hierarchical Methods
+  date: '2026-01-28'
+  status: completed
+  recordings:
+  - file: materials/recordings/Week03/bigdata Recording.m4a
+    duration: ~1h 45min
+    description: Main lecture content (145MB)
+    status: completed
+    transcript: generated/Week03/transcripts/bigdata Recording/transcript.json
+  - file: materials/recordings/Week03/bigdata  Recording (2).m4a
+    duration: ~40min
+    description: Extended discussion or lab work (40MB)
+    status: completed
+    transcript: generated/Week03/transcripts/bigdata  Recording (2)/transcript.json
+  slides:
+  - file: materials/slides/Lecture 02-clustering(1).pptx
+    status: completed
+  handouts:
+  - file: materials/handouts/hierarchical_vs_kmeans.ipynb
+    status: completed
+  outputs:
+    notes: generated/Week03/notes.md
+    vocabulary: generated/Week03/vocabulary.md
+    qa-summary: generated/Week03/qa-summary.md
+    reminders: generated/Week03/Reminders.md
+    mindmap: generated/Week03/Week03-MindMap.md
+    canvas: generated/Week03/Week03-Canvas.canvas
+
+- id: Week04
+  topic: Week04 - PySpark DataFrame Operations (Review & Practice)
+  date: '2026-02-04'
+  status: completed
+  recordings:
+  - file: materials/recordings/Week04/bidata Recording.m4a
+    status: completed
+    transcript: generated/Week04/transcripts/bidata Recording/transcript.json
+  - file: materials/recordings/Week04/bidata Recording (2).m4a
+    status: completed
+    transcript: generated/Week04/transcripts/bidata Recording (2)/transcript.json
+  outputs:
+    notes: generated/Week04/notes.md
+    vocabulary: generated/Week04/vocabulary.md
+    qa-summary: generated/Week04/qa-summary.md
+    reminders: generated/Week04/Reminders.md
+    mindmap: generated/Week04/Week04-MindMap.md
+    canvas: generated/Week04/Week04-Canvas.canvas
+
+- id: Week05
+  topic: Week05 - Decision Trees & Ensemble Methods
+  date: '2026-02-11'
+  status: completed
+  recordings:
+  - file: materials/recordings/Week05/bigdata Recording.m4a
+    status: completed
+    transcript: generated/Week05/transcripts/bigdata Recording/transcript.json
+  - file: materials/recordings/Week05/bigdata Recording (2).m4a
+    status: completed
+    transcript: generated/Week05/transcripts/bigdata Recording (2)/transcript.json
+  - file: materials/recordings/Week05/bigdata Recording (3).m4a
+    status: completed
+    transcript: generated/Week05/transcripts/bigdata Recording (3)/transcript.json
+  slides:
+  - file: materials/slides/Lecture 03-Decision Trees.pptx
+    status: completed
+  - file: materials/slides/Decision tree_Examples.pdf
+    status: completed
+  handouts:
+  - file: materials/handouts/Decision_Tree_example.ipynb
+    status: completed
+  outputs:
+    notes: generated/Week05/notes.md
+    vocabulary: generated/Week05/vocabulary.md
+    qa-summary: generated/Week05/qa-summary.md
+    reminders: generated/Week05/Reminders.md
+    mindmap: generated/Week05/Week05-MindMap.md
+    canvas: generated/Week05/Week05-Canvas.canvas

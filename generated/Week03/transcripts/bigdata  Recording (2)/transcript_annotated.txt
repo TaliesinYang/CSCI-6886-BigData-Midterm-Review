@@ -1,0 +1,286 @@
+[00:00:00.000] [UNKNOWN] Distribute uniformly, right?
+[00:00:06.860] [UNKNOWN] If one point is distributed here, the second point shouldn't be here.
+[00:00:12.160] [UNKNOWN] It should be far from that.
+[00:00:15.179] [UNKNOWN] Let's say I have this point.
+[00:00:17.859] [UNKNOWN] The other point should be far from that.
+[00:00:20.260] [UNKNOWN] For example, here.
+[00:00:22.039] [UNKNOWN] Now I want to select the third.
+[00:00:25.660] [UNKNOWN] It shouldn't be closer to this one or this one.
+[00:00:28.679] [UNKNOWN] You need to distribute your n points, k points, uniformly.
+[00:00:41.679] [UNKNOWN] Every state should have its own center.
+[00:00:50.679] [UNKNOWN] Okay, not all the facilities in one side.
+[00:00:55.679] [UNKNOWN] Okay, it should be split.
+[00:00:58.679] [UNKNOWN] Okay, then it makes our work easier.
+[00:01:03.679] [UNKNOWN] Okay, so we have two methods.
+[00:01:09.680] [UNKNOWN] Random initialization, we can take that way, but it has its own cost.
+[00:01:17.180] [UNKNOWN] Maybe all the points are closed each other.
+[00:01:20.680] [UNKNOWN] or uniform redistribution.
+[00:01:24.680] [UNKNOWN] If you have one point here, the second point should be around here.
+[00:01:30.680] [UNKNOWN] Okay? So, which is the better method?
+[00:01:36.680] [UNKNOWN] So that's why we see here,
+[00:01:40.680] [UNKNOWN] uh, sorry, here, okay.
+[00:01:46.680] [UNKNOWN] So, if one point is random, the first point should be random, right?
+[00:01:51.079] [UNKNOWN] And then k minus points, other points, each as far away as possible from the previous points.
+[00:02:03.180] [UNKNOWN] The first point should be random.
+[00:02:08.379] [UNKNOWN] The other points should be as far as this one, maybe here.
+[00:02:16.680] [UNKNOWN] The paired one should be as far as from this view, maybe here.
+[00:02:23.680] [UNKNOWN] Okay And two points This helps us to distribute the point uniformly Make sense
+[00:02:35.004] [UNKNOWN] Yes?
+[00:02:37.004] [UNKNOWN] Ok.
+[00:02:38.004] [UNKNOWN] So, the first step is to initialize our clusters randomly or using this method.
+[00:02:48.004] [UNKNOWN] It's kind of like smarter than random.
+[00:02:53.004] [UNKNOWN] And after initialization, until the convergence, what we need to do, for each point we assign
+[00:03:07.004] [UNKNOWN] it to the cluster whose current centroid is the closest.
+[00:03:12.004] [UNKNOWN] Take each point and see that it's closer to each of those prototypes.
+[00:03:18.004] [UNKNOWN] Assign that.
+[00:03:20.004] [UNKNOWN] And then we update our centroid by taking the average of points within the pitchfomaster.
+[00:03:27.004] [UNKNOWN] And again repeat step 2.
+[00:03:30.004] [UNKNOWN] After updating the center, its members should be updated as well.
+[00:03:38.004] [UNKNOWN] And we keep doing this step, repeat 2 and 3, until the center doesn't change.
+[00:03:47.004] [UNKNOWN] Okay, until the center doesn't change, then you can stop it.
+[00:03:51.204] [UNKNOWN] Or maybe you can say after 50 steps, 100 steps.
+[00:03:55.204] [UNKNOWN] Stop, okay?
+[00:03:57.204] [UNKNOWN] So convergence means that points both move between the clusters
+[00:04:01.204] [UNKNOWN] and centroid states.
+[00:04:08.204] [UNKNOWN] Okay?
+[00:04:11.204] [UNKNOWN] Any questions?
+[00:04:17.004] [UNKNOWN] Okay.
+[00:04:24.004] [UNKNOWN] What is the best case?
+[00:04:31.004] [UNKNOWN] What is the best case?
+[00:04:38.004] [UNKNOWN] What is the best case?
+[00:04:43.004] [UNKNOWN] question
+[00:04:45.004] [UNKNOWN] what is this
+[00:04:47.004] [UNKNOWN] number of clusters
+[00:04:49.004] [UNKNOWN] is it 2
+[00:04:51.004] [UNKNOWN] 3
+[00:04:53.004] [UNKNOWN] yeah here I know that it 2 right For this one it should be true
+[00:05:05.009] [UNKNOWN] But my data is not always like this.
+[00:05:08.009] [UNKNOWN] Maybe it's complicated, or it's more than 2D,
+[00:05:13.009] [UNKNOWN] that I can't look at the data.
+[00:05:16.009] [UNKNOWN] Here, if I look at the data, I know that this should be wrong.
+[00:05:20.009] [UNKNOWN] I don't think they do this, though.
+[00:05:23.009] [UNKNOWN] I think it's important to learn and gain.
+[00:05:27.009] [UNKNOWN] So, the problem is like, usually we say that how many times it is.
+[00:05:35.009] [UNKNOWN] So we need to see how I can automate this one.
+[00:05:39.009] [UNKNOWN] To see what could be the best case.
+[00:05:43.009] [UNKNOWN] I see some of you guys, what was your idea?
+[00:05:47.009] [UNKNOWN] Yeah, let's see your idea. What was your idea?
+[00:05:51.009] [UNKNOWN] We try to use a different number of cases and calculate the distance from each point
+[00:05:58.009] [UNKNOWN] of the center of the cluster and then compare absolute error to the top of the wall.
+[00:06:05.009] [UNKNOWN] Okay. So, okay, good. So let's start, for example, you have some data points.
+[00:06:11.009] [UNKNOWN] Okay. The minimum thing I can do is selecting two clusters.
+[00:06:18.009] [UNKNOWN] Let's for example, let's see for example this.
+[00:06:25.009] [UNKNOWN] For example this one.
+[00:06:44.009] [UNKNOWN] So I have these points.
+[00:06:47.009] [UNKNOWN] This is my data points.
+[00:06:50.009] [UNKNOWN] I start with two clusters
+[00:06:52.009] [UNKNOWN] maybe one cluster here
+[00:06:58.009] [UNKNOWN] and another cluster here
+[00:07:00.009] [UNKNOWN] if I start with two clusters at the end
+[00:07:06.009] [UNKNOWN] maybe this
+[00:07:10.009] [UNKNOWN] one cluster and this is going to be the second cluster
+[00:07:14.009] [UNKNOWN] So for k equal to I apply k and run the k only Okay And then 1 became is 3
+[00:07:44.014] [UNKNOWN] ok, let me discuss about this
+[00:07:47.014] [UNKNOWN] for k equal 2, I did something like this
+[00:07:50.014] [UNKNOWN] And what I do, I check that, this is the center for example, and this is updated center
+[00:07:57.014] [UNKNOWN] Ok
+[00:08:00.014] [UNKNOWN] I check that what is the distance of each point with its center
+[00:08:08.014] [UNKNOWN] Right?
+[00:08:10.014] [UNKNOWN] Whenever, like that metric is smaller, it shows that my clusters are compact each other
+[00:08:18.014] [UNKNOWN] each other. So for each cluster I measure the distance between the center and each point.
+[00:08:33.014] [UNKNOWN] something like this
+[00:08:35.014] [UNKNOWN] x i minus center
+[00:08:40.014] [UNKNOWN] ok x i minus center j
+[00:08:46.014] [UNKNOWN] ok and I do x squared
+[00:08:50.014] [UNKNOWN] if I go for all the centers I do this
+[00:09:00.014] [UNKNOWN] What gives me what it returns?
+[00:09:05.014] [UNKNOWN] The difference between each point and center.
+[00:09:12.014] [UNKNOWN] So for example, for this one it's going to show how much is the total distance between each point and its center.
+[00:09:21.014] [UNKNOWN] And here, same thing.
+[00:09:23.014] [UNKNOWN] And then I have some ratio of this.
+[00:09:26.014] [UNKNOWN] I calculated that one for k equal to for example it's getting I don't know 500.
+[00:09:36.014] [UNKNOWN] Ok, let's make it all.
+[00:09:42.014] [UNKNOWN] Ok, for e squared.
+[00:09:50.014] [UNKNOWN] So here is 500.
+[00:10:00.000] [UNKNOWN] 500
+[00:10:02.000] [UNKNOWN] Then what I do, I increase 2
+[00:10:06.000] [UNKNOWN] I increase 2 to 3
+[00:10:10.000] [UNKNOWN] What does it mean?
+[00:10:12.000] [UNKNOWN] It is a relevant tool
+[00:10:14.000] [UNKNOWN] I select one more
+[00:10:16.000] [UNKNOWN] One more
+[00:10:18.000] [UNKNOWN] So maybe it's going to be something like this
+[00:10:22.000] [UNKNOWN] Something like this
+[00:10:24.000] [UNKNOWN] For that one
+[00:10:26.000] [UNKNOWN] So if I'm paying quality 3, also I apply 10 mins and check this value.
+[00:10:33.000] [UNKNOWN] Which is, it should be small.
+[00:10:38.000] [UNKNOWN] Ok?
+[00:10:39.000] [UNKNOWN] So what we do, again maybe I can normalize that one by number of clusters.
+[00:10:47.000] [UNKNOWN] So let's say it should be 400.
+[00:10:52.000] [UNKNOWN] So it's going to be 3 and then 400.
+[00:10:59.000] [UNKNOWN] I keep doing this. So for k equals 4, it's for example 200.
+[00:11:08.000] [UNKNOWN] For k equals 5, this is 180.
+[00:11:15.000] [UNKNOWN] and I notice that after that, again it is 180.
+[00:11:22.000] [UNKNOWN] This is again 180.
+[00:11:25.000] [UNKNOWN] Ok?
+[00:11:26.000] [UNKNOWN] So after 4, it is 200.
+[00:11:32.000] [UNKNOWN] And then after 5, it's 180.
+[00:11:37.000] [UNKNOWN] And 180.
+[00:11:40.000] [UNKNOWN] Ok?
+[00:11:42.000] [UNKNOWN] okay and then 180 okay if i draw this it's going to be something like elbow
+[00:11:54.480] [UNKNOWN] elbow shape it's going to be elbow shape okay so what i see that what is the what is there
+[00:12:00.879] [UNKNOWN] i'm learning here it shows that if you increase the number of clusters it doesn't change it doesn't
+[00:12:11.519] [UNKNOWN] change. So that means that here is cut point.
+[00:12:18.519] [UNKNOWN] Cut point.
+[00:12:20.519] [UNKNOWN] Cut point.
+[00:12:21.519] [UNKNOWN] Whenever it going to be collapsed the first point you can take and that is our optimal for optimal pain This one is optimal
+[00:12:36.999] [UNKNOWN] It says, this is the method that in practice we do like this.
+[00:12:43.999] [UNKNOWN] Otherwise I don't know what would be the best thing.
+[00:12:47.999] [UNKNOWN] This slide is talking about the set.
+[00:12:54.999] [UNKNOWN] How to select the first k. Try different k's.
+[00:13:01.999] [UNKNOWN] Starting with 2, we can get the change in the average distance of centroid.
+[00:13:08.999] [UNKNOWN] As k increases, the average falls rapidly until right k.
+[00:13:15.999] [UNKNOWN] Okay.
+[00:13:16.999] [UNKNOWN] On the ultimodic.
+[00:13:17.999] [UNKNOWN] Can its parts change a little or its pendants are going to be too long.
+[00:13:22.999] [UNKNOWN] Okay?
+[00:13:23.999] [UNKNOWN] Let's do that.
+[00:13:24.999] [UNKNOWN] Okay.
+[00:13:25.999] [UNKNOWN] Thanks.
+[00:13:45.999] [UNKNOWN] If I have 2, it's not good. If I have 2, it's not good. If I have 2 much, it's not good.
+[00:13:58.999] [UNKNOWN] But this one is good, right? Because I see that it means 3 clusters.
+[00:14:06.999] [UNKNOWN] only two clusters, maybe I missed something
+[00:14:11.999] [UNKNOWN] a super long cluster, another cluster
+[00:14:14.999] [UNKNOWN] so k is important
+[00:14:16.999] [UNKNOWN] how I can get
+[00:14:18.999] [UNKNOWN] we can look at the data visually
+[00:14:22.999] [UNKNOWN] it's not always like this, maybe it's more than 2D
+[00:14:26.999] [UNKNOWN] and the solution is very helpful
+[00:14:30.999] [UNKNOWN] if it's too many, it's not good
+[00:14:34.999] [UNKNOWN] So we have 4 here, but I know that it's too much, right?
+[00:14:41.239] [UNKNOWN] It's kind of like too much doing, like we are making fine granular.
+[00:14:48.419] [UNKNOWN] Okay, so we don't need this much.
+[00:14:53.579] [UNKNOWN] This can be one cluster other so three clusters are less cluster
+[00:15:10.398] [UNKNOWN] about the shortcoming of K-mins, I mentioned that
+[00:15:15.398] [UNKNOWN] convergence of K-mins
+[00:15:18.598] [UNKNOWN] heavily depends on the initial
+[00:15:21.598] [UNKNOWN] centralize. Okay? It can be arbitrary. If it's arbitrary, it means that it's completely
+[00:15:30.598] [UNKNOWN] randomly. It's going to be bad. Right? Because it takes time. They need more time to find
+[00:15:39.598] [UNKNOWN] an actual location. There are other methods. One was, I mentioned that, like PPK, the performance.
+[00:15:50.598] [UNKNOWN] So, it's one point at random and k minus one point apart from each other.
+[00:16:01.918] [UNKNOWN] This method is called k means plus plus.
+[00:16:06.838] [UNKNOWN] Okay, so we have to be random or first point randomly and then assign others like a unit
+[00:16:15.738] [UNKNOWN] or a state.
+[00:16:16.278] [UNKNOWN] So that method is called payments plus plus.
+[00:16:31.278] [UNKNOWN] So it means that we get a small sample points first and then cluster them by any algorithm.
+[00:16:38.278] [UNKNOWN] any algorithm? We have different ideas behind that. Okay, so, what this one tells, okay,
+[00:16:54.278] [UNKNOWN] don't forget about that one, the one you need to do for distribution, it's not the k-min.
+[00:17:01.278] [UNKNOWN] So the k-men is this.
+[00:17:03.538] [UNKNOWN] Pick a small sample of points.
+[00:17:06.178] [UNKNOWN] Okay.
+[00:17:06.998] [UNKNOWN] And then cluster them by one of the algorithms.
+[00:17:10.338] [UNKNOWN] The key hierarchical.
+[00:17:14.558] [UNKNOWN] Okay, this.
+[00:17:15.718] [UNKNOWN] Right.
+[00:17:16.358] [UNKNOWN] And then use the centroid.
+[00:17:18.378] [UNKNOWN] It's centroid as the seat.
+[00:17:21.398] [UNKNOWN] Okay.
+[00:17:21.918] [UNKNOWN] As the seat for next step Okay So what I mean is that we have lots of data and then we take sample of data not the whole
+[00:17:39.998] [UNKNOWN] data, we take the sample of data and then we try to cluster that one by for example
+[00:17:46.998] [UNKNOWN] When the prototypes are determined for that sample, we use that prototype as our initial prototype of payments.
+[00:18:01.998] [UNKNOWN] In other words, one step we apply something like the hierarchical, then its final prototype
+[00:18:14.998] [UNKNOWN] could be used as the initial prototype of the canvas.
+[00:18:19.998] [UNKNOWN] So that's the
+[00:18:21.998] [UNKNOWN] That's the
+[00:18:24.918] [UNKNOWN] For more information, visit www.fema.org
+[00:18:54.918] [UNKNOWN] Okay, let's just like to
+[00:19:14.918] [UNKNOWN] Okay, so
+[00:19:20.918] [UNKNOWN] Suppose I have these two data sets.
+[00:19:23.918] [UNKNOWN] Ok, I have this one and this one.
+[00:19:27.918] [UNKNOWN] So let's first focus on
+[00:19:31.918] [UNKNOWN] this one. If I apply k-means, what's going to happen?
+[00:19:41.918] [UNKNOWN] It's going to be a little shape, right? One cluster, the second cluster.
+[00:19:45.918] [UNKNOWN] What if I apply k-means on this?
+[00:19:52.918] [UNKNOWN] What would be the result?
+[00:20:00.000] [UNKNOWN] From this, upon this, it will be under this cluster, upon this, it will be under the second cluster.
+[00:20:13.000] [UNKNOWN] That means that K-means is good for this or not?
+[00:20:17.000] [UNKNOWN] No.
+[00:20:18.000] [UNKNOWN] It's not good.
+[00:20:19.000] [UNKNOWN] When K-means is good?
+[00:20:21.000] [UNKNOWN] K-means is good when our data is something like a circle, a separate circle, well separated.
+[00:20:29.000] [UNKNOWN] Well separated. Originally very separated. Something like this.
+[00:20:33.000] [UNKNOWN] But if our data is kind of like weird data
+[00:20:37.000] [UNKNOWN] It's weird, right? Something inside of something
+[00:20:41.000] [UNKNOWN] Right? Then
+[00:20:45.000] [UNKNOWN] The famous doesn't purple data.
+[00:20:49.000] [UNKNOWN] Make sense? So
+[00:20:53.000] [UNKNOWN] Our data should be something like this.
+[00:20:57.000] [UNKNOWN] to k-wins per formula.
+[00:21:01.000] [UNKNOWN] Okay?
+[00:21:03.000] [UNKNOWN] If it's like this, I can't
+[00:21:07.000] [UNKNOWN] run the k-wins on top of this one, right?
+[00:21:11.000] [UNKNOWN] If I apply k-wins on top of this, it's going to be separating two, for example, plus there,
+[00:21:18.000] [UNKNOWN] like this one and this one, and that's not the two.
+[00:21:22.000] [UNKNOWN] You always try to find the circles.
+[00:21:29.000] [UNKNOWN] Okay?
+[00:21:30.000] [UNKNOWN] So, that's why.
+[00:21:32.000] [UNKNOWN] Point assignment, which means aliens.
+[00:21:36.000] [UNKNOWN] Good.
+[00:21:37.000] [UNKNOWN] Then the clusters are nice.
+[00:21:40.000] [UNKNOWN] And convex.
+[00:21:41.000] [UNKNOWN] Convex.
+[00:21:42.000] [UNKNOWN] Convex shapes.
+[00:21:44.000] [UNKNOWN] Convex means like a circle or like a like what do you call them Like this
+[00:21:57.034] [UNKNOWN] Something like this.
+[00:22:04.034] [UNKNOWN] Right?
+[00:22:09.034] [UNKNOWN] So, the proper data is something like this.
+[00:22:14.034] [UNKNOWN] It's not exactly a circle circle, right?
+[00:22:18.034] [UNKNOWN] But the points are surrounded by one circle.
+[00:22:26.034] [UNKNOWN] Okay?
+[00:22:29.034] [UNKNOWN] So, it still fits.
+[00:22:32.034] [UNKNOWN] I'll be called that one.
+[00:22:39.034] [UNKNOWN] Thank you.
+[00:23:09.034] [UNKNOWN] Data should be in this format or it should be circle.
+[00:23:16.034] [UNKNOWN] This one is triple to this.
+[00:23:22.034] [UNKNOWN] This data is around the center.
+[00:23:26.034] [UNKNOWN] But if our data is like this it doesn matter So how about for this example This one is Peppel
+[00:23:45.068] [UNKNOWN] Kalins is okay.
+[00:23:50.068] [UNKNOWN] If you apply the agglomerative method to Peppel-Vell,
+[00:23:56.068] [UNKNOWN] this option here is k-means
+[00:24:02.068] [UNKNOWN] this option? hierarchical
+[00:24:06.068] [UNKNOWN] I can say that whenever k-means is ok
+[00:24:12.068] [UNKNOWN] you can apply the hierarchical as well
+[00:24:16.068] [UNKNOWN] but whenever k-means fails
+[00:24:20.068] [UNKNOWN] you have to do so
+[00:24:24.068] [UNKNOWN] Okay, so another rule.
+[00:24:28.068] [UNKNOWN] Nice shape, k-mins is okay. And also ablomerative method.
+[00:24:32.068] [UNKNOWN] Hierarchy is okay. If the shape is
+[00:24:36.068] [UNKNOWN] here, k-mins stays. Okay?
+[00:24:40.068] [UNKNOWN] So, that's why major rule. If it's
+[00:24:44.068] [UNKNOWN] nicely separated, we go with k-mins.
+[00:24:48.068] [UNKNOWN] If it's not, we go with hierarchy.
+[00:24:54.068] [UNKNOWN] Any questions?
+[00:25:24.068] [UNKNOWN] A1 and A2 means nuclear Euclidean distance Euclidean distance for absolute error
+[00:25:32.102] [UNKNOWN] this one is absolute error and this one is the error spread
+[00:25:37.102] [UNKNOWN] and if it is non Euclidean we go with doter
+[00:25:41.102] [UNKNOWN] And...
+[00:25:45.102] [UNKNOWN] Yeah, that's
+[00:25:47.102] [UNKNOWN] a good question.
+[00:25:49.102] [UNKNOWN] For this part,
+[00:25:51.102] [UNKNOWN] memory cluster
+[00:25:53.102] [UNKNOWN] is related to
+[00:25:55.102] [UNKNOWN] the
+[00:25:57.102] [UNKNOWN] I don't know.
+[00:25:59.102] [UNKNOWN] One of
+[00:26:01.102] [UNKNOWN] these algorithms
+[00:26:03.102] [UNKNOWN] and
+[00:26:05.102] [UNKNOWN] that's not
+[00:26:07.102] [UNKNOWN] possible.
+[00:26:09.102] [UNKNOWN] Yeah, I think we color everything.
+[00:26:24.102] [UNKNOWN] We discuss about everything which was required up to...
+[00:26:29.102] [UNKNOWN] to the other method of Mustang, which is an extension of tables, but for larger time.
+[00:26:43.102] [UNKNOWN] Any questions?
+[00:26:48.102] [UNKNOWN] No questions?
+[00:26:53.102] [UNKNOWN] Okay, so for next week, don't forget about the assignment that you're supposed to do.
+[00:27:01.102] [UNKNOWN] That's it for today. If there is no question, we can close.
+[00:27:07.102] [UNKNOWN] Okay, thank you.

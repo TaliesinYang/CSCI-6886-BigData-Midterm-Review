@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# Week 01\n# Introduction to Big Data\n\n大数据导论","x":0,"y":200,"width":280,"height":160,"color":"6"},
+		{"id":"branch1","type":"text","text":"## Big Data 3V\n\n**Volume**（数据量）：\n- TB/PB/EB 级别\n- 传统数据库无法处理\n\n**Velocity**（速度）：\n- 实时/近实时数据流\n\n**Variety**（多样性）：\n- 结构化/半结构化/非结构化","x":350,"y":-20,"width":300,"height":360,"color":"3"},
+		{"id":"branch2","type":"text","text":"## Hadoop 生态\n\nHDFS：分布式文件系统\nMapReduce：分布式计算\nYARN：资源管理\n\nSpark vs MapReduce：\n- Spark 快 100x\n- 内存计算\n- 支持 Python","x":350,"y":380,"width":300,"height":320,"color":"2"},
+		{"id":"branch3","type":"text","text":"## Apache Spark\n\n内存计算引擎\n- PySpark (Python API)\n- SparkSQL\n- MLlib\n\n优势：\n- 速度快\n- 易用\n- 统一平台","x":720,"y":-20,"width":300,"height":300,"color":"5"},
+		{"id":"branch4","type":"text","text":"## 课程结构\n\n评估方式：\n- 作业 (Assignments)\n- 期中考试 (Midterm)\n- 项目/期末\n\n工具：\n- Google Colab\n- PySpark\n- Python","x":720,"y":320,"width":300,"height":300,"color":"4"}
+	],
+	"edges":[
+		{"id":"c-b1","fromNode":"center","toNode":"branch1","fromSide":"right","toSide":"left"},
+		{"id":"c-b2","fromNode":"center","toNode":"branch2","fromSide":"right","toSide":"left"},
+		{"id":"b1-b3","fromNode":"branch1","toNode":"branch3","fromSide":"right","toSide":"left"},
+		{"id":"b2-b4","fromNode":"branch2","toNode":"branch4","fromSide":"right","toSide":"left"}
+	]
+}

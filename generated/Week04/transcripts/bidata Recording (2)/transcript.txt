@@ -1,0 +1,713 @@
+Maybe I'll get back later with this part, but body color is hierarchical like this, okay?
+So your engine is also going to be this part.
+Otherwise, if you have the time, you can get back and discuss about it in a little while, okay?
+So here we are with the case, and I'm going to let him discuss about the decision he made earlier.
+I recorded this slide so you can see.
+So what is the decision tree?
+So decision tree is a kind of like machine learning model.
+It's called the label data.
+In other words, it's a simple one.
+So that's where all the data, you're getting a format of x times y, okay?
+So I took x.
+You have x.
+And for x, you have the target size.
+Okay.
+So if I want to explain this part, first of all,
+I get the difference between classification and regression.
+You know about that one.
+All of you do know it all.
+In the regression problem, our target or our output is a real number.
+In classification, it's a category.
+Category A, B, C, not B, right?
+Or 1 and 0.
+Or whatever, right?
+So class A, B, C.
+But in real numbers, like the prediction of the prices, right?
+So it's the future.
+Right.
+The future is wrong.
+Okay?
+So for the data label, it's going to be in the format of x and y.
+Y is just one value.
+So x is a different color, right?
+One, two, no color.
+So that's why you see x is a vector.
+But y is this.
+It's kind of a vector or class name or a cell number.
+Category or maybe real number.
+Okay?
+So and of course, of x, our input can be binary.
+It can be category.
+It can be a real value.
+It can be anything, right?
+So for example, binary is considered as what?
+A system or a thing.
+Category.
+A system.
+And so on and so forth.
+Or maybe you want to create a model.
+You get your data and split that when it is performed.
+Like 80% has training data.
+20% have their own similar testing.
+You train your model on this product.
+Okay?
+So train on x as input, y as output, and then x back on our testing.
+So, in other words, test data is kind of like all the data that you have to know that you need to train in class, okay?
+So, you want to see that if I have x, if I have y, can I approximate the function f?
+It takes every x and wraps it through, it's corresponding to y, okay?
+Maybe we can find a function like this.
+The ideal function is the one that has, okay, no error, right?
+The prediction of the number and what we have in our label of data,
+or the execution of what's here.
+That's why you want to estimate the function, okay?
+And our goal is that if the training also has treated well on our unknown data, on our testing,
+we hope.
+Okay, so in words, here's that there's no generalization.
+If it works well on the frame, and it also is on the test, well,
+that means that our model is already saved and in generalization, okay?
+So, what we're getting is that it's pretty well on our training data, but not on the test.
+Okay, so there are a couple of important things.
+One of them is the cyber.
+I don't think that there's a lot of data set.
+I don't think that there's a lot of data, right?
+So, it's important, if your data, your data size is not good, you don't have enough data set,
+you can't train a good model, you can't expect to have a good model,
+because your knowledge is going to be limited to that much, right, so limited data.
+It's a big model, big data.
+Then you can, you can make a complex model.
+That's, that's actually understandable.
+It's increasing, right?
+So, because, like, suppose if you have more materials, more books, I don't know,
+videos, this is all, you can learn better.
+If you have just some materials, you're learning this kind of like simple, okay?
+That's why, like, size of data is important for us.
+We always try to have enough data.
+Okay?
+So, and the other thing is that, like, that's why, as today, like, all this data has grown large,
+and it is good because growing the data set helps us to improve the performance of the model.
+This figure, or this plot, shows this concept well.
+So, what it shows, it shows that, suppose,
+this is the size of data that we have, okay, millions, or millions of words, or whatever,
+and this is the accuracy of the model.
+So, we have four models here, the blue one, red one, green one, and, again, blue, whatever.
+And what we see is that the performance of the model with increasing the size of data is,
+is getting better, okay?
+Getting better.
+That's it.
+That's the story behind this, and some of the models, at first, they don't perform well,
+but after adding more data, they are getting better than others, okay?
+That shows that just to take away, the message here is that the more data is the stronger our model, okay?
+So, that's why, these days, we have enough data sets, so we have that opportunity
+to make our model better.
+Okay, so, this one is talking about the same thing.
+You see that when we have the number of examples, number of examples, again,
+the number of examples that we have, size of data set, if this one is in millions,
+whenever it's increasing, you know, the meaning, feeling that actually, performance of the model,
+okay, so, performance of the model is getting to be, you know,
+improved, okay, and, of course, if you have, sometimes, we have a model, like, for example,
+you have a neural network, it's not fine-tuned, or you have a PCM3, it's not fine-tuned, okay?
+So, of course, always, the model which is fine-tuned, airphones will, airphones better than the one
+which is, there isn't any fine-tuning, okay?
+Fine-tuning means that, find the optimal,
+a number of, for example, layers, or number of nodes, okay, or if you have decision tree
+that I am going to discuss, what is the optimal depth of the tree, okay?
+So, the two message here, first thing is that increasing the number of samples,
+including the model performance, the other thing is that, if you have fine-tuning,
+or hyperparameter tuning, the model doesn't change.
+It's getting like a, different.
+Okay?
+So, that's the first thing.
+The second, for example, if I, if I'm prepared well for something, like, and customize myself,
+for example, I'm going to interview, okay, if I make this example, maybe, but there's
+an emphasis here just to understand the importance.
+Okay, so, there's a job posting, right?
+Maybe I have enough knowledge, but I haven't prepared myself based on that job posting.
+I try to customize myself.
+I'm the same person, because I customize myself and see that, in that interview,
+what kind of questions may be asked, so I go and, and adjust myself based on that one.
+Of course, which one is, works better, I mean, without preparation, or after preparation?
+After preparation.
+After adjustment, right?
+That's the same thing.
+If you have two models, like the first model and second model, maybe,
+the background, both of them the same, but the first, the second one is an optimized version of the first one.
+So, this one shows the same thing.
+Okay?
+Any questions?
+So, there are two types of machine learning models.
+Some of those are called deep learning models, which are based on neural networks, maybe later.
+The other type are non-deep learning models.
+We call that one as traditional models.
+Okay?
+Okay.
+So, the question here...
+So, the question here is that, should we always use the deep learning models, the answer, or not, right?
+So, this is the question, we're going to talk about this answer.
+Always deep learning models, or sometimes we can use non-deep learning models, okay?
+It depends on the problem.
+The problem is the kind of, like, NLP, National Language Processing, okay?
+What we have in ChatGPT, this is stuff, or it's a kind of vision, like, face detection, object detection, this is stuff, image processing, okay?
+Majorly, we go with deep learning models, okay?
+Majorly, we go with deep learning models, because at the end of the day, no one asks you that, what happened?
+Why did you recognize this object?
+As, I don't know, as the cat, or as the dog?
+You can't explain that one, okay?
+You can't explain, because what I want to mention that, like, deep learning models is a kind of black box, okay?
+But they are accurate, more strong.
+That's why if somebody tells you that, why ChatGPT works well, I can't explain that one easily.
+I need to go more technical, you know?
+I mean, that's like, for people.
+For people who are not technical guys, like in this field, the explanation is a little bit difficult.
+But we know that that's accurate, I know that.
+So suppose that it's a kind of, like, black box.
+We have some input, we get some output.
+But that black box maps our input perfectly well, okay?
+So we don't care what's happening in there.
+Sometimes it's important for us.
+For example, I want, I have a credit score calculator.
+This is a calculation, right?
+Everyone knows about that.
+Everyone has a credit score, right?
+Here's a model behind it, and it goes based on your, I don't know, differencing, how much of your payments, right, how many accounts do you have, where do you live, this is all of them together, right?
+So this is your score between 300 to 500.
+And then, that model should be interpreted.
+If somebody asks me, why my credit score is like this?
+I can explain.
+If I am the developer of that model, I should be able to explain why.
+Okay?
+And it's important.
+There's a customer.
+Call, okay.
+So you are the institute, you know, sharing this information.
+My score is like this.
+Can you explain?
+Why my score is like this?
+Ask you, okay, how many accounts do you have?
+Yes.
+Did you pay your payments on time?
+Yes or no?
+Okay.
+Yes.
+Why I am not approving?
+Yes or no?
+Why?
+Why?
+Okay.
+Why?
+Yes or no?
+Yes.
+Okay.
+Is it fair?
+Okay.
+Yes or no?
+Yes.
+No.
+Yes.
+Okay.
+No.
+Okay.
+Yes.
+No.
+No.
+Yes.
+Okay.
+No.
+No.
+Yes.
+Yes.
+Yes.
+Yes.
+not approved, sometimes they can explain. And it's important, at least
+internally important. If, for example,
+I'm an employee there, and there's a customer who came to me
+and said, oh, you are not approved. And then my boss
+tells that, okay, what employee is not approved? I should be able to at least
+explain to my boss, okay? Because this model
+is interpretable. If they put customer service, I need to explain
+to my client as well, okay? So, in some contexts,
+in some fields, interpretability is important, okay?
+Majorly financial, insurance,
+and like this, which is working with money, this stuff.
+Interpretability is important. So, in those fields,
+we don't go with deep learning model. We go with traditional
+model. One of those traditional, it's not always going with
+deep learning solution.
+Majorly for NLP and, okay, and for NLP
+and vision, we know that traditional methods fails, okay?
+Decision tree fails. So, okay, we don't use that one. Let's use the
+neural network. But then the interpretability,
+explainability of the model is important. Don't go with the
+deep learning. That's it, right? And one thing is that
+if you want to make a good deep learning model, you need to have
+enough data.
+A traditional model is also sensitive to data, but not that
+much. If you have limited data, not limited, not
+big volume of data, still you can, you can implement
+a decision. That's what we are talking of here.
+Deep learning models often, often are
+too scarce, and they require lots of data, okay?
+So, however traditional models
+have that potential.
+It depends on the context, but in most of the areas, interpretability,
+understanding about how the model is important, how the model
+works is important, right? So, that's why, like, we think about
+decision tree, okay? Decision tree is kind of like C language,
+okay? C language here. We have different, you know, we have
+different, you know, we have different, you know, we have different
+children of C language, like C++, C sharp, Java, okay?
+All of them are under the same category, with different, I don't know,
+like, in different faces, okay? So, decision tree is the parent,
+is the fundamental. You need to know how does it work to understand
+how random bars work, how the gradient, uh,
+X-tubules work, okay? Or gradient-based decision tree.
+Okay? So, there are some advanced versions of decision trees, okay?
+But, the parent, or father, or mother of all of them is important for us.
+What is the decision tree? If you understand decision tree,
+ascending for generalization to, uh, random forests, you're gonna see this, okay?
+But, if you want to start with random forests first, you're gonna see that,
+see, okay, what is the decision tree itself? So you're going to get back. That's why.
+That's why. We start with studios, then go to random forests, and this is it. We're seeing
+here is, this here is not new, okay? This is started from 1980s, okay? It's a traditional
+model in one way, but it's very useful. It's still, as I mentioned in the financial
+institute, the base model is based on it. So let me explain. The decision tree has
+its name called, it's kind of like a tree, okay? So you have a tree, like a binary tree,
+right? And then you have some branches or ways. Yes, go this way. No, go this way. And
+again, it does this, this condition met. Go here. Otherwise, go here, okay? So it's
+format here is something like this, right? Like a tree. And in each node, you have some
+condition. For example, is the value of x is greater than this territory? Yes, then
+go here. Otherwise, go here. And then, if you are here, you check another condition.
+So like some rules. If this one is met, and this one is met, and this one is met, then
+all the, all the, all the, all the, all the, all the, all the, all the, all the, all the,
+it is like otherwise okay so it's some some rules but in the format of our visualization
+like three so for example suppose we have data set like this okay these are positive cases
+and these are the negative so positive or negative means that i don't know like depends on that
+like for example we have some patient right and we are checking uh from this patient
+for example like cancer or something okay these are positive and these are negative
+mainly positive lists right but suppose this or we have two type of customers
+these positives are the ones that risky customer these are not risky okay
+so
+again the number of risky customers are not too much laterally right
+but again depends on the content so we have two class two categories positive and negative
+okay so and for each data item we have two features x1 and x2 okay x1 and x2 okay for example we see that
+here
+like for example for this positive x2 is 50 and this x1 is 10. just example right so what we want
+to do i want to see that can i uh learn in line learn in line to separate these two apparently
+not right because you see that if i have a line like this like suppose something like this that's
+not a strong separator because some of those positives here some of those here
+so i can't i can't say they're linearly they are separable okay maybe i can think about
+some non-linear something like and like this get this right but it's not easy but you see that we
+can answer this well okay so again our data is to know this well you can fix it or you can fix it
+dimension data, x1 and x2, and our class label is positive and 1 and 0, positive and negative.
+Okay. I can think about this, okay? I'm thinking about this perspective or this, let's say,
+mindset. I see that, like, in some of these positives, it's less than e2, and at the same
+time, their x1 is less than e1, okay? Some of the positives, I see that they are located
+here, their x2 is greater than e4, but their 2 is less than distribution, okay? So, and
+also for others, like, if I want to talk about the negatives, negatives are the ones that
+for them, x2 is greater than e3, and their
+x1 is greater than e1, okay? Here, this one is the ones for which x2 is greater than e4,
+but their x is less than distribution, which is negative, okay? So, how many types of rules
+do you can see here? How many types of rules, or, let's say, putting your condition, you
+can imagine here. Six, right? One, two, three, four.
+So, then, we're going to have one, two, three, four, five, and six, okay? For example, what
+does this fact tell? It tells that if x1 is less than e1, less than e1 means all these
+areas, okay? And x2 is x2, which is this, is less than e2, it's going to be positive.
+This area is positive.
+Okay? Here, x1 is less than v1. No, it's not. Here, false. It's false. Here, it's okay.
+It's not, okay. And then, let's check its x2. Okay, x2 is this one. Is the x2 is less
+than v3? No. So, it's going to be here. That means it's, otherwise, it's, so, here is
+false. It is false. For example, let's see that.
+What is this fact? x1 is less than v1. Yes. 2 is less than v2. Okay. x1 is less than
+v1 means all this area. And then, x2 is less than v2. And if I go based on this, it's going
+to be this positive. This one is going to be this negative. That's one and so on, right?
+Okay? x1 is this axis. How we can determine v1, v2?
+So, okay. Let's get here. Suppose that we know this ratio. Okay? v1, v2. How we know?
+We don't care. We don't know. Suppose that someone told me that, okay, if you want to
+separate this, cut from here, cut from here, cut from here, and cut from here. And then,
+I run, I see that there are six areas. Some of those are positive, some of those are negative.
+I can map each of these areas to one rule. So, right-hand side means that that condition
+is, left-hand side says that that condition is, okay? So, for example, the first condition.
+The first condition says that x1 is less than v1. x1 is less than v1. Okay. x1 is here.
+Is this less than v1? Okay. So, suppose that...
+That's the area that you're going to discuss about this area. Okay? So, for this area,
+x1 is not less than v1. It's greater than v1. Okay? That's false.
+And here. And here, we've got for all these data. Okay. So, here, the question is that,
+is x2 is less than v3? Then, that's positive. If it's false, then we can continue. So, in
+general, six rules. You can't do anything. You have to find the right one. So, that's
+what we wanna do. So, here is the question. What is x2? Name your first variable. All right.
+There's going to be six rows, and that's why it's called, okay, just modeling here, modeling using some words.
+Any questions?
+What is the challenge here?
+Constructed decision tree itself, right?
+How do we make this?
+Or in other words, how do you split this, guys, right?
+Constructed decision tree is the most challenging.
+What is the optimum?
+What is the best?
+In other words, creating this decision tree or creating this equation is important.
+That's the, that answers how we train our decision tree, okay?
+Constructing decision tree means how we train our decision tree, how we create our major challenge, okay?
+So suppose that we have this decision tree trained already.
+Now we want to predict.
+So for prediction, the only thing is that.
+We need to take one point, one sample point, for example, one sample point here, and then pass it to this decision tree.
+It's going to map you to one of these samples.
+It's your prediction.
+But how we create this decision tree is the training.
+So first thing is that we need to know how to train this.
+And then we can base on that.
+A trained model.
+We can map every data point.
+We can predict every data point.
+Map it to one target.
+A positive or negative.
+That's the most challenging.
+How to construct this decision.
+Any questions?
+Any questions?
+Okay.
+So what do you suggest to create this decision tree?
+How we can create it?
+In each step, suppose that we're starting from one point.
+And then we are doing from top down, right?
+Try to add some.
+Step by step, you want to start from here, then go to this, then go to this, right?
+Step by step, you want to create a condition.
+What is the best condition in each step to you?
+What do you want to see?
+Is this one better for you?
+Okay, suppose you have 100 samples, and then some of those are in this way, and some of those are in this way, okay?
+Okay.
+Okay.
+Let's make it like this.
+You have a condition.
+And this condition takes your data and split it into two parts.
+One data point here, 99 data point here.
+Is this one pure?
+Or if we have 50-50, is it better?
+50-50.
+Okay.
+Why is 50-50 better?
+If it's 50-50, it means that I have 50 samples here, I have 50 samples here.
+So I need to think about this 50.
+I need to break down this 50 and this 50.
+But if I have just one here, 99 here, I don't think about this, because that one is already done.
+Just thinking about 99.
+So this is the idea.
+So the idea here is that in each step, we are looking for a condition which reduce the variability, variability of hand, hand, right?
+Okay.
+Left side and right.
+And let me say, we want to reduce the variability.
+That means that if on the left-hand side, our data is more pure, means that very close to each other, like, suppose that I did some split.
+And all the values, x's I have here is around one point, like something like this, 1.1, 1.2, 1.3, 0.9, around one, okay?
+So is it good type of a split, or something like this, I have 10, 90, 20, 30, it's not good, the second one is not good, because the data is variable, right, and then I can't decide in that point, I need to go further, okay?
+So my point here is that, the good split is that, like, main power data converges, like, the data sets, they're close to each other, that's called a purity, means that the data should be pure, that means they're close to each other.
+When you say they're close to each other, it means that the variability is higher or less, less, they are close to each other, variability over time.
+Okay?
+So that's the point.
+Okay?
+So sometimes we call variety as standard division, okay?
+Standard division means exactly variety, variance or standard division is the same thing.
+So the variety, how much our data is close to average.
+If the variance is higher, means that I have one point here, the data are, like, distributed everywhere.
+When the variance is low, means that I have an average point, and all the points are around there.
+So that's the standard division average.
+What is important for me is that the subset that I created based on that condition should have less variability.
+Because less, when they have the less variance, means that they are pure, they are from the same type, right?
+That's the story behind decision tree.
+So, in this step, what we're going to do, we're going to try to keep, based on a condition,
+such that, like, our data is getting pure.
+Okay, let's look at this example.
+I have 100 samples.
+Here's a condition here.
+10 of those are, for 10 of those, x1 is less than 1.
+Okay?
+The variability is not too much.
+They are close to each other.
+I can say that for all of them, the output is this value.
+I don't need to further delete it.
+Okay?
+But here I have 90.
+Okay?
+And if I apply this condition, 45 goes here, 45 goes here.
+It's not too discrete.
+Right?
+It's because it's half-half.
+Okay?
+It's not something like, if that was something, like, 90 was something like, again, 9 was on one side, 81 was on one side, that was better than 45.
+Because when we have 9 on one side, we can stop here for that 9.
+We just continue there, and we'll take the 1.
+But right now it's 45, 45.
+I need to extend both subtrees.
+You know what I mean?
+Like, if my data is getting pure somewhere, the number of steps that I'm going to follow, the number of conditions I'm going to need is less.
+Okay?
+My decision tree is complete earlier.
+So, as you see here, this is 45.
+Based on this condition, 15 is here.
+Still, I need to split this quickly.
+Okay?
+So, 25, 20.
+It's not quick.
+Almost half-half.
+But this one at least is better than this.
+Because this one is completely half-half.
+This one is not, like, it's a ratio, like, double here.
+Right?
+So, .
+Okay.
+So.
+So, we get back to doing this.
+But let's explain here.
+All these three.
+Okay?
+That's the same decision.
+Take a formula here.
+Okay?
+This formula is very important.
+Okay?
+So, don't confuse them.
+So, what is important here is that.
+Like, suppose our problem is a regression.
+It's not classification.
+It's just regression.
+And then we want to predict something, like, price will come up.
+Okay?
+So, if you want to construct a decision tree, there are two questions.
+Which features I should take here?
+Should I take X1 or should I take X2?
+Suppose it's X1 and X2.
+In this condition, in each step, you want to decide who's in.
+Which condition could be decision based on X1 or X2?
+And what is the threshold?
+What is the comfort for that X1?
+For example, I have decided to take X1.
+What is the threshold of this?
+I need to determine the future.
+And what is the threshold?
+Here, again, we decided to take X2.
+So, what is the threshold?
+So, in other words, we want to know that which condition is good.
+So, the importance is in the purity.
+Purity of the data.
+In that.
+The best is purity.
+It's a kind of a greedy algorithm.
+In each step, we're going to take the condition which makes my data pure.
+Not like a path.
+Like, small part here, maybe the rest in other way.
+It's much better than that.
+Okay?
+That's called pure.
+So, this is formula here.
+Okay?
+So, suppose that you have some data.
+100 data.
+You've got the variability.
+You've got the variability.
+Okay?
+So, or variance.
+And then, you have this condition.
+Suppose you have this condition.
+You have this condition.
+You want to see that in this step.
+Should I take this condition or this condition?
+Okay?
+That's the question.
+What you need to consider here is that you want to see that in each split, in that step,
+how much my data is getting pure.
+Okay?
+In other words, how much the variability of initial data is reduced.
+For example, here I have 100 data.
+I check its variability.
+Give me one number.
+Okay?
+It's color.
+And then, I apply this condition.
+It gives me two datasets.
+One here, one here.
+I check the variability here, the variability here, and apply those variability on this
+formula.
+For example, at first, the variability was 100.
+The variability of this one is 10.
+The variability of this one is, for example, 25.
+100, I have 100 data attributes.
+The variability is something like 50 by 0.
+After this, please, the variability here is 2.
+The variability here is 40.
+How much is the variability of year plus year?
+40.
+What you need to do, you need to minus this 50, and minus this 50 should be minus 42.
+Here's another scenario.
+You have, again, initial data set, variances.
+And rather than this,
+rather than this, you use another condition.
+And it splits your data in two parts.
+But in this part, the variance is, the variance is like, for example, that was 8, right?
+40, okay.
+40, okay.
+So here is 25, and here is 25, okay?
+Then, what would be 50 minus 25 minus 25?
+Okay.
+It's going to be 0.
+So in the first one, after applying the variance of these two, I got 8.
+But in the second one, I got, which one is bigger?
+The first one is bigger.
+Because, you know, it's reduced.
+Because after that, it gives me a big number for this, right?
+Forget about this.
+Forget about this.
+Forget about this.
+Just variance of D is the initial variance, 50.
+D1 is my left side, 3.
+Variance of D1 is something like 25.
+And variance of D right is 25, okay?
+50 minus 25 minus 25 is getting bigger.
+This is the second scenario.
+In the first scenario, this part was, I believe, 42.
+And this one was?
+It was, excuse me, 8.
+Okay.
+The first scenario is bigger.
+Why?
+Because it's reduced.
+It reduced my variance.
+Okay?
+The initial variance is reduced better.
+So, and this is called a purity.
+Let's make an example.
+There is a ground following.
+Okay.
+So, this is the same formula, right?
+The formula for variance is that, just the difference between each point and the average.
+Click that one and then take the divided by number of data points, okay?
+So, you want to maximize, maximize this score.
+In other words, you want to reduce the perform variance, okay, to find the best system.
+So, let's take this example, okay?
+So, this is the data set, and I want to try this system.
+Based on this size, I want to predict the price.
+Okay, this one is our target.
+I have two features, size and height, okay?
+So, these are our candidates for conditions.
+So, let's say that there is a condition like this, size is less than 1,000.
+And based on this, I want to calculate how much is this score, okay?
+Clear?
+So, what is clear or not?
+Okay.
+So, this is my data set.
+I want to make a decision to predict the price.
+We don't need this.
+What we need, we want to say that, okay, you want to keep your decision free.
+Your decision should be based on size or height.
+Let's say I say, okay, it should be based on size.
+I want to try that, okay?
+And this is the condition.
+Okay.
+So, based on this condition, in the left side, how many data items do I have?
+I have this two, which is less than 1,000.
+And I have four items, which is greater than, bigger than, okay?
+So, they are not, in fact, this is false.
+And when it's false, it goes to the right side.
+Okay.
+Okay.
+So, I have two data.
+I have two data items here.
+And then, four data items here.
+Okay.
+What I need to do, I need to find the variance of these two and variance of these four.
+And, of course, first I need to know what is the variance of four.
+Okay.
+So, for these two data points, the average is this.
+Okay.
+Average of this.
+Right.
+The average is 206.
+The variance is 225.
+Okay.
+So, how we calculate the variance is based on this one.
+Okay.
+Every point minus its average.
+And then, it's squared and divided by the number.
+Okay.
+I did the calculation for this one as well.
+So, the average of this two-millimeter item is 267.5 and the variance is this.
+Okay.
+So, I've got the variance for what?
+For left decision three and four, right decision.
+Okay.
+I have this value and I have this value.
+What I mean is the variance of four points.
+All the data points.
+When I mean all the data points, it means that all together.
+So, the average of all the data points together in the current group is 233.
+And the variance is this.
+Okay.
+So, what I require is that I want to see that how much reduction on this variance I can get.
+Right.
+So, that's why.
+Based on this equation, say that 80 variance of total.
+This is so four.
+Which is 4,030.
+Okay.
+And multiply that by how many data points.
+One, two, three, four, five, six.
+Okay.
+Six times.
+This dot is times.
+Okay.
+This is times.
+Okay.
+So, six times this value minus how many data points we see here.
+Two times 255 minus four data points times 2,421.
+Okay.
+Okay.
+If you do this calculation, it's going to be.
+It's going to give you 14,000, right, 14,000 pages, okay.
+So, you have to apply this formula, okay.
+Let's take, say, another screen.
+Suppose that rather than this screen, listen, listen, okay.
+So, suppose that rather than this screen, you want to put it on side.
+But your ratio rather than 1,000 is 200.
+Then how many data points are you going to have?
+How many data points are you going to have on the left side?
+Three data points, okay, these three, and three here, okay.
+So, for these three data points, the variance is this one.
+Three data points, the variance is this one.
+And then I apply the same thing, okay.
+Three times this and three times this, okay.
+And I subtract minus four.
+That is the difference between the two.
+You see, when I subtract this from the original , right, it gives me this one.
+Okay. This one is bigger.
+The second one is bigger.
+This one is bigger.
+Then it shows that this condition is better than this.
+So, it's built based on .
+Rather than one percent, okay.
+So, what will be the .
+The .
+decision please okay the first step is that is it less than 400 yes or no okay so if it's yes
+we take the average of the points like average all the points that we have this is here
+and for right we can consider or we can split it we can split it okay so for now like okay so now
+let's try to size this and take on this okay in that case okay so i think we have a turn
+the first step then here we want to continue continue and go to the other one like something
+like this we want to see that can we make something this is the first step we did right
+and we're going to go to the next step and next step so how we can determine okay i think for now
+good at least we have some final understanding of what is the decision thing so the best content
+like if i want to make this story short the best condition in each step is the one that like the
+reliability of my coins is uh radius when it's really small that means that like this number
+is getting uh
+bigger number okay in other words we need to that we are
+looking for the purity okay let me explain that for a continued discussion on the next
+session so yeah you can continue on this slide for you any questions yeah just give you this
+stuff on your side make it easier for everyone for me and also for yourself um i know that i
+i i didn't upload this upload it today so but yeah
+at least you have now
+and you can study
+spatially spatially
+you can define how
+it uh
+like it calculated
+okay
+okay any questions
+all right good
+uh we can put up here

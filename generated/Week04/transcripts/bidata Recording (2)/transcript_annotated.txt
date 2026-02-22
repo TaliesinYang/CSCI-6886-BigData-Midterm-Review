@@ -1,0 +1,713 @@
+[00:00:01.300] [UNKNOWN] Maybe I'll get back later with this part, but body color is hierarchical like this, okay?
+[00:00:12.300] [UNKNOWN] So your engine is also going to be this part.
+[00:00:16.219] [UNKNOWN] Otherwise, if you have the time, you can get back and discuss about it in a little while, okay?
+[00:00:21.440] [UNKNOWN] So here we are with the case, and I'm going to let him discuss about the decision he made earlier.
+[00:00:30.750] [UNKNOWN] I recorded this slide so you can see.
+[00:00:34.250] [UNKNOWN] So what is the decision tree?
+[00:00:38.299] [UNKNOWN] So decision tree is a kind of like machine learning model.
+[00:00:43.950] [UNKNOWN] It's called the label data.
+[00:00:48.960] [UNKNOWN] In other words, it's a simple one.
+[00:00:53.219] [UNKNOWN] So that's where all the data, you're getting a format of x times y, okay?
+[00:01:00.840] [UNKNOWN] So I took x.
+[00:01:02.280] [UNKNOWN] You have x.
+[00:01:03.479] [UNKNOWN] And for x, you have the target size.
+[00:01:06.319] [UNKNOWN] Okay.
+[00:01:07.540] [UNKNOWN] So if I want to explain this part, first of all,
+[00:01:15.620] [UNKNOWN] I get the difference between classification and regression.
+[00:01:20.400] [UNKNOWN] You know about that one.
+[00:01:21.700] [UNKNOWN] All of you do know it all.
+[00:01:23.359] [UNKNOWN] In the regression problem, our target or our output is a real number.
+[00:01:30.680] [UNKNOWN] In classification, it's a category.
+[00:01:32.719] [UNKNOWN] Category A, B, C, not B, right?
+[00:01:35.560] [UNKNOWN] Or 1 and 0.
+[00:01:37.060] [UNKNOWN] Or whatever, right?
+[00:01:38.140] [UNKNOWN] So class A, B, C.
+[00:01:41.159] [UNKNOWN] But in real numbers, like the prediction of the prices, right?
+[00:01:45.019] [UNKNOWN] So it's the future.
+[00:01:46.299] [UNKNOWN] Right.
+[00:01:47.019] [UNKNOWN] The future is wrong.
+[00:01:48.620] [UNKNOWN] Okay?
+[00:01:49.439] [UNKNOWN] So for the data label, it's going to be in the format of x and y.
+[00:01:53.620] [UNKNOWN] Y is just one value.
+[00:01:55.939] [UNKNOWN] So x is a different color, right?
+[00:02:01.120] [UNKNOWN] One, two, no color.
+[00:02:03.659] [UNKNOWN] So that's why you see x is a vector.
+[00:02:07.329] [UNKNOWN] But y is this.
+[00:02:08.210] [UNKNOWN] It's kind of a vector or class name or a cell number.
+[00:02:14.979] [UNKNOWN] Category or maybe real number.
+[00:02:17.919] [UNKNOWN] Okay?
+[00:02:18.979] [UNKNOWN] So and of course, of x, our input can be binary.
+[00:02:26.800] [UNKNOWN] It can be category.
+[00:02:28.199] [UNKNOWN] It can be a real value.
+[00:02:30.319] [UNKNOWN] It can be anything, right?
+[00:02:32.580] [UNKNOWN] So for example, binary is considered as what?
+[00:02:40.009] [UNKNOWN] A system or a thing.
+[00:02:45.139] [UNKNOWN] Category.
+[00:02:45.900] [UNKNOWN] A system.
+[00:02:46.620] [UNKNOWN] And so on and so forth.
+[00:02:51.699] [UNKNOWN] Or maybe you want to create a model.
+[00:02:54.439] [UNKNOWN] You get your data and split that when it is performed.
+[00:02:59.370] [UNKNOWN] Like 80% has training data.
+[00:03:01.889] [UNKNOWN] 20% have their own similar testing.
+[00:03:04.250] [UNKNOWN] You train your model on this product.
+[00:03:11.629] [UNKNOWN] Okay?
+[00:03:13.449] [UNKNOWN] So train on x as input, y as output, and then x back on our testing.
+[00:03:21.580] [UNKNOWN] So, in other words, test data is kind of like all the data that you have to know that you need to train in class, okay?
+[00:03:33.830] [UNKNOWN] So, you want to see that if I have x, if I have y, can I approximate the function f?
+[00:03:41.509] [UNKNOWN] It takes every x and wraps it through, it's corresponding to y, okay?
+[00:03:47.360] [UNKNOWN] Maybe we can find a function like this.
+[00:03:50.939] [UNKNOWN] The ideal function is the one that has, okay, no error, right?
+[00:03:56.180] [UNKNOWN] The prediction of the number and what we have in our label of data,
+[00:04:01.280] [UNKNOWN] or the execution of what's here.
+[00:04:03.639] [UNKNOWN] That's why you want to estimate the function, okay?
+[00:04:09.330] [UNKNOWN] And our goal is that if the training also has treated well on our unknown data, on our testing,
+[00:04:21.060] [UNKNOWN] we hope.
+[00:04:21.740] [UNKNOWN] Okay, so in words, here's that there's no generalization.
+[00:04:27.509] [UNKNOWN] If it works well on the frame, and it also is on the test, well,
+[00:04:32.410] [UNKNOWN] that means that our model is already saved and in generalization, okay?
+[00:04:39.160] [UNKNOWN] So, what we're getting is that it's pretty well on our training data, but not on the test.
+[00:04:45.959] [UNKNOWN] Okay, so there are a couple of important things.
+[00:04:54.420] [UNKNOWN] One of them is the cyber.
+[00:04:55.740] [UNKNOWN] I don't think that there's a lot of data set.
+[00:04:57.379] [UNKNOWN] I don't think that there's a lot of data, right?
+[00:05:00.379] [UNKNOWN] So, it's important, if your data, your data size is not good, you don't have enough data set,
+[00:05:10.569] [UNKNOWN] you can't train a good model, you can't expect to have a good model,
+[00:05:16.519] [UNKNOWN] because your knowledge is going to be limited to that much, right, so limited data.
+[00:05:24.790] [UNKNOWN] It's a big model, big data.
+[00:05:27.139] [UNKNOWN] Then you can, you can make a complex model.
+[00:05:32.660] [UNKNOWN] That's, that's actually understandable.
+[00:05:36.060] [UNKNOWN] It's increasing, right?
+[00:05:38.319] [UNKNOWN] So, because, like, suppose if you have more materials, more books, I don't know,
+[00:05:42.399] [UNKNOWN] videos, this is all, you can learn better.
+[00:05:45.889] [UNKNOWN] If you have just some materials, you're learning this kind of like simple, okay?
+[00:05:53.560] [UNKNOWN] That's why, like, size of data is important for us.
+[00:05:56.779] [UNKNOWN] We always try to have enough data.
+[00:05:58.319] [UNKNOWN] Okay?
+[00:05:59.000] [UNKNOWN] So, and the other thing is that, like, that's why, as today, like, all this data has grown large,
+[00:06:15.579] [UNKNOWN] and it is good because growing the data set helps us to improve the performance of the model.
+[00:06:23.139] [UNKNOWN] This figure, or this plot, shows this concept well.
+[00:06:33.589] [UNKNOWN] So, what it shows, it shows that, suppose,
+[00:06:36.389] [UNKNOWN] this is the size of data that we have, okay, millions, or millions of words, or whatever,
+[00:06:44.970] [UNKNOWN] and this is the accuracy of the model.
+[00:06:48.949] [UNKNOWN] So, we have four models here, the blue one, red one, green one, and, again, blue, whatever.
+[00:06:57.519] [UNKNOWN] And what we see is that the performance of the model with increasing the size of data is,
+[00:07:05.170] [UNKNOWN] is getting better, okay?
+[00:07:08.360] [UNKNOWN] Getting better.
+[00:07:09.220] [UNKNOWN] That's it.
+[00:07:09.459] [UNKNOWN] That's the story behind this, and some of the models, at first, they don't perform well,
+[00:07:17.959] [UNKNOWN] but after adding more data, they are getting better than others, okay?
+[00:07:23.860] [UNKNOWN] That shows that just to take away, the message here is that the more data is the stronger our model, okay?
+[00:07:35.040] [UNKNOWN] So, that's why, these days, we have enough data sets, so we have that opportunity
+[00:07:43.740] [UNKNOWN] to make our model better.
+[00:07:44.379] [UNKNOWN] Okay, so, this one is talking about the same thing.
+[00:07:51.500] [UNKNOWN] You see that when we have the number of examples, number of examples, again,
+[00:07:55.720] [UNKNOWN] the number of examples that we have, size of data set, if this one is in millions,
+[00:08:01.300] [UNKNOWN] whenever it's increasing, you know, the meaning, feeling that actually, performance of the model,
+[00:08:11.500] [UNKNOWN] okay, so, performance of the model is getting to be, you know,
+[00:08:15.959] [UNKNOWN] improved, okay, and, of course, if you have, sometimes, we have a model, like, for example,
+[00:08:23.240] [UNKNOWN] you have a neural network, it's not fine-tuned, or you have a PCM3, it's not fine-tuned, okay?
+[00:08:31.740] [UNKNOWN] So, of course, always, the model which is fine-tuned, airphones will, airphones better than the one
+[00:08:39.659] [UNKNOWN] which is, there isn't any fine-tuning, okay?
+[00:08:44.940] [UNKNOWN] Fine-tuning means that, find the optimal,
+[00:08:47.299] [UNKNOWN] a number of, for example, layers, or number of nodes, okay, or if you have decision tree
+[00:08:53.080] [UNKNOWN] that I am going to discuss, what is the optimal depth of the tree, okay?
+[00:08:58.549] [UNKNOWN] So, the two message here, first thing is that increasing the number of samples,
+[00:09:04.519] [UNKNOWN] including the model performance, the other thing is that, if you have fine-tuning,
+[00:09:10.460] [UNKNOWN] or hyperparameter tuning, the model doesn't change.
+[00:09:14.860] [UNKNOWN] It's getting like a, different.
+[00:09:17.159] [UNKNOWN] Okay?
+[00:09:17.259] [UNKNOWN] So, that's the first thing.
+[00:09:20.019] [UNKNOWN] The second, for example, if I, if I'm prepared well for something, like, and customize myself,
+[00:09:29.360] [UNKNOWN] for example, I'm going to interview, okay, if I make this example, maybe, but there's
+[00:09:36.100] [UNKNOWN] an emphasis here just to understand the importance.
+[00:09:39.480] [UNKNOWN] Okay, so, there's a job posting, right?
+[00:09:43.519] [UNKNOWN] Maybe I have enough knowledge, but I haven't prepared myself based on that job posting.
+[00:09:50.279] [UNKNOWN] I try to customize myself.
+[00:09:52.360] [UNKNOWN] I'm the same person, because I customize myself and see that, in that interview,
+[00:10:02.279] [UNKNOWN] what kind of questions may be asked, so I go and, and adjust myself based on that one.
+[00:10:08.279] [UNKNOWN] Of course, which one is, works better, I mean, without preparation, or after preparation?
+[00:10:16.500] [UNKNOWN] After preparation.
+[00:10:17.519] [UNKNOWN] After adjustment, right?
+[00:10:18.500] [UNKNOWN] That's the same thing.
+[00:10:19.460] [UNKNOWN] If you have two models, like the first model and second model, maybe,
+[00:10:23.740] [UNKNOWN] the background, both of them the same, but the first, the second one is an optimized version of the first one.
+[00:10:29.750] [UNKNOWN] So, this one shows the same thing.
+[00:10:32.789] [UNKNOWN] Okay?
+[00:10:33.879] [UNKNOWN] Any questions?
+[00:10:42.379] [UNKNOWN] So, there are two types of machine learning models.
+[00:10:47.049] [UNKNOWN] Some of those are called deep learning models, which are based on neural networks, maybe later.
+[00:10:56.490] [UNKNOWN] The other type are non-deep learning models.
+[00:11:00.230] [UNKNOWN] We call that one as traditional models.
+[00:11:03.419] [UNKNOWN] Okay?
+[00:11:03.759] [UNKNOWN] Okay.
+[00:11:04.360] [UNKNOWN] So, the question here...
+[00:11:05.740] [UNKNOWN] So, the question here is that, should we always use the deep learning models, the answer, or not, right?
+[00:11:15.870] [UNKNOWN] So, this is the question, we're going to talk about this answer.
+[00:11:20.710] [UNKNOWN] Always deep learning models, or sometimes we can use non-deep learning models, okay?
+[00:11:34.139] [UNKNOWN] It depends on the problem.
+[00:11:36.679] [UNKNOWN] The problem is the kind of, like, NLP, National Language Processing, okay?
+[00:11:43.669] [UNKNOWN] What we have in ChatGPT, this is stuff, or it's a kind of vision, like, face detection, object detection, this is stuff, image processing, okay?
+[00:11:59.409] [UNKNOWN] Majorly, we go with deep learning models, okay?
+[00:12:04.519] [UNKNOWN] Majorly, we go with deep learning models, because at the end of the day, no one asks you that, what happened?
+[00:12:11.960] [UNKNOWN] Why did you recognize this object?
+[00:12:17.000] [UNKNOWN] As, I don't know, as the cat, or as the dog?
+[00:12:25.179] [UNKNOWN] You can't explain that one, okay?
+[00:12:27.519] [UNKNOWN] You can't explain, because what I want to mention that, like, deep learning models is a kind of black box, okay?
+[00:12:36.330] [UNKNOWN] But they are accurate, more strong.
+[00:12:39.669] [UNKNOWN] That's why if somebody tells you that, why ChatGPT works well, I can't explain that one easily.
+[00:12:47.490] [UNKNOWN] I need to go more technical, you know?
+[00:12:51.070] [UNKNOWN] I mean, that's like, for people.
+[00:12:53.269] [UNKNOWN] For people who are not technical guys, like in this field, the explanation is a little bit difficult.
+[00:13:00.090] [UNKNOWN] But we know that that's accurate, I know that.
+[00:13:02.960] [UNKNOWN] So suppose that it's a kind of, like, black box.
+[00:13:06.379] [UNKNOWN] We have some input, we get some output.
+[00:13:10.159] [UNKNOWN] But that black box maps our input perfectly well, okay?
+[00:13:15.960] [UNKNOWN] So we don't care what's happening in there.
+[00:13:20.080] [UNKNOWN] Sometimes it's important for us.
+[00:13:23.000] [UNKNOWN] For example, I want, I have a credit score calculator.
+[00:13:27.850] [UNKNOWN] This is a calculation, right?
+[00:13:30.419] [UNKNOWN] Everyone knows about that.
+[00:13:32.620] [UNKNOWN] Everyone has a credit score, right?
+[00:13:34.970] [UNKNOWN] Here's a model behind it, and it goes based on your, I don't know, differencing, how much of your payments, right, how many accounts do you have, where do you live, this is all of them together, right?
+[00:13:49.500] [UNKNOWN] So this is your score between 300 to 500.
+[00:13:59.230] [UNKNOWN] And then, that model should be interpreted.
+[00:14:03.549] [UNKNOWN] If somebody asks me, why my credit score is like this?
+[00:14:06.389] [UNKNOWN] I can explain.
+[00:14:07.389] [UNKNOWN] If I am the developer of that model, I should be able to explain why.
+[00:14:12.389] [UNKNOWN] Okay?
+[00:14:13.899] [UNKNOWN] And it's important.
+[00:14:14.899] [UNKNOWN] There's a customer.
+[00:14:15.899] [UNKNOWN] Call, okay.
+[00:14:16.899] [UNKNOWN] So you are the institute, you know, sharing this information.
+[00:14:19.899] [UNKNOWN] My score is like this.
+[00:14:21.899] [UNKNOWN] Can you explain?
+[00:14:22.899] [UNKNOWN] Why my score is like this?
+[00:14:26.899] [UNKNOWN] Ask you, okay, how many accounts do you have?
+[00:14:28.899] [UNKNOWN] Yes.
+[00:14:29.899] [UNKNOWN] Did you pay your payments on time?
+[00:14:33.899] [UNKNOWN] Yes or no?
+[00:14:34.899] [UNKNOWN] Okay.
+[00:14:35.899] [UNKNOWN] Yes.
+[00:14:36.899] [UNKNOWN] Why I am not approving?
+[00:14:37.899] [UNKNOWN] Yes or no?
+[00:14:38.899] [UNKNOWN] Why?
+[00:14:39.899] [UNKNOWN] Why?
+[00:14:40.899] [UNKNOWN] Okay.
+[00:14:41.940] [UNKNOWN] Why?
+[00:14:42.940] [UNKNOWN] Yes or no?
+[00:14:43.940] [UNKNOWN] Yes.
+[00:14:45.159] [UNKNOWN] Okay.
+[00:14:46.159] [UNKNOWN] Is it fair?
+[00:14:47.159] [UNKNOWN] Okay.
+[00:14:48.159] [UNKNOWN] Yes or no?
+[00:14:49.320] [UNKNOWN] Yes.
+[00:14:50.320] [UNKNOWN] No.
+[00:14:51.830] [UNKNOWN] Yes.
+[00:14:52.830] [UNKNOWN] Okay.
+[00:14:54.149] [UNKNOWN] No.
+[00:14:55.149] [UNKNOWN] Okay.
+[00:14:56.179] [UNKNOWN] Yes.
+[00:14:57.179] [UNKNOWN] No.
+[00:14:58.179] [UNKNOWN] No.
+[00:15:01.740] [UNKNOWN] Yes.
+[00:15:02.740] [UNKNOWN] Okay.
+[00:15:03.740] [UNKNOWN] No.
+[00:15:05.350] [UNKNOWN] No.
+[00:15:06.350] [UNKNOWN] Yes.
+[00:15:07.379] [UNKNOWN] Yes.
+[00:15:08.379] [UNKNOWN] Yes.
+[00:15:10.090] [UNKNOWN] Yes.
+[00:15:11.090] [UNKNOWN] not approved, sometimes they can explain. And it's important, at least
+[00:15:16.539] [UNKNOWN] internally important. If, for example,
+[00:15:19.909] [UNKNOWN] I'm an employee there, and there's a customer who came to me
+[00:15:24.350] [UNKNOWN] and said, oh, you are not approved. And then my boss
+[00:15:29.529] [UNKNOWN] tells that, okay, what employee is not approved? I should be able to at least
+[00:15:35.149] [UNKNOWN] explain to my boss, okay? Because this model
+[00:15:39.519] [UNKNOWN] is interpretable. If they put customer service, I need to explain
+[00:15:45.419] [UNKNOWN] to my client as well, okay? So, in some contexts,
+[00:15:50.679] [UNKNOWN] in some fields, interpretability is important, okay?
+[00:15:55.600] [UNKNOWN] Majorly financial, insurance,
+[00:15:59.659] [UNKNOWN] and like this, which is working with money, this stuff.
+[00:16:04.409] [UNKNOWN] Interpretability is important. So, in those fields,
+[00:16:08.669] [UNKNOWN] we don't go with deep learning model. We go with traditional
+[00:16:13.220] [UNKNOWN] model. One of those traditional, it's not always going with
+[00:16:21.840] [UNKNOWN] deep learning solution.
+[00:16:24.740] [UNKNOWN] Majorly for NLP and, okay, and for NLP
+[00:16:29.750] [UNKNOWN] and vision, we know that traditional methods fails, okay?
+[00:16:34.990] [UNKNOWN] Decision tree fails. So, okay, we don't use that one. Let's use the
+[00:16:39.509] [UNKNOWN] neural network. But then the interpretability,
+[00:16:44.580] [UNKNOWN] explainability of the model is important. Don't go with the
+[00:16:48.940] [UNKNOWN] deep learning. That's it, right? And one thing is that
+[00:17:02.019] [UNKNOWN] if you want to make a good deep learning model, you need to have
+[00:17:05.779] [UNKNOWN] enough data.
+[00:17:09.230] [UNKNOWN] A traditional model is also sensitive to data, but not that
+[00:17:14.140] [UNKNOWN] much. If you have limited data, not limited, not
+[00:17:20.099] [UNKNOWN] big volume of data, still you can, you can implement
+[00:17:24.779] [UNKNOWN] a decision. That's what we are talking of here.
+[00:17:33.960] [UNKNOWN] Deep learning models often, often are
+[00:17:36.700] [UNKNOWN] too scarce, and they require lots of data, okay?
+[00:17:42.470] [UNKNOWN] So, however traditional models
+[00:17:45.089] [UNKNOWN] have that potential.
+[00:17:47.809] [UNKNOWN] It depends on the context, but in most of the areas, interpretability,
+[00:18:04.640] [UNKNOWN] understanding about how the model is important, how the model
+[00:18:09.640] [UNKNOWN] works is important, right? So, that's why, like, we think about
+[00:18:19.650] [UNKNOWN] decision tree, okay? Decision tree is kind of like C language,
+[00:18:25.190] [UNKNOWN] okay? C language here. We have different, you know, we have
+[00:18:29.349] [UNKNOWN] different, you know, we have different, you know, we have different
+[00:18:30.190] [UNKNOWN] children of C language, like C++, C sharp, Java, okay?
+[00:18:38.819] [UNKNOWN] All of them are under the same category, with different, I don't know,
+[00:18:43.160] [UNKNOWN] like, in different faces, okay? So, decision tree is the parent,
+[00:18:50.099] [UNKNOWN] is the fundamental. You need to know how does it work to understand
+[00:18:56.519] [UNKNOWN] how random bars work, how the gradient, uh,
+[00:19:02.019] [UNKNOWN] X-tubules work, okay? Or gradient-based decision tree.
+[00:19:07.079] [UNKNOWN] Okay? So, there are some advanced versions of decision trees, okay?
+[00:19:13.440] [UNKNOWN] But, the parent, or father, or mother of all of them is important for us.
+[00:19:23.259] [UNKNOWN] What is the decision tree? If you understand decision tree,
+[00:19:26.319] [UNKNOWN] ascending for generalization to, uh, random forests, you're gonna see this, okay?
+[00:19:34.200] [UNKNOWN] But, if you want to start with random forests first, you're gonna see that,
+[00:19:38.490] [UNKNOWN] see, okay, what is the decision tree itself? So you're going to get back. That's why.
+[00:19:44.730] [UNKNOWN] That's why. We start with studios, then go to random forests, and this is it. We're seeing
+[00:19:57.059] [UNKNOWN] here is, this here is not new, okay? This is started from 1980s, okay? It's a traditional
+[00:20:08.240] [UNKNOWN] model in one way, but it's very useful. It's still, as I mentioned in the financial
+[00:20:20.119] [UNKNOWN] institute, the base model is based on it. So let me explain. The decision tree has
+[00:20:40.140] [UNKNOWN] its name called, it's kind of like a tree, okay? So you have a tree, like a binary tree,
+[00:20:48.390] [UNKNOWN] right? And then you have some branches or ways. Yes, go this way. No, go this way. And
+[00:20:56.759] [UNKNOWN] again, it does this, this condition met. Go here. Otherwise, go here, okay? So it's
+[00:21:05.930] [UNKNOWN] format here is something like this, right? Like a tree. And in each node, you have some
+[00:21:16.339] [UNKNOWN] condition. For example, is the value of x is greater than this territory? Yes, then
+[00:21:29.400] [UNKNOWN] go here. Otherwise, go here. And then, if you are here, you check another condition.
+[00:21:33.839] [UNKNOWN] So like some rules. If this one is met, and this one is met, and this one is met, then
+[00:21:40.839] [UNKNOWN] all the, all the, all the, all the, all the, all the, all the, all the, all the, all the,
+[00:21:41.440] [UNKNOWN] it is like otherwise okay so it's some some rules but in the format of our visualization
+[00:21:51.170] [UNKNOWN] like three so for example suppose we have data set like this okay these are positive cases
+[00:22:04.720] [UNKNOWN] and these are the negative so positive or negative means that i don't know like depends on that
+[00:22:13.119] [UNKNOWN] like for example we have some patient right and we are checking uh from this patient
+[00:22:24.210] [UNKNOWN] for example like cancer or something okay these are positive and these are negative
+[00:22:30.740] [UNKNOWN] mainly positive lists right but suppose this or we have two type of customers
+[00:22:39.359] [UNKNOWN] these positives are the ones that risky customer these are not risky okay
+[00:22:46.150] [UNKNOWN] so
+[00:22:46.390] [UNKNOWN] again the number of risky customers are not too much laterally right
+[00:22:55.160] [UNKNOWN] but again depends on the content so we have two class two categories positive and negative
+[00:23:04.759] [UNKNOWN] okay so and for each data item we have two features x1 and x2 okay x1 and x2 okay for example we see that
+[00:23:27.440] [UNKNOWN] here
+[00:23:27.680] [UNKNOWN] like for example for this positive x2 is 50 and this x1 is 10. just example right so what we want
+[00:23:42.930] [UNKNOWN] to do i want to see that can i uh learn in line learn in line to separate these two apparently
+[00:23:56.279] [UNKNOWN] not right because you see that if i have a line like this like suppose something like this that's
+[00:24:06.680] [UNKNOWN] not a strong separator because some of those positives here some of those here
+[00:24:13.799] [UNKNOWN] so i can't i can't say they're linearly they are separable okay maybe i can think about
+[00:24:20.769] [UNKNOWN] some non-linear something like and like this get this right but it's not easy but you see that we
+[00:24:32.690] [UNKNOWN] can answer this well okay so again our data is to know this well you can fix it or you can fix it
+[00:24:40.960] [UNKNOWN] dimension data, x1 and x2, and our class label is positive and 1 and 0, positive and negative.
+[00:24:51.339] [UNKNOWN] Okay. I can think about this, okay? I'm thinking about this perspective or this, let's say,
+[00:25:06.099] [UNKNOWN] mindset. I see that, like, in some of these positives, it's less than e2, and at the same
+[00:25:15.420] [UNKNOWN] time, their x1 is less than e1, okay? Some of the positives, I see that they are located
+[00:25:26.670] [UNKNOWN] here, their x2 is greater than e4, but their 2 is less than distribution, okay? So, and
+[00:25:44.700] [UNKNOWN] also for others, like, if I want to talk about the negatives, negatives are the ones that
+[00:25:51.539] [UNKNOWN] for them, x2 is greater than e3, and their
+[00:25:55.119] [UNKNOWN] x1 is greater than e1, okay? Here, this one is the ones for which x2 is greater than e4,
+[00:26:05.450] [UNKNOWN] but their x is less than distribution, which is negative, okay? So, how many types of rules
+[00:26:17.079] [UNKNOWN] do you can see here? How many types of rules, or, let's say, putting your condition, you
+[00:26:29.359] [UNKNOWN] can imagine here. Six, right? One, two, three, four.
+[00:26:35.710] [UNKNOWN] So, then, we're going to have one, two, three, four, five, and six, okay? For example, what
+[00:26:54.630] [UNKNOWN] does this fact tell? It tells that if x1 is less than e1, less than e1 means all these
+[00:27:03.599] [UNKNOWN] areas, okay? And x2 is x2, which is this, is less than e2, it's going to be positive.
+[00:27:14.210] [UNKNOWN] This area is positive.
+[00:27:17.420] [UNKNOWN] Okay? Here, x1 is less than v1. No, it's not. Here, false. It's false. Here, it's okay.
+[00:27:36.569] [UNKNOWN] It's not, okay. And then, let's check its x2. Okay, x2 is this one. Is the x2 is less
+[00:27:45.880] [UNKNOWN] than v3? No. So, it's going to be here. That means it's, otherwise, it's, so, here is
+[00:27:55.289] [UNKNOWN] false. It is false. For example, let's see that.
+[00:28:07.900] [UNKNOWN] What is this fact? x1 is less than v1. Yes. 2 is less than v2. Okay. x1 is less than
+[00:28:20.089] [UNKNOWN] v1 means all this area. And then, x2 is less than v2. And if I go based on this, it's going
+[00:28:41.700] [UNKNOWN] to be this positive. This one is going to be this negative. That's one and so on, right?
+[00:28:50.849] [UNKNOWN] Okay? x1 is this axis. How we can determine v1, v2?
+[00:29:05.930] [UNKNOWN] So, okay. Let's get here. Suppose that we know this ratio. Okay? v1, v2. How we know?
+[00:29:24.900] [UNKNOWN] We don't care. We don't know. Suppose that someone told me that, okay, if you want to
+[00:29:32.609] [UNKNOWN] separate this, cut from here, cut from here, cut from here, and cut from here. And then,
+[00:29:41.240] [UNKNOWN] I run, I see that there are six areas. Some of those are positive, some of those are negative.
+[00:29:48.700] [UNKNOWN] I can map each of these areas to one rule. So, right-hand side means that that condition
+[00:30:00.599] [UNKNOWN] is, left-hand side says that that condition is, okay? So, for example, the first condition.
+[00:30:15.329] [UNKNOWN] The first condition says that x1 is less than v1. x1 is less than v1. Okay. x1 is here.
+[00:30:25.009] [UNKNOWN] Is this less than v1? Okay. So, suppose that...
+[00:30:31.369] [UNKNOWN] That's the area that you're going to discuss about this area. Okay? So, for this area,
+[00:30:38.640] [UNKNOWN] x1 is not less than v1. It's greater than v1. Okay? That's false.
+[00:30:44.640] [UNKNOWN] And here. And here, we've got for all these data. Okay. So, here, the question is that,
+[00:30:52.029] [UNKNOWN] is x2 is less than v3? Then, that's positive. If it's false, then we can continue. So, in
+[00:31:15.500] [UNKNOWN] general, six rules. You can't do anything. You have to find the right one. So, that's
+[00:31:17.710] [UNKNOWN] what we wanna do. So, here is the question. What is x2? Name your first variable. All right.
+[00:31:18.190] [UNKNOWN] There's going to be six rows, and that's why it's called, okay, just modeling here, modeling using some words.
+[00:31:43.099] [UNKNOWN] Any questions?
+[00:31:44.119] [UNKNOWN] What is the challenge here?
+[00:31:54.400] [UNKNOWN] Constructed decision tree itself, right?
+[00:31:57.720] [UNKNOWN] How do we make this?
+[00:32:00.769] [UNKNOWN] Or in other words, how do you split this, guys, right?
+[00:32:07.940] [UNKNOWN] Constructed decision tree is the most challenging.
+[00:32:12.089] [UNKNOWN] What is the optimum?
+[00:32:13.369] [UNKNOWN] What is the best?
+[00:32:14.359] [UNKNOWN] In other words, creating this decision tree or creating this equation is important.
+[00:32:26.390] [UNKNOWN] That's the, that answers how we train our decision tree, okay?
+[00:32:35.740] [UNKNOWN] Constructing decision tree means how we train our decision tree, how we create our major challenge, okay?
+[00:32:45.890] [UNKNOWN] So suppose that we have this decision tree trained already.
+[00:32:51.079] [UNKNOWN] Now we want to predict.
+[00:32:52.240] [UNKNOWN] So for prediction, the only thing is that.
+[00:32:56.839] [UNKNOWN] We need to take one point, one sample point, for example, one sample point here, and then pass it to this decision tree.
+[00:33:06.210] [UNKNOWN] It's going to map you to one of these samples.
+[00:33:09.529] [UNKNOWN] It's your prediction.
+[00:33:11.710] [UNKNOWN] But how we create this decision tree is the training.
+[00:33:16.859] [UNKNOWN] So first thing is that we need to know how to train this.
+[00:33:20.640] [UNKNOWN] And then we can base on that.
+[00:33:23.779] [UNKNOWN] A trained model.
+[00:33:25.160] [UNKNOWN] We can map every data point.
+[00:33:28.599] [UNKNOWN] We can predict every data point.
+[00:33:31.759] [UNKNOWN] Map it to one target.
+[00:33:34.069] [UNKNOWN] A positive or negative.
+[00:33:36.009] [UNKNOWN] That's the most challenging.
+[00:33:37.769] [UNKNOWN] How to construct this decision.
+[00:33:40.670] [UNKNOWN] Any questions?
+[00:33:42.049] [UNKNOWN] Any questions?
+[00:34:20.889] [UNKNOWN] Okay.
+[00:34:23.019] [UNKNOWN] So what do you suggest to create this decision tree?
+[00:34:29.289] [UNKNOWN] How we can create it?
+[00:34:30.349] [UNKNOWN] In each step, suppose that we're starting from one point.
+[00:34:36.800] [UNKNOWN] And then we are doing from top down, right?
+[00:34:42.119] [UNKNOWN] Try to add some.
+[00:34:43.980] [UNKNOWN] Step by step, you want to start from here, then go to this, then go to this, right?
+[00:34:52.480] [UNKNOWN] Step by step, you want to create a condition.
+[00:34:54.739] [UNKNOWN] What is the best condition in each step to you?
+[00:34:58.969] [UNKNOWN] What do you want to see?
+[00:35:00.570] [UNKNOWN] Is this one better for you?
+[00:35:11.889] [UNKNOWN] Okay, suppose you have 100 samples, and then some of those are in this way, and some of those are in this way, okay?
+[00:35:24.880] [UNKNOWN] Okay.
+[00:35:30.239] [UNKNOWN] Okay.
+[00:35:30.780] [UNKNOWN] Let's make it like this.
+[00:35:32.840] [UNKNOWN] You have a condition.
+[00:35:35.510] [UNKNOWN] And this condition takes your data and split it into two parts.
+[00:35:42.780] [UNKNOWN] One data point here, 99 data point here.
+[00:35:45.579] [UNKNOWN] Is this one pure?
+[00:35:51.679] [UNKNOWN] Or if we have 50-50, is it better?
+[00:35:55.940] [UNKNOWN] 50-50.
+[00:35:56.920] [UNKNOWN] Okay.
+[00:35:58.489] [UNKNOWN] Why is 50-50 better?
+[00:36:00.429] [UNKNOWN] If it's 50-50, it means that I have 50 samples here, I have 50 samples here.
+[00:36:09.949] [UNKNOWN] So I need to think about this 50.
+[00:36:12.489] [UNKNOWN] I need to break down this 50 and this 50.
+[00:36:15.570] [UNKNOWN] But if I have just one here, 99 here, I don't think about this, because that one is already done.
+[00:36:25.179] [UNKNOWN] Just thinking about 99.
+[00:36:27.800] [UNKNOWN] So this is the idea.
+[00:36:30.340] [UNKNOWN] So the idea here is that in each step, we are looking for a condition which reduce the variability, variability of hand, hand, right?
+[00:36:47.739] [UNKNOWN] Okay.
+[00:36:49.719] [UNKNOWN] Left side and right.
+[00:36:50.659] [UNKNOWN] And let me say, we want to reduce the variability.
+[00:37:09.059] [UNKNOWN] That means that if on the left-hand side, our data is more pure, means that very close to each other, like, suppose that I did some split.
+[00:37:22.139] [UNKNOWN] And all the values, x's I have here is around one point, like something like this, 1.1, 1.2, 1.3, 0.9, around one, okay?
+[00:37:35.079] [UNKNOWN] So is it good type of a split, or something like this, I have 10, 90, 20, 30, it's not good, the second one is not good, because the data is variable, right, and then I can't decide in that point, I need to go further, okay?
+[00:37:54.320] [UNKNOWN] So my point here is that, the good split is that, like, main power data converges, like, the data sets, they're close to each other, that's called a purity, means that the data should be pure, that means they're close to each other.
+[00:38:17.230] [UNKNOWN] When you say they're close to each other, it means that the variability is higher or less, less, they are close to each other, variability over time.
+[00:38:28.449] [UNKNOWN] Okay?
+[00:38:28.949] [UNKNOWN] So that's the point.
+[00:38:31.260] [UNKNOWN] Okay?
+[00:38:31.760] [UNKNOWN] So sometimes we call variety as standard division, okay?
+[00:38:37.519] [UNKNOWN] Standard division means exactly variety, variance or standard division is the same thing.
+[00:38:43.519] [UNKNOWN] So the variety, how much our data is close to average.
+[00:38:48.769] [UNKNOWN] If the variance is higher, means that I have one point here, the data are, like, distributed everywhere.
+[00:38:59.500] [UNKNOWN] When the variance is low, means that I have an average point, and all the points are around there.
+[00:39:05.730] [UNKNOWN] So that's the standard division average.
+[00:39:08.360] [UNKNOWN] What is important for me is that the subset that I created based on that condition should have less variability.
+[00:39:18.699] [UNKNOWN] Because less, when they have the less variance, means that they are pure, they are from the same type, right?
+[00:39:35.610] [UNKNOWN] That's the story behind decision tree.
+[00:39:40.239] [UNKNOWN] So, in this step, what we're going to do, we're going to try to keep, based on a condition,
+[00:39:48.110] [UNKNOWN] such that, like, our data is getting pure.
+[00:39:56.369] [UNKNOWN] Okay, let's look at this example.
+[00:39:58.590] [UNKNOWN] I have 100 samples.
+[00:40:01.170] [UNKNOWN] Here's a condition here.
+[00:40:03.940] [UNKNOWN] 10 of those are, for 10 of those, x1 is less than 1.
+[00:40:09.159] [UNKNOWN] Okay?
+[00:40:11.019] [UNKNOWN] The variability is not too much.
+[00:40:19.340] [UNKNOWN] They are close to each other.
+[00:40:21.340] [UNKNOWN] I can say that for all of them, the output is this value.
+[00:40:25.340] [UNKNOWN] I don't need to further delete it.
+[00:40:28.429] [UNKNOWN] Okay?
+[00:40:29.429] [UNKNOWN] But here I have 90.
+[00:40:31.719] [UNKNOWN] Okay?
+[00:40:32.719] [UNKNOWN] And if I apply this condition, 45 goes here, 45 goes here.
+[00:40:37.719] [UNKNOWN] It's not too discrete.
+[00:40:40.489] [UNKNOWN] Right?
+[00:40:41.489] [UNKNOWN] It's because it's half-half.
+[00:40:42.809] [UNKNOWN] Okay?
+[00:40:43.809] [UNKNOWN] It's not something like, if that was something, like, 90 was something like, again, 9 was on one side, 81 was on one side, that was better than 45.
+[00:40:56.260] [UNKNOWN] Because when we have 9 on one side, we can stop here for that 9.
+[00:41:00.900] [UNKNOWN] We just continue there, and we'll take the 1.
+[00:41:05.250] [UNKNOWN] But right now it's 45, 45.
+[00:41:07.250] [UNKNOWN] I need to extend both subtrees.
+[00:41:10.250] [UNKNOWN] You know what I mean?
+[00:41:12.789] [UNKNOWN] Like, if my data is getting pure somewhere, the number of steps that I'm going to follow, the number of conditions I'm going to need is less.
+[00:41:24.780] [UNKNOWN] Okay?
+[00:41:25.780] [UNKNOWN] My decision tree is complete earlier.
+[00:41:31.739] [UNKNOWN] So, as you see here, this is 45.
+[00:41:37.860] [UNKNOWN] Based on this condition, 15 is here.
+[00:41:41.860] [UNKNOWN] Still, I need to split this quickly.
+[00:41:46.219] [UNKNOWN] Okay?
+[00:41:47.250] [UNKNOWN] So, 25, 20.
+[00:41:49.250] [UNKNOWN] It's not quick.
+[00:41:50.250] [UNKNOWN] Almost half-half.
+[00:41:52.409] [UNKNOWN] But this one at least is better than this.
+[00:41:54.409] [UNKNOWN] Because this one is completely half-half.
+[00:41:56.409] [UNKNOWN] This one is not, like, it's a ratio, like, double here.
+[00:42:02.760] [UNKNOWN] Right?
+[00:42:03.760] [UNKNOWN] So, .
+[00:42:17.059] [UNKNOWN] Okay.
+[00:42:23.059] [UNKNOWN] So.
+[00:42:24.059] [UNKNOWN] So, we get back to doing this.
+[00:42:26.059] [UNKNOWN] But let's explain here.
+[00:42:29.309] [UNKNOWN] All these three.
+[00:42:30.469] [UNKNOWN] Okay?
+[00:42:31.469] [UNKNOWN] That's the same decision.
+[00:42:33.659] [UNKNOWN] Take a formula here.
+[00:42:34.659] [UNKNOWN] Okay?
+[00:42:36.019] [UNKNOWN] This formula is very important.
+[00:42:39.070] [UNKNOWN] Okay?
+[00:42:40.070] [UNKNOWN] So, don't confuse them.
+[00:42:43.619] [UNKNOWN] So, what is important here is that.
+[00:42:46.869] [UNKNOWN] Like, suppose our problem is a regression.
+[00:42:48.869] [UNKNOWN] It's not classification.
+[00:42:52.150] [UNKNOWN] It's just regression.
+[00:42:53.570] [UNKNOWN] And then we want to predict something, like, price will come up.
+[00:42:57.570] [UNKNOWN] Okay?
+[00:42:58.630] [UNKNOWN] So, if you want to construct a decision tree, there are two questions.
+[00:43:06.329] [UNKNOWN] Which features I should take here?
+[00:43:09.389] [UNKNOWN] Should I take X1 or should I take X2?
+[00:43:12.389] [UNKNOWN] Suppose it's X1 and X2.
+[00:43:17.179] [UNKNOWN] In this condition, in each step, you want to decide who's in.
+[00:43:21.179] [UNKNOWN] Which condition could be decision based on X1 or X2?
+[00:43:28.800] [UNKNOWN] And what is the threshold?
+[00:43:30.800] [UNKNOWN] What is the comfort for that X1?
+[00:43:33.900] [UNKNOWN] For example, I have decided to take X1.
+[00:43:37.539] [UNKNOWN] What is the threshold of this?
+[00:43:40.239] [UNKNOWN] I need to determine the future.
+[00:43:43.849] [UNKNOWN] And what is the threshold?
+[00:43:46.360] [UNKNOWN] Here, again, we decided to take X2.
+[00:43:50.619] [UNKNOWN] So, what is the threshold?
+[00:43:53.510] [UNKNOWN] So, in other words, we want to know that which condition is good.
+[00:43:58.019] [UNKNOWN] So, the importance is in the purity.
+[00:44:04.460] [UNKNOWN] Purity of the data.
+[00:44:06.719] [UNKNOWN] In that.
+[00:44:07.719] [UNKNOWN] The best is purity.
+[00:44:08.719] [UNKNOWN] It's a kind of a greedy algorithm.
+[00:44:11.719] [UNKNOWN] In each step, we're going to take the condition which makes my data pure.
+[00:44:20.449] [UNKNOWN] Not like a path.
+[00:44:23.960] [UNKNOWN] Like, small part here, maybe the rest in other way.
+[00:44:28.250] [UNKNOWN] It's much better than that.
+[00:44:30.760] [UNKNOWN] Okay?
+[00:44:31.760] [UNKNOWN] That's called pure.
+[00:44:33.940] [UNKNOWN] So, this is formula here.
+[00:44:40.260] [UNKNOWN] Okay?
+[00:44:41.260] [UNKNOWN] So, suppose that you have some data.
+[00:44:44.260] [UNKNOWN] 100 data.
+[00:44:47.159] [UNKNOWN] You've got the variability.
+[00:44:49.159] [UNKNOWN] You've got the variability.
+[00:44:51.219] [UNKNOWN] Okay?
+[00:44:53.219] [UNKNOWN] So, or variance.
+[00:45:00.090] [UNKNOWN] And then, you have this condition.
+[00:45:03.090] [UNKNOWN] Suppose you have this condition.
+[00:45:05.090] [UNKNOWN] You have this condition.
+[00:45:06.090] [UNKNOWN] You want to see that in this step.
+[00:45:09.079] [UNKNOWN] Should I take this condition or this condition?
+[00:45:11.500] [UNKNOWN] Okay?
+[00:45:12.500] [UNKNOWN] That's the question.
+[00:45:16.639] [UNKNOWN] What you need to consider here is that you want to see that in each split, in that step,
+[00:45:25.369] [UNKNOWN] how much my data is getting pure.
+[00:45:32.170] [UNKNOWN] Okay?
+[00:45:33.170] [UNKNOWN] In other words, how much the variability of initial data is reduced.
+[00:45:41.619] [UNKNOWN] For example, here I have 100 data.
+[00:45:44.619] [UNKNOWN] I check its variability.
+[00:45:47.619] [UNKNOWN] Give me one number.
+[00:45:48.619] [UNKNOWN] Okay?
+[00:45:49.690] [UNKNOWN] It's color.
+[00:45:51.710] [UNKNOWN] And then, I apply this condition.
+[00:45:57.659] [UNKNOWN] It gives me two datasets.
+[00:46:01.300] [UNKNOWN] One here, one here.
+[00:46:03.579] [UNKNOWN] I check the variability here, the variability here, and apply those variability on this
+[00:46:11.250] [UNKNOWN] formula.
+[00:46:12.440] [UNKNOWN] For example, at first, the variability was 100.
+[00:46:15.440] [UNKNOWN] The variability of this one is 10.
+[00:46:19.269] [UNKNOWN] The variability of this one is, for example, 25.
+[00:46:23.269] [UNKNOWN] 100, I have 100 data attributes.
+[00:46:30.599] [UNKNOWN] The variability is something like 50 by 0.
+[00:46:37.320] [UNKNOWN] After this, please, the variability here is 2.
+[00:46:41.829] [UNKNOWN] The variability here is 40.
+[00:46:45.730] [UNKNOWN] How much is the variability of year plus year?
+[00:46:50.269] [UNKNOWN] 40.
+[00:46:53.969] [UNKNOWN] What you need to do, you need to minus this 50, and minus this 50 should be minus 42.
+[00:47:04.659] [UNKNOWN] Here's another scenario.
+[00:47:09.059] [UNKNOWN] You have, again, initial data set, variances.
+[00:47:16.880] [UNKNOWN] And rather than this,
+[00:47:17.880] [UNKNOWN] rather than this, you use another condition.
+[00:47:23.769] [UNKNOWN] And it splits your data in two parts.
+[00:47:28.460] [UNKNOWN] But in this part, the variance is, the variance is like, for example, that was 8, right?
+[00:47:52.300] [UNKNOWN] 40, okay.
+[00:47:53.300] [UNKNOWN] 40, okay.
+[00:47:54.300] [UNKNOWN] So here is 25, and here is 25, okay?
+[00:48:05.929] [UNKNOWN] Then, what would be 50 minus 25 minus 25?
+[00:48:08.929] [UNKNOWN] Okay.
+[00:48:09.929] [UNKNOWN] It's going to be 0.
+[00:48:11.929] [UNKNOWN] So in the first one, after applying the variance of these two, I got 8.
+[00:48:20.460] [UNKNOWN] But in the second one, I got, which one is bigger?
+[00:48:25.809] [UNKNOWN] The first one is bigger.
+[00:48:28.860] [UNKNOWN] Because, you know, it's reduced.
+[00:48:32.599] [UNKNOWN] Because after that, it gives me a big number for this, right?
+[00:48:38.860] [UNKNOWN] Forget about this.
+[00:48:40.860] [UNKNOWN] Forget about this.
+[00:48:42.920] [UNKNOWN] Forget about this.
+[00:48:43.920] [UNKNOWN] Just variance of D is the initial variance, 50.
+[00:48:49.360] [UNKNOWN] D1 is my left side, 3.
+[00:48:52.360] [UNKNOWN] Variance of D1 is something like 25.
+[00:48:58.389] [UNKNOWN] And variance of D right is 25, okay?
+[00:49:01.389] [UNKNOWN] 50 minus 25 minus 25 is getting bigger.
+[00:49:04.389] [UNKNOWN] This is the second scenario.
+[00:49:06.780] [UNKNOWN] In the first scenario, this part was, I believe, 42.
+[00:49:14.639] [UNKNOWN] And this one was?
+[00:49:15.960] [UNKNOWN] It was, excuse me, 8.
+[00:49:19.019] [UNKNOWN] Okay.
+[00:49:20.019] [UNKNOWN] The first scenario is bigger.
+[00:49:22.019] [UNKNOWN] Why?
+[00:49:23.019] [UNKNOWN] Because it's reduced.
+[00:49:25.469] [UNKNOWN] It reduced my variance.
+[00:49:29.139] [UNKNOWN] Okay?
+[00:49:30.139] [UNKNOWN] The initial variance is reduced better.
+[00:49:36.579] [UNKNOWN] So, and this is called a purity.
+[00:49:42.139] [UNKNOWN] Let's make an example.
+[00:50:03.559] [UNKNOWN] There is a ground following.
+[00:50:06.869] [UNKNOWN] Okay.
+[00:50:08.099] [UNKNOWN] So, this is the same formula, right?
+[00:50:21.079] [UNKNOWN] The formula for variance is that, just the difference between each point and the average.
+[00:50:27.489] [UNKNOWN] Click that one and then take the divided by number of data points, okay?
+[00:50:33.769] [UNKNOWN] So, you want to maximize, maximize this score.
+[00:50:40.949] [UNKNOWN] In other words, you want to reduce the perform variance, okay, to find the best system.
+[00:50:49.320] [UNKNOWN] So, let's take this example, okay?
+[00:50:54.380] [UNKNOWN] So, this is the data set, and I want to try this system.
+[00:51:03.630] [UNKNOWN] Based on this size, I want to predict the price.
+[00:51:08.500] [UNKNOWN] Okay, this one is our target.
+[00:51:10.179] [UNKNOWN] I have two features, size and height, okay?
+[00:51:13.849] [UNKNOWN] So, these are our candidates for conditions.
+[00:51:17.539] [UNKNOWN] So, let's say that there is a condition like this, size is less than 1,000.
+[00:51:23.019] [UNKNOWN] And based on this, I want to calculate how much is this score, okay?
+[00:51:30.329] [UNKNOWN] Clear?
+[00:51:32.659] [UNKNOWN] So, what is clear or not?
+[00:51:34.809] [UNKNOWN] Okay.
+[00:51:36.010] [UNKNOWN] So, this is my data set.
+[00:51:39.110] [UNKNOWN] I want to make a decision to predict the price.
+[00:51:45.400] [UNKNOWN] We don't need this.
+[00:51:47.239] [UNKNOWN] What we need, we want to say that, okay, you want to keep your decision free.
+[00:51:52.880] [UNKNOWN] Your decision should be based on size or height.
+[00:51:56.800] [UNKNOWN] Let's say I say, okay, it should be based on size.
+[00:51:59.400] [UNKNOWN] I want to try that, okay?
+[00:52:01.610] [UNKNOWN] And this is the condition.
+[00:52:03.230] [UNKNOWN] Okay.
+[00:52:04.559] [UNKNOWN] So, based on this condition, in the left side, how many data items do I have?
+[00:52:15.400] [UNKNOWN] I have this two, which is less than 1,000.
+[00:52:21.280] [UNKNOWN] And I have four items, which is greater than, bigger than, okay?
+[00:52:34.079] [UNKNOWN] So, they are not, in fact, this is false.
+[00:52:38.349] [UNKNOWN] And when it's false, it goes to the right side.
+[00:52:43.059] [UNKNOWN] Okay.
+[00:52:43.340] [UNKNOWN] Okay.
+[00:52:43.900] [UNKNOWN] So, I have two data.
+[00:52:45.440] [UNKNOWN] I have two data items here.
+[00:52:49.960] [UNKNOWN] And then, four data items here.
+[00:52:55.559] [UNKNOWN] Okay.
+[00:52:56.219] [UNKNOWN] What I need to do, I need to find the variance of these two and variance of these four.
+[00:53:04.739] [UNKNOWN] And, of course, first I need to know what is the variance of four.
+[00:53:10.969] [UNKNOWN] Okay.
+[00:53:12.070] [UNKNOWN] So, for these two data points, the average is this.
+[00:53:23.449] [UNKNOWN] Okay.
+[00:53:23.869] [UNKNOWN] Average of this.
+[00:53:25.230] [UNKNOWN] Right.
+[00:53:25.389] [UNKNOWN] The average is 206.
+[00:53:29.409] [UNKNOWN] The variance is 225.
+[00:53:32.960] [UNKNOWN] Okay.
+[00:53:35.039] [UNKNOWN] So, how we calculate the variance is based on this one.
+[00:53:40.530] [UNKNOWN] Okay.
+[00:53:41.070] [UNKNOWN] Every point minus its average.
+[00:53:44.250] [UNKNOWN] And then, it's squared and divided by the number.
+[00:53:47.769] [UNKNOWN] Okay.
+[00:53:48.710] [UNKNOWN] I did the calculation for this one as well.
+[00:53:51.510] [UNKNOWN] So, the average of this two-millimeter item is 267.5 and the variance is this.
+[00:53:59.829] [UNKNOWN] Okay.
+[00:54:00.250] [UNKNOWN] So, I've got the variance for what?
+[00:54:03.980] [UNKNOWN] For left decision three and four, right decision.
+[00:54:08.320] [UNKNOWN] Okay.
+[00:54:09.420] [UNKNOWN] I have this value and I have this value.
+[00:54:11.900] [UNKNOWN] What I mean is the variance of four points.
+[00:54:14.480] [UNKNOWN] All the data points.
+[00:54:17.519] [UNKNOWN] When I mean all the data points, it means that all together.
+[00:54:21.400] [UNKNOWN] So, the average of all the data points together in the current group is 233.
+[00:54:29.000] [UNKNOWN] And the variance is this.
+[00:54:33.460] [UNKNOWN] Okay.
+[00:54:34.280] [UNKNOWN] So, what I require is that I want to see that how much reduction on this variance I can get.
+[00:54:45.940] [UNKNOWN] Right.
+[00:54:46.519] [UNKNOWN] So, that's why.
+[00:54:49.260] [UNKNOWN] Based on this equation, say that 80 variance of total.
+[00:54:54.559] [UNKNOWN] This is so four.
+[00:54:57.559] [UNKNOWN] Which is 4,030.
+[00:55:04.489] [UNKNOWN] Okay.
+[00:55:05.719] [UNKNOWN] And multiply that by how many data points.
+[00:55:08.860] [UNKNOWN] One, two, three, four, five, six.
+[00:55:12.420] [UNKNOWN] Okay.
+[00:55:13.199] [UNKNOWN] Six times.
+[00:55:14.239] [UNKNOWN] This dot is times.
+[00:55:16.010] [UNKNOWN] Okay.
+[00:55:17.289] [UNKNOWN] This is times.
+[00:55:19.010] [UNKNOWN] Okay.
+[00:55:20.130] [UNKNOWN] So, six times this value minus how many data points we see here.
+[00:55:25.909] [UNKNOWN] Two times 255 minus four data points times 2,421.
+[00:55:38.869] [UNKNOWN] Okay.
+[00:55:39.309] [UNKNOWN] Okay.
+[00:55:39.469] [UNKNOWN] If you do this calculation, it's going to be.
+[00:55:41.289] [UNKNOWN] It's going to give you 14,000, right, 14,000 pages, okay.
+[00:55:54.300] [UNKNOWN] So, you have to apply this formula, okay.
+[00:55:58.469] [UNKNOWN] Let's take, say, another screen.
+[00:56:01.130] [UNKNOWN] Suppose that rather than this screen, listen, listen, okay.
+[00:56:08.519] [UNKNOWN] So, suppose that rather than this screen, you want to put it on side.
+[00:56:15.019] [UNKNOWN] But your ratio rather than 1,000 is 200.
+[00:56:19.420] [UNKNOWN] Then how many data points are you going to have?
+[00:56:21.099] [UNKNOWN] How many data points are you going to have on the left side?
+[00:56:22.860] [UNKNOWN] Three data points, okay, these three, and three here, okay.
+[00:56:31.110] [UNKNOWN] So, for these three data points, the variance is this one.
+[00:56:38.719] [UNKNOWN] Three data points, the variance is this one.
+[00:56:42.449] [UNKNOWN] And then I apply the same thing, okay.
+[00:56:46.750] [UNKNOWN] Three times this and three times this, okay.
+[00:56:54.199] [UNKNOWN] And I subtract minus four.
+[00:56:57.559] [UNKNOWN] That is the difference between the two.
+[00:57:02.969] [UNKNOWN] You see, when I subtract this from the original , right, it gives me this one.
+[00:57:11.199] [UNKNOWN] Okay. This one is bigger.
+[00:57:12.300] [UNKNOWN] The second one is bigger.
+[00:57:14.619] [UNKNOWN] This one is bigger.
+[00:57:15.900] [UNKNOWN] Then it shows that this condition is better than this.
+[00:57:21.179] [UNKNOWN] So, it's built based on .
+[00:57:27.760] [UNKNOWN] Rather than one percent, okay.
+[00:57:33.849] [UNKNOWN] So, what will be the .
+[00:57:39.000] [UNKNOWN] The .
+[00:57:39.579] [UNKNOWN] decision please okay the first step is that is it less than 400 yes or no okay so if it's yes
+[00:57:50.699] [UNKNOWN] we take the average of the points like average all the points that we have this is here
+[00:57:59.300] [UNKNOWN] and for right we can consider or we can split it we can split it okay so for now like okay so now
+[00:58:11.980] [UNKNOWN] let's try to size this and take on this okay in that case okay so i think we have a turn
+[00:58:28.739] [UNKNOWN] the first step then here we want to continue continue and go to the other one like something
+[00:58:37.199] [UNKNOWN] like this we want to see that can we make something this is the first step we did right
+[00:58:42.400] [UNKNOWN] and we're going to go to the next step and next step so how we can determine okay i think for now
+[00:58:50.369] [UNKNOWN] good at least we have some final understanding of what is the decision thing so the best content
+[00:59:00.289] [UNKNOWN] like if i want to make this story short the best condition in each step is the one that like the
+[00:59:07.570] [UNKNOWN] reliability of my coins is uh radius when it's really small that means that like this number
+[00:59:19.579] [UNKNOWN] is getting uh
+[00:59:23.119] [UNKNOWN] bigger number okay in other words we need to that we are
+[00:59:34.260] [UNKNOWN] looking for the purity okay let me explain that for a continued discussion on the next
+[00:59:40.110] [UNKNOWN] session so yeah you can continue on this slide for you any questions yeah just give you this
+[00:59:50.619] [UNKNOWN] stuff on your side make it easier for everyone for me and also for yourself um i know that i
+[01:00:00.690] [UNKNOWN] i i didn't upload this upload it today so but yeah
+[01:00:06.940] [UNKNOWN] at least you have now
+[01:00:08.940] [UNKNOWN] and you can study
+[01:00:10.940] [UNKNOWN] spatially spatially
+[01:00:12.940] [UNKNOWN] you can define how
+[01:00:16.000] [UNKNOWN] it uh
+[01:00:18.000] [UNKNOWN] like it calculated
+[01:00:20.000] [UNKNOWN] okay
+[01:00:22.000] [UNKNOWN] okay any questions
+[01:00:29.150] [UNKNOWN] all right good
+[01:00:32.269] [UNKNOWN] uh we can put up here

@@ -1,0 +1,286 @@
+Distribute uniformly, right?
+If one point is distributed here, the second point shouldn't be here.
+It should be far from that.
+Let's say I have this point.
+The other point should be far from that.
+For example, here.
+Now I want to select the third.
+It shouldn't be closer to this one or this one.
+You need to distribute your n points, k points, uniformly.
+Every state should have its own center.
+Okay, not all the facilities in one side.
+Okay, it should be split.
+Okay, then it makes our work easier.
+Okay, so we have two methods.
+Random initialization, we can take that way, but it has its own cost.
+Maybe all the points are closed each other.
+or uniform redistribution.
+If you have one point here, the second point should be around here.
+Okay? So, which is the better method?
+So that's why we see here,
+uh, sorry, here, okay.
+So, if one point is random, the first point should be random, right?
+And then k minus points, other points, each as far away as possible from the previous points.
+The first point should be random.
+The other points should be as far as this one, maybe here.
+The paired one should be as far as from this view, maybe here.
+Okay And two points This helps us to distribute the point uniformly Make sense
+Yes?
+Ok.
+So, the first step is to initialize our clusters randomly or using this method.
+It's kind of like smarter than random.
+And after initialization, until the convergence, what we need to do, for each point we assign
+it to the cluster whose current centroid is the closest.
+Take each point and see that it's closer to each of those prototypes.
+Assign that.
+And then we update our centroid by taking the average of points within the pitchfomaster.
+And again repeat step 2.
+After updating the center, its members should be updated as well.
+And we keep doing this step, repeat 2 and 3, until the center doesn't change.
+Okay, until the center doesn't change, then you can stop it.
+Or maybe you can say after 50 steps, 100 steps.
+Stop, okay?
+So convergence means that points both move between the clusters
+and centroid states.
+Okay?
+Any questions?
+Okay.
+What is the best case?
+What is the best case?
+What is the best case?
+question
+what is this
+number of clusters
+is it 2
+3
+yeah here I know that it 2 right For this one it should be true
+But my data is not always like this.
+Maybe it's complicated, or it's more than 2D,
+that I can't look at the data.
+Here, if I look at the data, I know that this should be wrong.
+I don't think they do this, though.
+I think it's important to learn and gain.
+So, the problem is like, usually we say that how many times it is.
+So we need to see how I can automate this one.
+To see what could be the best case.
+I see some of you guys, what was your idea?
+Yeah, let's see your idea. What was your idea?
+We try to use a different number of cases and calculate the distance from each point
+of the center of the cluster and then compare absolute error to the top of the wall.
+Okay. So, okay, good. So let's start, for example, you have some data points.
+Okay. The minimum thing I can do is selecting two clusters.
+Let's for example, let's see for example this.
+For example this one.
+So I have these points.
+This is my data points.
+I start with two clusters
+maybe one cluster here
+and another cluster here
+if I start with two clusters at the end
+maybe this
+one cluster and this is going to be the second cluster
+So for k equal to I apply k and run the k only Okay And then 1 became is 3
+ok, let me discuss about this
+for k equal 2, I did something like this
+And what I do, I check that, this is the center for example, and this is updated center
+Ok
+I check that what is the distance of each point with its center
+Right?
+Whenever, like that metric is smaller, it shows that my clusters are compact each other
+each other. So for each cluster I measure the distance between the center and each point.
+something like this
+x i minus center
+ok x i minus center j
+ok and I do x squared
+if I go for all the centers I do this
+What gives me what it returns?
+The difference between each point and center.
+So for example, for this one it's going to show how much is the total distance between each point and its center.
+And here, same thing.
+And then I have some ratio of this.
+I calculated that one for k equal to for example it's getting I don't know 500.
+Ok, let's make it all.
+Ok, for e squared.
+So here is 500.
+500
+Then what I do, I increase 2
+I increase 2 to 3
+What does it mean?
+It is a relevant tool
+I select one more
+One more
+So maybe it's going to be something like this
+Something like this
+For that one
+So if I'm paying quality 3, also I apply 10 mins and check this value.
+Which is, it should be small.
+Ok?
+So what we do, again maybe I can normalize that one by number of clusters.
+So let's say it should be 400.
+So it's going to be 3 and then 400.
+I keep doing this. So for k equals 4, it's for example 200.
+For k equals 5, this is 180.
+and I notice that after that, again it is 180.
+This is again 180.
+Ok?
+So after 4, it is 200.
+And then after 5, it's 180.
+And 180.
+Ok?
+okay and then 180 okay if i draw this it's going to be something like elbow
+elbow shape it's going to be elbow shape okay so what i see that what is the what is there
+i'm learning here it shows that if you increase the number of clusters it doesn't change it doesn't
+change. So that means that here is cut point.
+Cut point.
+Cut point.
+Whenever it going to be collapsed the first point you can take and that is our optimal for optimal pain This one is optimal
+It says, this is the method that in practice we do like this.
+Otherwise I don't know what would be the best thing.
+This slide is talking about the set.
+How to select the first k. Try different k's.
+Starting with 2, we can get the change in the average distance of centroid.
+As k increases, the average falls rapidly until right k.
+Okay.
+On the ultimodic.
+Can its parts change a little or its pendants are going to be too long.
+Okay?
+Let's do that.
+Okay.
+Thanks.
+If I have 2, it's not good. If I have 2, it's not good. If I have 2 much, it's not good.
+But this one is good, right? Because I see that it means 3 clusters.
+only two clusters, maybe I missed something
+a super long cluster, another cluster
+so k is important
+how I can get
+we can look at the data visually
+it's not always like this, maybe it's more than 2D
+and the solution is very helpful
+if it's too many, it's not good
+So we have 4 here, but I know that it's too much, right?
+It's kind of like too much doing, like we are making fine granular.
+Okay, so we don't need this much.
+This can be one cluster other so three clusters are less cluster
+about the shortcoming of K-mins, I mentioned that
+convergence of K-mins
+heavily depends on the initial
+centralize. Okay? It can be arbitrary. If it's arbitrary, it means that it's completely
+randomly. It's going to be bad. Right? Because it takes time. They need more time to find
+an actual location. There are other methods. One was, I mentioned that, like PPK, the performance.
+So, it's one point at random and k minus one point apart from each other.
+This method is called k means plus plus.
+Okay, so we have to be random or first point randomly and then assign others like a unit
+or a state.
+So that method is called payments plus plus.
+So it means that we get a small sample points first and then cluster them by any algorithm.
+any algorithm? We have different ideas behind that. Okay, so, what this one tells, okay,
+don't forget about that one, the one you need to do for distribution, it's not the k-min.
+So the k-men is this.
+Pick a small sample of points.
+Okay.
+And then cluster them by one of the algorithms.
+The key hierarchical.
+Okay, this.
+Right.
+And then use the centroid.
+It's centroid as the seat.
+Okay.
+As the seat for next step Okay So what I mean is that we have lots of data and then we take sample of data not the whole
+data, we take the sample of data and then we try to cluster that one by for example
+When the prototypes are determined for that sample, we use that prototype as our initial prototype of payments.
+In other words, one step we apply something like the hierarchical, then its final prototype
+could be used as the initial prototype of the canvas.
+So that's the
+That's the
+For more information, visit www.fema.org
+Okay, let's just like to
+Okay, so
+Suppose I have these two data sets.
+Ok, I have this one and this one.
+So let's first focus on
+this one. If I apply k-means, what's going to happen?
+It's going to be a little shape, right? One cluster, the second cluster.
+What if I apply k-means on this?
+What would be the result?
+From this, upon this, it will be under this cluster, upon this, it will be under the second cluster.
+That means that K-means is good for this or not?
+No.
+It's not good.
+When K-means is good?
+K-means is good when our data is something like a circle, a separate circle, well separated.
+Well separated. Originally very separated. Something like this.
+But if our data is kind of like weird data
+It's weird, right? Something inside of something
+Right? Then
+The famous doesn't purple data.
+Make sense? So
+Our data should be something like this.
+to k-wins per formula.
+Okay?
+If it's like this, I can't
+run the k-wins on top of this one, right?
+If I apply k-wins on top of this, it's going to be separating two, for example, plus there,
+like this one and this one, and that's not the two.
+You always try to find the circles.
+Okay?
+So, that's why.
+Point assignment, which means aliens.
+Good.
+Then the clusters are nice.
+And convex.
+Convex.
+Convex shapes.
+Convex means like a circle or like a like what do you call them Like this
+Something like this.
+Right?
+So, the proper data is something like this.
+It's not exactly a circle circle, right?
+But the points are surrounded by one circle.
+Okay?
+So, it still fits.
+I'll be called that one.
+Thank you.
+Data should be in this format or it should be circle.
+This one is triple to this.
+This data is around the center.
+But if our data is like this it doesn matter So how about for this example This one is Peppel
+Kalins is okay.
+If you apply the agglomerative method to Peppel-Vell,
+this option here is k-means
+this option? hierarchical
+I can say that whenever k-means is ok
+you can apply the hierarchical as well
+but whenever k-means fails
+you have to do so
+Okay, so another rule.
+Nice shape, k-mins is okay. And also ablomerative method.
+Hierarchy is okay. If the shape is
+here, k-mins stays. Okay?
+So, that's why major rule. If it's
+nicely separated, we go with k-mins.
+If it's not, we go with hierarchy.
+Any questions?
+A1 and A2 means nuclear Euclidean distance Euclidean distance for absolute error
+this one is absolute error and this one is the error spread
+and if it is non Euclidean we go with doter
+And...
+Yeah, that's
+a good question.
+For this part,
+memory cluster
+is related to
+the
+I don't know.
+One of
+these algorithms
+and
+that's not
+possible.
+Yeah, I think we color everything.
+We discuss about everything which was required up to...
+to the other method of Mustang, which is an extension of tables, but for larger time.
+Any questions?
+No questions?
+Okay, so for next week, don't forget about the assignment that you're supposed to do.
+That's it for today. If there is no question, we can close.
+Okay, thank you.

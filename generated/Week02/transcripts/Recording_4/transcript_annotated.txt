@@ -1,0 +1,857 @@
+[00:00:00.000] [UNKNOWN] Now it's done because it's created Spark session on the other hand.
+[00:00:07.000] [UNKNOWN] So the version on Spark here is 4.01.
+[00:00:12.000] [UNKNOWN] So now we have our Spark session.
+[00:00:16.000] [UNKNOWN] It's created.
+[00:00:17.000] [UNKNOWN] We can go and work here.
+[00:00:19.000] [UNKNOWN] So the first thing here is that we need to know how to create our data structure, our table.
+[00:00:28.000] [UNKNOWN] Okay, the type of table we have here is called DataFrame.
+[00:00:32.280] [UNKNOWN] Okay, DataFrame we have here, and also I'm not supposed to be called that for the DataFrame.
+[00:00:38.500] [UNKNOWN] There are a couple of ways to create the DataFrame.
+[00:00:41.780] [UNKNOWN] You can create DataFrame from an array, or you can create your DataFrame from Excel file,
+[00:00:51.700] [UNKNOWN] CSV file, which is the Excel file.
+[00:00:53.799] [UNKNOWN] You need to just upload that one and then load that CSV file into your data frame.
+[00:01:01.799] [UNKNOWN] Okay? Or to your data structure.
+[00:01:04.799] [UNKNOWN] And also maybe you can create your data frame as Pandas data frame and to make that one through Christ Okay so I mentioned three links And I going to go one by one there
+[00:01:22.002] [UNKNOWN] a way to create this data frame. So first
+[00:01:26.002] [UNKNOWN] thing is that how you can create data frame from a list or
+[00:01:30.002] [UNKNOWN] let's say array. Ok, so I have it
+[00:01:34.002] [UNKNOWN] list here. So I call
+[00:01:38.002] [UNKNOWN] call that one as data. Okay, so this is defined by bracket. Okay, so, and then you have in
+[00:01:48.462] [UNKNOWN] parentheses the first record, the second record, the third record, the fourth record,
+[00:01:53.202] [UNKNOWN] the fifth record. And I mentioned that, like the column saying, the first one is the name,
+[00:01:59.482] [UNKNOWN] the second one is age, the third one is occupation, and the last one is the salad. Okay, now I have
+[00:02:06.922] [UNKNOWN] this one. But that's in the format of the list.
+[00:02:13.922] [UNKNOWN] If I print the data off, like just the data itself,
+[00:02:21.922] [UNKNOWN] it going to show me something like this So the first record our first tuffle
+[00:02:37.005] [UNKNOWN] second tuffle,
+[00:02:39.005] [UNKNOWN] and other space.
+[00:02:41.005] [UNKNOWN] Ok?
+[00:02:42.005] [UNKNOWN] So,
+[00:02:43.005] [UNKNOWN] the only thing you need to do is that
+[00:02:47.005] [UNKNOWN] you need to write start
+[00:02:49.005] [UNKNOWN] that creates data frames.
+[00:02:51.005] [UNKNOWN] auto what? auto keystay. And who are you calling me? So, and then, if you do that one, you
+[00:03:06.005] [UNKNOWN] can assign that one to a rival like here, and then you can print here. But if you print
+[00:03:13.005] [UNKNOWN] print the df it doesn't show properly. I say that print here. Okay? So it doesn't show
+[00:03:25.005] [UNKNOWN] the data frame. It just shows the columns. So to do so, what you need to do, rather than
+[00:03:33.005] [UNKNOWN] So, if you want to read it, you need to write df.show.
+[00:03:40.005] [UNKNOWN] So always df shows you what you have in your data function So it shows you the data
+[00:03:51.007] [UNKNOWN] Sometimes you want to show like just some data of this data, right?
+[00:03:58.007] [UNKNOWN] So for example, just two records.
+[00:04:01.007] [UNKNOWN] What you need to do is inside of show, if you like to,
+[00:04:05.007] [UNKNOWN] So this will be only two records.
+[00:04:07.007] [UNKNOWN] Two head rows.
+[00:04:09.007] [UNKNOWN] Okay, or top record.
+[00:04:11.007] [UNKNOWN] You remove that one.
+[00:04:13.007] [UNKNOWN] So, it shows all the
+[00:04:17.007] [UNKNOWN] you know, this file.
+[00:04:19.007] [UNKNOWN] So, let me create one more.
+[00:04:21.007] [UNKNOWN] Here.
+[00:04:23.007] [UNKNOWN] One more record.
+[00:04:27.007] [UNKNOWN] I'm adding one more record.
+[00:04:29.007] [UNKNOWN] I believe we have this file in the
+[00:04:33.007] [UNKNOWN] than the campers.
+[00:04:36.807] [UNKNOWN] So OK.
+[00:05:00.000] [UNKNOWN] So, to show all the problems here, again, I added this one more.
+[00:05:09.000] [UNKNOWN] I'm thinking of the three or whatever you want to do.
+[00:05:13.000] [UNKNOWN] Anyway, okay. So, that's one way to create from the list.
+[00:05:21.000] [UNKNOWN] The second way is you want to create the data frame from a pandas data frame.
+[00:05:31.000] [UNKNOWN] To create that one, first you need to import pandas.
+[00:05:38.000] [UNKNOWN] Import pandas as PD.
+[00:05:41.000] [UNKNOWN] This PD is their allies name.
+[00:05:45.000] [UNKNOWN] If next time you want to use a panda, you don't need to write pandas dot.
+[00:05:50.000] [UNKNOWN] Just say td dot.
+[00:05:52.000] [UNKNOWN] Okay?
+[00:05:53.000] [UNKNOWN] So, and I define a dictionary.
+[00:05:57.000] [UNKNOWN] Okay?
+[00:05:58.000] [UNKNOWN] This is a dictionary.
+[00:06:00.000] [UNKNOWN] I use this dictionary to create my data frame.
+[00:06:06.000] [UNKNOWN] So here rather than like already if you remember we had a list and then we introduced a column Here we can introduce the columns or yeah like the column name here has the key and you have one value
+[00:06:25.002] [UNKNOWN] Okay and the second key, the value. Head key and then value is that here.
+[00:06:33.002] [UNKNOWN] But you need to know that if you have this one is 3, this one is also 3 to match.
+[00:06:49.002] [UNKNOWN] And then after this creation of this dictionary, just say pandas.dataframe
+[00:06:58.002] [UNKNOWN] I know that it should be capital D and capital F, or beta B, and provide the name of the restriction
+[00:07:06.002] [UNKNOWN] A. I call that for the Pandas data.
+[00:07:12.002] [UNKNOWN] Okay, so I can print the Pandas here.
+[00:07:15.002] [UNKNOWN] Okay, if you print Pandas here, let me show you.
+[00:07:19.002] [UNKNOWN] So for now suppose that we just want to create a pandas data dataframe I want to have the spark dataframe
+[00:07:46.005] [UNKNOWN] So, it's easy. Just write spark dot create data frame, like the one is for the list, and inside of the parentheses, add it on this,
+[00:07:55.005] [UNKNOWN] it's the Pandas VN.
+[00:07:59.005] [UNKNOWN] Okay? And then you can show that.
+[00:08:03.005] [UNKNOWN] So, interesting point here is that you can show the Pandas here just by print, but for a high spark data frame,
+[00:08:13.005] [UNKNOWN] We need to write .
+[00:08:15.005] [UNKNOWN] Okay, so
+[00:08:17.005] [UNKNOWN] that's what
+[00:08:19.005] [UNKNOWN] like this one, both of them are
+[00:08:21.005] [UNKNOWN] in a lot of points.
+[00:08:23.005] [UNKNOWN] Like this one is
+[00:08:25.005] [UNKNOWN] just for some
+[00:08:27.005] [UNKNOWN] linebackers
+[00:08:29.005] [UNKNOWN] from the
+[00:08:31.005] [UNKNOWN] pen.
+[00:08:33.005] [UNKNOWN] Any questions?
+[00:08:37.005] [UNKNOWN] Yes.
+[00:08:39.005] [UNKNOWN] What is this?
+[00:08:40.005] [UNKNOWN] 1 part H we need to combine one part OK let see what going on If you miss this one something like this right
+[00:08:50.007] [UNKNOWN] So, it's going to be different.
+[00:08:54.007] [UNKNOWN] Otherwise, you need to say, for example, it's nan.
+[00:08:58.007] [UNKNOWN] You need to get nan's word here, or maybe pv.
+[00:09:07.007] [UNKNOWN] I will wake up.
+[00:09:36.987] [UNKNOWN] so you can write something
+[00:10:00.000] [UNKNOWN] But if you click like this, it will be done.
+[00:10:04.000] [UNKNOWN] That's why I mentioned that this slide should be same as this.
+[00:10:15.000] [UNKNOWN] We have three labels.
+[00:10:17.000] [UNKNOWN] We need to have main and not be.
+[00:10:21.000] [UNKNOWN] So let's change this one to the previous value, which was the place.
+[00:10:29.799] [UNKNOWN] OK.
+[00:10:34.299] [UNKNOWN] So sometimes, but this one is for what?
+[00:10:38.600] [UNKNOWN] So manual creation of data, right?
+[00:10:43.600] [UNKNOWN] It could be time consuming sometimes, right?
+[00:10:48.100] [UNKNOWN] like to create your data frame manually.
+[00:10:52.100] [UNKNOWN] Sometimes we have our data in a CSV folder.
+[00:10:56.100] [UNKNOWN] Suppose that you have a feed data, and you already saved that file.
+[00:11:00.100] [UNKNOWN] You generated that CSV file.
+[00:11:04.100] [UNKNOWN] I can feed that one
+[00:11:08.100] [UNKNOWN] directly to our data frame What I need here is something like this So let me do this
+[00:11:19.997] [UNKNOWN] Okay, so,
+[00:11:24.997] [UNKNOWN] we can create a data frame like a,
+[00:11:27.997] [UNKNOWN] let me go over there.
+[00:11:30.997] [UNKNOWN] Let's see that
+[00:11:34.997] [UNKNOWN] I can find the CSV file.
+[00:11:37.997] [UNKNOWN] For example, CSV file.
+[00:11:43.997] [UNKNOWN] OK, CSV file.
+[00:11:46.997] [UNKNOWN] OK, for example, this is fine.
+[00:11:50.997] [UNKNOWN] Oh, this is not really.
+[00:11:54.997] [UNKNOWN] So let's see that.
+[00:11:57.997] [UNKNOWN] Now, I just wanted to go to the next video.
+[00:12:04.997] [UNKNOWN] Now, for now, before working, okay, so I save this data set.
+[00:12:11.997] [UNKNOWN] What I need to do, I need to load this data to our ID, right?
+[00:12:19.997] [UNKNOWN] Because I'm in clock.
+[00:12:22.997] [UNKNOWN] So I can give the exact ad if I write c like c and then the ad It doesn know that what is it So what I need to do I need to first go and find upload
+[00:12:39.874] [UNKNOWN] I'm going to have something here.
+[00:12:46.834] [UNKNOWN] Yeah, all right.
+[00:12:48.854] [UNKNOWN] Okay.
+[00:12:50.054] [UNKNOWN] And then upload.
+[00:12:52.874] [UNKNOWN] And then you can go here.
+[00:12:54.994] [UNKNOWN] and just pull this fly
+[00:12:58.994] [UNKNOWN] and I have this one, right?
+[00:13:02.994] [UNKNOWN] It's called a e. So what I need to do
+[00:13:06.994] [UNKNOWN] is
+[00:13:10.994] [UNKNOWN] you just put it here and
+[00:13:14.994] [UNKNOWN] press button A, and creating new cell
+[00:13:18.994] [UNKNOWN] produce. So what you need to do is
+[00:13:22.994] [UNKNOWN] and copy hat.
+[00:13:27.994] [UNKNOWN] And then if you say that
+[00:13:30.994] [UNKNOWN] spark
+[00:13:34.994] [UNKNOWN] spark spark and here just provide the path for data
+[00:13:49.991] [UNKNOWN] Ok, so the path for data is Topia.
+[00:13:54.991] [UNKNOWN] Topia, copy the path and...
+[00:14:00.991] [UNKNOWN] Ok, so we have to add these two as well, like header is equal to 2 and n.
+[00:14:07.991] [UNKNOWN] I can show you that it goes, you know, like this, two parameters, and two, or set that
+[00:14:18.871] [UNKNOWN] what I knew was going to have one, but for now consider this one, and then I call this
+[00:14:24.211] [UNKNOWN] one as, for example, I s bar T y T f 1, or whatever, like a post-par H 2.
+[00:14:37.991] [UNKNOWN] So, post-tar, let's say here.
+[00:14:42.531] [UNKNOWN] Okay?
+[00:14:43.431] [UNKNOWN] Let's make it true.
+[00:14:45.531] [UNKNOWN] And then,
+[00:14:48.671] [UNKNOWN] A, and then N.
+[00:14:51.511] [UNKNOWN] Okay?
+[00:14:52.171] [UNKNOWN] So, I can show this part.
+[00:14:55.751] [UNKNOWN] Okay?
+[00:14:56.431] [UNKNOWN] So,
+[00:14:59.491] [UNKNOWN] okay,
+[00:15:00.000] [UNKNOWN] I loaded that paper to my data frame and what I can do right now I can work with this paper.
+[00:15:12.000] [UNKNOWN] I can do analysis, find the average of column age, let's see which one is the maximum, which one is the minimum, I don't know.
+[00:15:24.000] [UNKNOWN] So try to filter and so on and so forth that I think is going to work on.
+[00:15:30.000] [UNKNOWN] So you need to try to add.
+[00:15:33.000] [UNKNOWN] So maybe some easy way here is that you can try to add.
+[00:15:38.000] [UNKNOWN] And copy this.
+[00:15:41.000] [UNKNOWN] And copy that.
+[00:15:43.000] [UNKNOWN] And then put right here as that.
+[00:15:50.000] [UNKNOWN] Okay, so just let me show you this.
+[00:15:56.000] [UNKNOWN] What if we don't have this?
+[00:15:58.000] [UNKNOWN] Let me just control it.
+[00:16:02.000] [UNKNOWN] Let me show you the data but you can use the header
+[00:16:34.422] [UNKNOWN] The default value is false.
+[00:16:36.422] [UNKNOWN] If I remove that one, it considers as false.
+[00:16:38.422] [UNKNOWN] That's why it doesn't show fully.
+[00:16:42.422] [UNKNOWN] Okay, so this one is not necessary, but this one is necessary.
+[00:16:52.422] [UNKNOWN] Header equals true.
+[00:16:54.422] [UNKNOWN] Let's make it simple.
+[00:16:56.422] [UNKNOWN] Header equals true.
+[00:17:00.422] [UNKNOWN] So you see that the first person is 1928.
+[00:17:06.422] [UNKNOWN] If I remove this one and run it, I see that one, but it shows one extra, let's say, column.
+[00:17:17.422] [UNKNOWN] Right?
+[00:17:18.422] [UNKNOWN] I don't know that.
+[00:17:19.422] [UNKNOWN] This one should be as the column, but I see it as the value.
+[00:17:24.422] [UNKNOWN] That why that it all please And is there any calls Any questions why like always add either equal any questions i have a question but usually we use the big data framework we will
+[00:17:39.325] [UNKNOWN] use data from the hdfs right from hdfs but you
+[00:17:44.845] [UNKNOWN] only show us like you csv format so how can we use
+[00:17:49.485] [UNKNOWN] data from the DFS.
+[00:18:19.485] [UNKNOWN] Like as I'm working on Google Code Apps,
+[00:18:22.925] [UNKNOWN] that's where I am building the data.
+[00:18:25.085] [UNKNOWN] Yeah.
+[00:18:25.885] [UNKNOWN] Otherwise, I don't need to run, for example, the pie chart.
+[00:18:31.105] [UNKNOWN] And here, I just need to provide the path of your device.
+[00:18:35.105] [UNKNOWN] Yeah.
+[00:18:36.445] [UNKNOWN] So if I want to show that one, I better
+[00:18:39.165] [UNKNOWN] show that one later when I talking about the data OK thank you
+[00:19:07.287] [UNKNOWN] Yeah, and we have the pass.
+[00:19:10.007] [UNKNOWN] Yeah.
+[00:19:10.507] [UNKNOWN] The 100% is in the middle.
+[00:19:12.007] [UNKNOWN] OK?
+[00:19:12.507] [UNKNOWN] So.
+[00:19:16.907] [UNKNOWN] OK.
+[00:19:18.907] [UNKNOWN] This is an example that we have.
+[00:19:22.407] [UNKNOWN] OK, as you see, it shows the whole, like if I want to find
+[00:19:27.127] [UNKNOWN] records here.
+[00:19:28.587] [UNKNOWN] Maybe sometimes what we have, or this is very big.
+[00:19:33.927] [UNKNOWN] Like, suppose that you have millions of records,
+[00:19:36.867] [UNKNOWN] and you want to have a quick view of the data.
+[00:19:39.947] [UNKNOWN] You don't want to load all the data shown here.
+[00:19:43.107] [UNKNOWN] You don't have enough space here.
+[00:19:45.087] [UNKNOWN] OK, now I'm talking about the memory work.
+[00:19:48.967] [UNKNOWN] It's a few months to show it's going to be very big, right?
+[00:19:52.307] [UNKNOWN] So you can see that it's close.
+[00:19:55.387] [UNKNOWN] In that time, we limit that time to talk
+[00:20:00.000] [UNKNOWN] And we can say like in pandas, rather than .show, we have .h.
+[00:20:07.000] [UNKNOWN] Okay, it's doing the same. .h5 is a show me the file.
+[00:20:14.000] [UNKNOWN] Okay.
+[00:20:17.000] [UNKNOWN] So for now, I just ignore this.
+[00:20:21.000] [UNKNOWN] Okay.
+[00:20:24.000] [UNKNOWN] Okay, here there is another example that we have California housing data.
+[00:20:31.000] [UNKNOWN] I think we have this data always, if you check you have this data automatically in your,
+[00:20:40.000] [UNKNOWN] so we have some data sets, like California housing, and so on and so forth, right?
+[00:20:49.000] [UNKNOWN] So you can again, if you have the sample maker, automatically you have that.
+[00:20:59.000] [UNKNOWN] Again, what you need to do is to copy paste the tag here and paste it.
+[00:21:09.000] [UNKNOWN] Okay So this one is going to go hard here And okay
+[00:21:19.997] [UNKNOWN] Let's see how we have.
+[00:21:24.997] [UNKNOWN] Okay, so.
+[00:21:29.997] [UNKNOWN] I'm going to remove this one.
+[00:21:32.997] [UNKNOWN] So, maybe the easy way to load the data is that we don't need to load it manually.
+[00:21:37.997] [UNKNOWN] create a CSV file, right? Outside, create a CSV file.
+[00:21:48.997] [UNKNOWN] Keep the column name, value, and save that one as CSV.
+[00:21:53.997] [UNKNOWN] And then just load this.
+[00:21:55.997] [UNKNOWN] Because in programming, we need to do, okay, what is this dictionary, what is that?
+[00:22:00.997] [UNKNOWN] rather than
+[00:22:02.997] [UNKNOWN] to prevent those complexities
+[00:22:07.997] [UNKNOWN] it is clear to your PSP file
+[00:22:09.997] [UNKNOWN] outside and
+[00:22:11.997] [UNKNOWN] say that for an end-to-end
+[00:22:13.997] [UNKNOWN] if it's Excel file
+[00:22:17.997] [UNKNOWN] I believe it's also possible to
+[00:22:19.997] [UNKNOWN] load from Excel file
+[00:22:23.997] [UNKNOWN] load from Excel file H0 2 I star 3 So we can go from h05 to ice bar
+[00:22:37.994] [UNKNOWN] Okay, so what we need is similar, just you need to make something like this.
+[00:22:49.994] [UNKNOWN] So, save this part, create.format, provide you to accurate Excel file, and then set this
+[00:23:00.994] [UNKNOWN] plan to .
+[00:23:02.994] [UNKNOWN] Okay, so that's why I majorly, we are working with CSV.
+[00:23:08.994] [UNKNOWN] But anyway, if your user is not in the CSV format, you can, or, let's see, make so,
+[00:23:15.994] [UNKNOWN] So again, we can go through the .
+[00:23:22.234] [UNKNOWN] OK, so I have another data set here.
+[00:23:25.754] [UNKNOWN] Just reload the test.
+[00:23:28.934] [UNKNOWN] And OK so this is the data set about housing right So some houses data what is the activity and longitude of that house What is the median age I think these are some information of house prices in the human post code
+[00:23:55.991] [UNKNOWN] Let's suppose that you have a post-salm code, and the central post-salm code has its own latitude and longitude, right?
+[00:24:01.991] [UNKNOWN] You know that for each point, the one that I have here, it has its own latitude and longitude.
+[00:24:08.991] [UNKNOWN] This is for the central post-alcoholic.
+[00:24:15.991] [UNKNOWN] For example, in downtown Vancouver, the post-alcoholic, you take one of those, and the central
+[00:24:21.991] [UNKNOWN] post-alcoholic is here.
+[00:24:25.991] [UNKNOWN] The median age of housing in that post-alcoholic is 27.
+[00:24:31.991] [UNKNOWN] average total number of rooms is 3800
+[00:24:36.791] [UNKNOWN] but it cannot be just for one house
+[00:24:39.311] [UNKNOWN] that's why you see like four of the houses
+[00:24:42.811] [UNKNOWN] but this one is like a big yard
+[00:24:45.111] [UNKNOWN] and total bedrooms and
+[00:24:48.851] [UNKNOWN] some information
+[00:24:52.451] [UNKNOWN] other information like
+[00:24:55.171] [UNKNOWN] population
+[00:25:00.000] [UNKNOWN] and that will start with household, median income, and median house value.
+[00:25:07.000] [UNKNOWN] Okay, the value is equal.
+[00:25:10.000] [UNKNOWN] Okay, so I'm not sure what I did.
+[00:25:15.000] [UNKNOWN] Are you going to see this one?
+[00:25:18.000] [UNKNOWN] It's 0.6, but anyway, that's the data that we want to load.
+[00:25:23.000] [UNKNOWN] And I'll just show the telecode of that one.
+[00:25:28.000] [UNKNOWN] Okay, so I want to know that how many records do I have.
+[00:25:35.000] [UNKNOWN] Okay, so what is that?
+[00:25:39.000] [UNKNOWN] Go to the CSV file and open that one and read how many records I have.
+[00:25:45.000] [UNKNOWN] Okay, it's not a practical rate.
+[00:25:48.000] [UNKNOWN] So after I load the data here to CSV file, I can read the number of rows.
+[00:25:57.000] [UNKNOWN] In Adults we just say dot shape. Here in dot shape it shows number of rows and number of columns.
+[00:26:04.000] [UNKNOWN] But here rather than that one you have the name of data frame df This one shows the number of rows And df
+[00:26:25.002] [UNKNOWN] shows the columns that you have, like the format of this.
+[00:26:32.002] [UNKNOWN] format of this. If you say I want to let off that form, it shows the number of columns.
+[00:26:39.002] [UNKNOWN] That's why if you print df.columns and print let off df.columns, it's going to show you
+[00:26:49.002] [UNKNOWN] how many records and how many columns you have. So, I'm doing the same thing here. So,
+[00:27:00.002] [UNKNOWN] I call this one a DSDSB which treats as something bigger like what we call this one is
+[00:27:09.002] [UNKNOWN] So, I'm going to add it for the other thing, add it for, you know, it will be a something.
+[00:27:19.002] [UNKNOWN] Okay.
+[00:27:20.002] [UNKNOWN] And then...
+[00:27:32.002] [UNKNOWN] Okay So I have 3000 red codes and I have 9 columns
+[00:27:51.005] [UNKNOWN] You have 9 columns in white.
+[00:27:53.005] [UNKNOWN] It makes 6.
+[00:27:55.005] [UNKNOWN] You have 9 columns.
+[00:27:57.005] [UNKNOWN] And 3000.
+[00:27:59.005] [UNKNOWN] You don't load all of them here.
+[00:28:01.005] [UNKNOWN] Don't show that form.
+[00:28:05.005] [UNKNOWN] It shows all the top right here.
+[00:28:09.005] [UNKNOWN] Alright.
+[00:28:11.005] [UNKNOWN] So, you can see only that 3000.
+[00:28:15.005] [UNKNOWN] By this one you can get the image.
+[00:28:19.005] [UNKNOWN] This is where you can get the information.
+[00:28:26.005] [UNKNOWN] You can have both of your data, so you can have access to each of the data.
+[00:28:32.005] [UNKNOWN] Okay?
+[00:28:34.005] [UNKNOWN] So, any questions?
+[00:28:37.005] [UNKNOWN] So far Okay I might just run through this one rather than what it shows me like a parallel
+[00:28:54.007] [UNKNOWN] number of columns, it shows a list of columns, and I say no, I don't want to list of columns,
+[00:29:03.007] [UNKNOWN] I want to link some of this list.
+[00:29:07.007] [UNKNOWN] The link of this list is just the number of columns.
+[00:29:13.007] [UNKNOWN] If you want to see that which columns you have in your data, just write the name of data frame, dot com.
+[00:29:19.007] [UNKNOWN] That's it.
+[00:29:21.007] [UNKNOWN] Let me see that.
+[00:29:25.007] [UNKNOWN] Yeah, maybe I can print the columns itself as we view that columns here.
+[00:29:32.007] [UNKNOWN] Here's the precinct to list the columns names.
+[00:29:44.007] [UNKNOWN] Okay?
+[00:29:46.007] [UNKNOWN] And I have.
+[00:29:48.007] [UNKNOWN] I want to be a chosen precinct.
+[00:29:52.007] [UNKNOWN] I'll put it here, but I'm going to finish it.
+[00:29:58.007] [UNKNOWN] So, this is this.
+[00:30:00.000] [UNKNOWN] I want to finish this thing.
+[00:30:07.000] [UNKNOWN] Let me see how this word here.
+[00:30:12.000] [UNKNOWN] I write this.
+[00:30:14.000] [UNKNOWN] List here housing.
+[00:30:19.000] [UNKNOWN] This doesn't show that properly.
+[00:30:29.000] [UNKNOWN] This doesn't show that.
+[00:30:33.000] [UNKNOWN] Rather than here, it's got columns.
+[00:30:39.000] [UNKNOWN] This here.
+[00:30:43.000] [UNKNOWN] Yeah, it's cool that we still go much, you see that it's not very good at extra-coverable.
+[00:30:51.000] [UNKNOWN] That's not the general thing, it's a CFF file.
+[00:31:01.000] [UNKNOWN] Okay, any questions so far?
+[00:31:03.000] [UNKNOWN] Do we have this CSV file on the campus?
+[00:31:08.000] [UNKNOWN] Seeing your situation or when you say probably Some know what On this CSD5 Yeah on webcam Oh we have that Similarly if you go to Moodle code Similar date You have it
+[00:31:20.877] [UNKNOWN] Yeah, it's like you both can have this.
+[00:31:23.677] [UNKNOWN] But the other one that I loaded is the soundboard.
+[00:31:27.917] [UNKNOWN] Like this one.
+[00:31:29.917] [UNKNOWN] Yeah, this one is just a soundboard, right?
+[00:31:32.877] [UNKNOWN] You can load any.
+[00:31:39.997] [UNKNOWN] Okay, question? Okay, let's move on this again, on this data frame. I want to do what I have done. So, that's the first thing. Later, if you have a data set, the first thing is that you load that data frame, check that's how many records you have, how many columns you have, okay, to get the idea about the data.
+[00:32:05.997] [UNKNOWN] and then you start to working with that data.
+[00:32:12.997] [UNKNOWN] So what we have learned is how to load the data.
+[00:32:17.997] [UNKNOWN] We are going to do some basic data frame operations.
+[00:32:24.997] [UNKNOWN] So we know that here is the show shows the topic course we can provide here we don
+[00:32:34.994] [UNKNOWN] provide, since this is all this way, and here's the columns, just for the, okay.
+[00:32:41.994] [UNKNOWN] We have one more thing, I think we talked about this, or for this part, let's explain
+[00:32:51.994] [UNKNOWN] So I'm going to explain that.
+[00:32:54.374] [UNKNOWN] I'm going to explain this one.
+[00:32:57.994] [UNKNOWN] So this is the first state of the data frame
+[00:33:00.434] [UNKNOWN] that we have, right?
+[00:33:02.394] [UNKNOWN] So OK.
+[00:33:12.594] [UNKNOWN] So what I have, I'm going to explain this one.
+[00:33:20.894] [UNKNOWN] So if we say Df.show, it shows the data frame.
+[00:33:26.894] [UNKNOWN] But if we say that Df.show is defined, let's see what it says.
+[00:33:31.894] [UNKNOWN] So it shows that each color is some statistic.
+[00:33:37.894] [UNKNOWN] For example and those statistics are counts So how many names do I have How many names do I have
+[00:33:51.991] [UNKNOWN] Average of, let's focus on the H, which is the name of the screen.
+[00:33:56.991] [UNKNOWN] So I have six H here in my data.
+[00:34:00.991] [UNKNOWN] I activate this one.
+[00:34:03.991] [UNKNOWN] So you see that we have six values here.
+[00:34:08.991] [UNKNOWN] This one is the average, this one is the standard union, okay, and this one is the minimum and maximum.
+[00:34:18.991] [UNKNOWN] So we see that for A the minimum is 18 and the maximum is 52.
+[00:34:27.991] [UNKNOWN] How many records do I have?
+[00:34:32.991] [UNKNOWN] And what is that range is, okay, so I can do the same thing for other teachers or other
+[00:34:39.991] [UNKNOWN] common learnings, but the occupation of some of the teachers doesn't have, right?
+[00:34:44.991] [UNKNOWN] So this is do not, okay, you can take a mean of occupation, that's extreme.
+[00:34:51.991] [UNKNOWN] So that's why you don't have some that range.
+[00:34:54.991] [UNKNOWN] But mean and max makes sense, because mean and max is sorting based on the
+[00:35:00.000] [UNKNOWN] as people based on their character.
+[00:35:03.000] [UNKNOWN] Right?
+[00:35:04.000] [UNKNOWN] So, what's started in the first, and the last one is then,
+[00:35:08.000] [UNKNOWN] action.
+[00:35:09.000] [UNKNOWN] You know, we have a .
+[00:35:13.000] [UNKNOWN] Okay?
+[00:35:14.000] [UNKNOWN] So, this one is also a very nice function.
+[00:35:20.000] [UNKNOWN] So, I'm going to suggest that I remove the parts.
+[00:35:26.000] [UNKNOWN] I don't want to show you that one.
+[00:35:33.000] [UNKNOWN] This one itself is a data print.
+[00:35:38.000] [UNKNOWN] If you want to see that data print, you need to write .show.
+[00:35:45.000] [UNKNOWN] So, okay, so here . describe,
+[00:35:51.000] [UNKNOWN] So you can try the parentheses, like a 3-8 type of parentheses, and it does show some statistics about this.
+[00:35:59.000] [UNKNOWN] So you can try for the previous one.
+[00:36:03.000] [UNKNOWN] Like, I want to see that rather than...
+[00:36:12.000] [UNKNOWN] This goes about first already so I can add PFS pulsing
+[00:36:22.002] [UNKNOWN] So, for PFS pulsing, I want to describe it to see that average of the system has somewhat
+[00:36:32.002] [UNKNOWN] So, okay.
+[00:36:37.002] [UNKNOWN] So, because the idea of bringing in here are many values,
+[00:36:42.002] [UNKNOWN] which is for all of them, and which is for all of them,
+[00:36:46.002] [UNKNOWN] which is for the information.
+[00:36:49.002] [UNKNOWN] Okay, we have that book.
+[00:36:51.002] [UNKNOWN] Okay, for now, I think we can stop here.
+[00:37:03.002] [UNKNOWN] I ask you to...
+[00:37:05.002] [UNKNOWN] Okay.
+[00:37:07.002] [UNKNOWN] Maybe we can go to the same slide.
+[00:37:17.002] [UNKNOWN] Let see what we have here
+[00:37:37.005] [UNKNOWN] Let's see if we're ready to open up this one.
+[00:37:45.005] [UNKNOWN] Okay, that's the wall.
+[00:37:49.005] [UNKNOWN] It's more.
+[00:37:51.005] [UNKNOWN] Oh, we have all the new numbers, the two values, the how many, all the almonds, etc.
+[00:38:06.005] [UNKNOWN] So, we can use this one.
+[00:38:12.005] [UNKNOWN] Yeah, this one is good.
+[00:38:19.005] [UNKNOWN] Okay, so I'm not sure how I can share, but just go to this side.
+[00:38:27.005] [UNKNOWN] Okay.
+[00:38:32.005] [UNKNOWN] Just Google Sample CSV the first thing You see that from a tool list of information Everyone can see this name
+[00:38:50.007] [UNKNOWN] And then we're going to go to here, and load ct.csp.
+[00:38:59.007] [UNKNOWN] Okay?
+[00:39:00.007] [UNKNOWN] Which one?
+[00:39:01.007] [UNKNOWN] Ct.
+[00:39:02.007] [UNKNOWN] Ct.csp.
+[00:39:03.007] [UNKNOWN] Okay.
+[00:39:04.007] [UNKNOWN] Okay, so when you have this data, what I'm going to do, what you need to do, so...
+[00:39:33.007] [UNKNOWN] Okay, so you will have everything. Let me know that, just load this data with CSP.
+[00:39:42.007] [UNKNOWN] Like the data phrase. Okay, this is a vice part data phrase.
+[00:39:49.007] [UNKNOWN] And let me know the name of the columns. It shows something like this.
+[00:39:55.007] [UNKNOWN] Number of records, number of columns, and this is the number of columns.
+[00:40:00.000] [UNKNOWN] Okay, so load the data, show me table columns, program rows.
+[00:40:07.000] [UNKNOWN] Okay, let me write.
+[00:40:10.000] [UNKNOWN] So, the people at the back, so it's not easy to see.
+[00:40:15.000] [UNKNOWN] So, first step.
+[00:40:18.000] [UNKNOWN] Load, it is dot CSV.
+[00:40:25.000] [UNKNOWN] CSV, it is dot CSV and show first n record this
+[00:40:53.000] [UNKNOWN] columns print show number of rows number of columns and at the end describe stats
+[00:41:21.997] [UNKNOWN] Okay?
+[00:41:25.997] [UNKNOWN] One practice.
+[00:41:29.997] [UNKNOWN] Is there both a team of two people?
+[00:41:33.997] [UNKNOWN] Or just both individuals?
+[00:41:37.997] [UNKNOWN] I just want to find the first one
+[00:41:51.997] [UNKNOWN] This is the sample of CSB file
+[00:41:58.997] [UNKNOWN] And the second is Florida State University
+[00:42:02.997] [UNKNOWN] And the city of CSB
+[00:42:05.997] [UNKNOWN] OK So this is just writing Thank you
+[00:42:54.994] [UNKNOWN] Thank you.
+[00:43:24.994] [UNKNOWN] Okay it clear for everyone Thank you
+[00:44:09.991] [UNKNOWN] Thank you.
+[00:44:39.991] [UNKNOWN] Thank you.
+[00:45:00.000] [UNKNOWN] Thank you.
+[00:45:30.000] [UNKNOWN] 下面
+[00:45:57.039] [UNKNOWN] I don know Thank you
+[00:46:40.002] [UNKNOWN] There is noilded
+[00:46:43.582] [UNKNOWN] And it's opening it up
+[00:46:45.122] [UNKNOWN] No, don't work too bad
+[00:46:50.362] [UNKNOWN] You know?
+[00:46:53.022] [UNKNOWN] Okay, super망
+[00:46:54.682] [UNKNOWN] Um
+[00:47:04.102] [UNKNOWN] What are you doing?
+[00:47:05.902] [UNKNOWN] You're here to bring me that
+[00:47:08.862] [UNKNOWN] Jed camera
+[00:47:15.242] [UNKNOWN] YSS
+[00:47:19.242] [UNKNOWN] 人
+[00:47:33.302] [UNKNOWN] Practice
+[00:47:36.005] [UNKNOWN] .
+[00:47:40.005] [UNKNOWN] .
+[00:47:42.005] [UNKNOWN] .
+[00:47:52.005] [UNKNOWN] You speed up Novakop and tell them, so quick is it?
+[00:48:22.005] [UNKNOWN] Thank you
+[00:49:10.007] [UNKNOWN] Thank you.
+[00:49:40.007] [UNKNOWN] Just
+[00:49:44.007] [UNKNOWN] Just
+[00:50:00.000] [UNKNOWN] Do you have any emails?
+[00:50:03.000] [UNKNOWN] Okay.
+[00:50:05.000] [UNKNOWN] Hold up.
+[00:50:07.000] [UNKNOWN] And then,
+[00:50:09.000] [UNKNOWN] and sign in.
+[00:50:11.000] [UNKNOWN] Okay, let's do it now.
+[00:50:13.000] [UNKNOWN] Okay, yes?
+[00:50:15.000] [UNKNOWN] No, no, no.
+[00:50:17.000] [UNKNOWN] No, no.
+[00:50:19.000] [UNKNOWN] No, no.
+[00:50:21.000] [UNKNOWN] No, no.
+[00:50:23.000] [UNKNOWN] No, no.
+[00:50:25.000] [UNKNOWN] No, no.
+[00:50:27.000] [UNKNOWN] Okay, yes.
+[00:50:29.000] [UNKNOWN] athead
+[00:50:59.000] [UNKNOWN] oh i think you should insert the
+[00:51:09.460] [UNKNOWN] This is the part that LTE will break I don idea anything It is
+[00:51:38.717] [UNKNOWN] do
+[00:51:56.317] [UNKNOWN] you know
+[00:52:08.717] [UNKNOWN] That the one that actually
+[00:52:36.994] [UNKNOWN] ...
+[00:52:40.994] [UNKNOWN] ...
+[00:52:42.994] [UNKNOWN] ...
+[00:52:44.994] [UNKNOWN] ...
+[00:52:46.994] [UNKNOWN] ...
+[00:52:48.994] [UNKNOWN] ...
+[00:52:50.994] [UNKNOWN] ...
+[00:52:52.994] [UNKNOWN] Are you guys getting error for loading that CSV file?
+[00:52:57.994] [UNKNOWN] No.
+[00:52:58.994] [UNKNOWN] No.
+[00:52:59.994] [UNKNOWN] Who's getting the error?
+[00:53:02.994] [UNKNOWN] When you are loading from...
+[00:53:07.994] [UNKNOWN] Did you load that file?
+[00:53:17.994] [UNKNOWN] I don't want to try it.
+[00:53:21.994] [UNKNOWN] Yeah.
+[00:53:23.994] [UNKNOWN] Oh, just here.
+[00:53:27.994] [UNKNOWN] Go here.
+[00:53:29.994] [UNKNOWN] Go here.
+[00:53:31.994] [UNKNOWN] Go here.
+[00:53:33.994] [UNKNOWN] Okay.
+[00:53:37.994] [UNKNOWN] Yeah do that one Who was given it Has your Thank you
+[00:54:09.991] [UNKNOWN] This one, you have this thing, I don't need to take this one.
+[00:54:20.991] [UNKNOWN] Okay?
+[00:54:21.991] [UNKNOWN] You don't need to go.
+[00:54:23.991] [UNKNOWN] Okay?
+[00:54:24.991] [UNKNOWN] You can't take the pass.
+[00:54:28.991] [UNKNOWN] No, no, this is a copycat.
+[00:54:30.991] [UNKNOWN] Copycat.
+[00:54:32.991] [UNKNOWN] Copycat.
+[00:54:34.991] [UNKNOWN] RPEASH
+[00:54:58.691] [UNKNOWN] Ok, now let me check there's a ghost
+[00:55:00.000] [UNKNOWN] P Snow
+[00:55:30.000] [UNKNOWN] So I can't.
+[00:55:31.000] [UNKNOWN] Otherwise, it can.
+[00:55:32.000] [UNKNOWN] Because now you have a big thing here.
+[00:55:35.000] [UNKNOWN] Yeah.
+[00:55:36.000] [UNKNOWN] Yeah.
+[00:55:37.000] [UNKNOWN] Yeah.
+[00:55:38.000] [UNKNOWN] I think you are not sure.
+[00:55:41.000] [UNKNOWN] You are getting a camera thing.
+[00:55:43.000] [UNKNOWN] But.
+[00:55:45.000] [UNKNOWN] Yeah, you can focus on this.
+[00:55:49.000] [UNKNOWN] You can focus on this.
+[00:55:51.000] [UNKNOWN] You can focus on this.
+[00:55:52.000] [UNKNOWN] You can focus on this.
+[00:55:55.000] [UNKNOWN] You can focus on this.
+[00:55:57.000] [UNKNOWN] You can focus on this.
+[00:55:59.000] [UNKNOWN] Thank you
+[00:56:40.002] [UNKNOWN] Thank you.
+[00:57:10.002] [UNKNOWN] I want to do it Thank you
+[00:57:55.005] [UNKNOWN] I don't know how to go.
+[00:57:57.005] [UNKNOWN] Why are you talking about the same thing?
+[00:58:02.005] [UNKNOWN] I'm going to go to the same place.
+[00:58:12.005] [UNKNOWN] I'm going to go to the same place.
+[00:58:14.005] [UNKNOWN] I'm going to go to the same place.
+[00:58:16.005] [UNKNOWN] I'm going to go to the same place.
+[00:58:21.005] [UNKNOWN] You can buy a new song.
+[00:58:24.005] [UNKNOWN] So you can do a bunch of things.
+[00:58:26.005] [UNKNOWN] It's a bunch of things that you can do.
+[00:58:28.005] [UNKNOWN] What do you think?
+[00:58:30.005] [UNKNOWN] How do you do it?
+[00:58:32.005] [UNKNOWN] You have to do it.
+[00:58:34.005] [UNKNOWN] You can do it.
+[00:58:36.005] [UNKNOWN] Do you know what you do?
+[00:58:38.005] [UNKNOWN] Do you know what you do?
+[00:58:40.005] [UNKNOWN] Is there a lot of things in the world I don know I don know I don know I don know the North I don know the North
+[00:58:54.007] [UNKNOWN] Why?
+[00:58:56.007] [UNKNOWN] Why?
+[00:58:58.007] [UNKNOWN] I'm still here.
+[00:59:00.007] [UNKNOWN] I'm still here.
+[00:59:02.007] [UNKNOWN] I'm in a post.
+[00:59:04.007] [UNKNOWN] Wow.
+[00:59:06.007] [UNKNOWN] Wow.
+[00:59:08.007] [UNKNOWN] Oh, yeah.
+[00:59:10.007] [UNKNOWN] Oh.
+[00:59:12.007] [UNKNOWN] Oh.
+[00:59:14.007] [UNKNOWN] Oh, oh.
+[00:59:20.007] [UNKNOWN] Oh.
+[00:59:22.007] [UNKNOWN] Oh.
+[00:59:24.007] [UNKNOWN] Oh.
+[00:59:26.007] [UNKNOWN] Oh.
+[00:59:28.007] [UNKNOWN] Oh.
+[00:59:30.007] [UNKNOWN] Oh.
+[00:59:32.007] [UNKNOWN] Oh.
+[00:59:34.007] [UNKNOWN] Oh.
+[00:59:36.007] [UNKNOWN] Oh.
+[00:59:38.007] [UNKNOWN] Thank you.
+[01:00:00.000] [UNKNOWN] Okay.
+[01:00:01.000] [UNKNOWN] Okay.
+[01:00:02.000] [UNKNOWN] The people who did that, when they work together, right?
+[01:00:15.000] [UNKNOWN] If you have a question, just ask your friends.
+[01:00:19.000] [UNKNOWN] I can't, I can't just go over.
+[01:00:22.000] [UNKNOWN] I haven't got my two.
+[01:00:23.000] [UNKNOWN] Okay.
+[01:00:24.000] [UNKNOWN] So.
+[01:00:25.000] [UNKNOWN] Let's go.
+[01:00:55.000] [UNKNOWN] 10 columns and this test.
+[01:00:58.059] [UNKNOWN] What's the average for column?
+[01:01:06.059] [UNKNOWN] What's the average for column?
+[01:01:13.940] [UNKNOWN] Less 10 35 25 35 uh
+[01:01:24.957] [UNKNOWN] 30. almost 30 okay 31 okay all right so for this guy it should show the average missing
+[01:01:33.997] [UNKNOWN] Okay, so this data set as an example, alright, so let's continue, and we can get them to
+[01:01:48.997] [UNKNOWN] the same data frame.
+[01:01:50.997] [UNKNOWN] And for now just keep your work, I mean just hold that work, hold on, and continue to see
+[01:02:00.997] [UNKNOWN] So what else do we have?
+[01:02:02.997] [UNKNOWN] So I'm working on the data frame that we have here closing.
+[01:02:10.997] [UNKNOWN] Okay, so I think I'm working on the .
+[01:02:18.997] [UNKNOWN] But it is necessary that sometimes I see that some of you guys work is that if you created a session you didn run that If you don create a session for this part you can run the other code The same is the creation of this session
+[01:02:37.994] [UNKNOWN] Okay? Here. It's necessary.
+[01:02:39.994] [UNKNOWN] Otherwise, loading is not possible.
+[01:02:43.994] [UNKNOWN] Okay, so,
+[01:02:46.994] [UNKNOWN] The other thing that is important and we use a lot that one is the...
+[01:02:53.994] [UNKNOWN] I think it's going to be much better.
+[01:02:57.994] [UNKNOWN] So, I can't do this here.
+[01:03:02.994] [UNKNOWN] I'll say...
+[01:03:07.994] [UNKNOWN] I'll say...
+[01:03:09.994] [UNKNOWN] I'll say...
+[01:03:13.994] [UNKNOWN] Okay, so the information that we want.
+[01:03:27.194] [UNKNOWN] Now I want to...
+[01:03:30.194] [UNKNOWN] So what I going to do most of the time there a a question like that You want to do some get some query on top of our data frame
+[01:03:52.451] [UNKNOWN] Okay.
+[01:03:53.271] [UNKNOWN] We call that one as integer.
+[01:03:55.911] [UNKNOWN] Okay.
+[01:03:56.991] [UNKNOWN] So, for example, I don't know how many records do we have on this data frame?
+[01:04:05.171] [UNKNOWN] 100, no, 3,000.
+[01:04:07.811] [UNKNOWN] 3,000 records.
+[01:04:08.791] [UNKNOWN] But I don't need all of this.
+[01:04:11.491] [UNKNOWN] Somebody asked me that, okay, can you show me only the houses, which are new ones, right?
+[01:04:22.171] [UNKNOWN] The ones which are under pennies.
+[01:04:25.691] [UNKNOWN] Okay?
+[01:04:26.611] [UNKNOWN] Because I see here, average age is 27, 43, and so on.
+[01:04:33.651] [UNKNOWN] I don't want to see all of this.
+[01:04:36.051] [UNKNOWN] Okay?
+[01:04:36.431] [UNKNOWN] What I can do.
+[01:04:37.231] [UNKNOWN] I want to filter my data frame.
+[01:04:41.231] [UNKNOWN] To what? To the ones that is less than
+[01:04:45.231] [UNKNOWN] the ages, less than, for example, 10, or equal 10.
+[01:04:49.231] [UNKNOWN] Okay? So it's called filtering.
+[01:04:53.231] [UNKNOWN] So, for now, can you press that button to move that?
+[01:04:57.231] [UNKNOWN] Yeah. Okay.
+[01:05:00.000] [UNKNOWN] So what I mean is like this. I have a data frame like here, okay, so our DF underlying
+[01:05:17.239] [UNKNOWN] CSV, and it has some problems. Somebody asked me that, okay, can you show me only the records
+[01:05:28.300] [UNKNOWN] for which this feature is less than 5 or greater than 5 or equal something.
+[01:05:35.300] [UNKNOWN] Okay? So the question can be, like the equation we can use between any of this.
+[01:05:42.300] [UNKNOWN] For equal, we use double equal. Okay? For not equal, we use not equal. Right?
+[01:05:51.300] [UNKNOWN] Or maybe we can add this one.
+[01:05:55.300] [UNKNOWN] These are the comparison operator we have.
+[01:05:59.300] [UNKNOWN] Okay? It could be, depends on the request, we can use the draw.
+[01:06:07.300] [UNKNOWN] So the question here is that can you show me those under the age of under the 10 So what I can do here just I need to simply write the name of the data frame and inside
+[01:06:26.042] [UNKNOWN] of the bracket, okay, so let's start from here, df underline csv, and then again, df
+[01:06:37.682] [UNKNOWN] underline C, Sv dot, Csv dot, let me see that it's dot, or you can bring it to the game like it.
+[01:06:53.382] [UNKNOWN] Yeah, okay.
+[01:06:54.762] [UNKNOWN] Okay, so dot, let's say this column is just H.
+[01:07:05.082] [UNKNOWN] Okay, so dot h, okay?
+[01:07:12.082] [UNKNOWN] So this h is less than or equal 10.
+[01:07:19.082] [UNKNOWN] That's it.
+[01:07:22.082] [UNKNOWN] And I can assign this one So what I mean here is that from here from here CSV I want the record for each column
+[01:07:41.145] [UNKNOWN] A, here we have dot, is less than that.
+[01:07:47.245] [UNKNOWN] Okay?
+[01:07:49.245] [UNKNOWN] And I can't show this one.
+[01:07:51.645] [UNKNOWN] I have two ways. .show, or assign that one as new df or whatever, like just a df, as well as df1, and then df1.show.
+[01:08:14.185] [UNKNOWN] Okay, that's it.
+[01:08:19.185] [UNKNOWN] So, this is very practical.
+[01:08:22.185] [UNKNOWN] Very practical.
+[01:08:24.185] [UNKNOWN] And depends on the question, request we can change this.
+[01:08:29.185] [UNKNOWN] Sometimes, this condition is a combined condition.
+[01:08:34.185] [UNKNOWN] For example I asked that all the houses under 10 years and the total rooms is the greater than I don know greater than 1 Okay
+[01:08:50.687] [UNKNOWN] So, two-one.
+[01:08:52.667] [UNKNOWN] Or, 80 less than 10, and total bedroom is, I don't know, like an equal 100.
+[01:09:04.587] [UNKNOWN] Depends on the question, right?
+[01:09:06.327] [UNKNOWN] So here we have AND, right?
+[01:09:11.967] [UNKNOWN] True, true condition.
+[01:09:14.047] [UNKNOWN] That's the next step that I'm going to show, but let's see how we can run this code.
+[01:09:20.327] [UNKNOWN] So what I'm talking about is loading this, okay, and...
+[01:09:36.327] [UNKNOWN] Okay, so
+[01:09:46.327] [UNKNOWN] So that's when selecting what you're carrying
+[01:09:48.327] [UNKNOWN] and then you want to
+[01:09:50.327] [UNKNOWN] find the dfcse dot
+[01:09:56.327] [UNKNOWN] like this, again dfcse
+[01:10:00.000] [UNKNOWN] dot age is withstand change.
+[01:10:06.000] [UNKNOWN] Ok, and then I call that one as here one.
+[01:10:10.000] [UNKNOWN] And I want to see that, first I want to see that,
+[01:10:15.000] [UNKNOWN] let's show that one.
+[01:10:18.000] [UNKNOWN] Plus the error.
+[01:10:21.000] [UNKNOWN] So attribute age is not, so the name of the column is not age.
+[01:10:28.000] [UNKNOWN] hal Mohr
+[01:10:42.579] [UNKNOWN] hal
+[01:10:43.819] [UNKNOWN] hal
+[01:10:47.100] [UNKNOWN] hal
+[01:10:50.380] [UNKNOWN] hal
+[01:10:55.960] [UNKNOWN] e
+[01:10:58.000] [UNKNOWN] What better the value of is this thing or something That why it over Okay
+[01:11:20.657] [UNKNOWN] Let's see that.
+[01:11:23.037] [UNKNOWN] So, the example.
+[01:11:25.197] [UNKNOWN] Okay.
+[01:11:25.677] [UNKNOWN] And this one, let me see that.
+[01:11:37.197] [UNKNOWN] Okay.
+[01:11:37.717] [UNKNOWN] Probably the c type is something that we can't.
+[01:11:41.717] [UNKNOWN] Okay, so let's move on the population.
+[01:11:45.717] [UNKNOWN] Okay, so I have a population.
+[01:11:49.717] [UNKNOWN] So rather than this, I'm using the population of
+[01:11:53.717] [UNKNOWN] ... rather than this, I use the population.
+[01:11:57.717] [UNKNOWN] population
+[01:12:05.717] [UNKNOWN] the name of population is population
+[01:12:09.717] [UNKNOWN] population less than 1000
+[01:12:13.717] [UNKNOWN] ok
+[01:12:15.717] [UNKNOWN] I got the same name
+[01:12:19.717] [UNKNOWN] maybe arrow comes from
+[01:12:23.717] [UNKNOWN] I think it the name We have similar CPUs The cool But let name is not right The name is not right
+[01:12:34.994] [UNKNOWN] The value of 5 to scene cannot be cast to be here.
+[01:12:40.994] [UNKNOWN] That's right.
+[01:12:42.994] [UNKNOWN] Okay.
+[01:12:44.994] [UNKNOWN] No.
+[01:12:46.994] [UNKNOWN] Um, it's not to be used to this.
+[01:12:53.994] [UNKNOWN] It's not to be used to be used to be used to be used to be used to.
+[01:12:58.994] [UNKNOWN] Yeah, I know.
+[01:13:00.994] [UNKNOWN] It's okay.
+[01:13:03.994] [UNKNOWN] Okay, so, let me start the A.
+[01:13:05.994] [UNKNOWN] Because this value for A is the same, that's why I need to raise A.
+[01:13:15.994] [UNKNOWN] So, what's the name for the name?
+[01:13:22.994] [UNKNOWN] I'll say the median.
+[01:13:25.994] [UNKNOWN] Okay, done.
+[01:13:26.994] [UNKNOWN] I'll say median.
+[01:13:29.994] [UNKNOWN] Okay, so the reason is that, like, if I want to show this, this is inside of the penny flux.
+[01:13:38.994] [UNKNOWN] Okay here we are This one shows all the ones for which it less than any Yeah like this one is in the format of a screen that what
+[01:13:54.991] [UNKNOWN] Maybe it didn't show all of them, right?
+[01:13:59.991] [UNKNOWN] We might have some.
+[01:14:03.991] [UNKNOWN] Let's add something like V.
+[01:14:11.991] [UNKNOWN] Yeah, I think it shows all of them.
+[01:14:14.991] [UNKNOWN] Okay.
+[01:14:22.991] [UNKNOWN] Okay, so what I did, that's the same thing because our data is a screen.
+[01:14:28.991] [UNKNOWN] In this condition, I need to put my value to any or whatever inside of it.
+[01:14:37.991] [UNKNOWN] If it's integer, I don't need one.
+[01:14:40.991] [UNKNOWN] If our data types are integer, we don't need to do that wrong.
+[01:14:45.991] [UNKNOWN] Let me see if I can show the data types.
+[01:14:51.991] [UNKNOWN] So, D drives, yeah, here.
+[01:14:55.991] [UNKNOWN] this side
+[01:14:57.551] [UNKNOWN] you see now all of them are string
+[01:15:00.000] [UNKNOWN] Okay, so if you write the name of data for any types, it shows that all of them are string.
+[01:15:07.000] [UNKNOWN] If that was integer, you don't need to put things inside of the question.
+[01:15:12.000] [UNKNOWN] Okay, that's what we were getting here.
+[01:15:15.000] [UNKNOWN] But for now, it's better to check the d type first.
+[01:15:19.000] [UNKNOWN] And I got that one, it's string.
+[01:15:22.000] [UNKNOWN] So I put my condition inside of there.
+[01:15:25.000] [UNKNOWN] Okay, so now I want to see that how many records do I have.
+[01:15:29.000] [UNKNOWN] It just shows that you prints that what?
+[01:15:41.039] [UNKNOWN] I need to print, right?
+[01:15:54.520] [UNKNOWN] Okay I have 654 Okay So and then I can say if one does only five of those
+[01:16:26.902] [UNKNOWN] For example, and all of them ages under 20.
+[01:16:38.202] [UNKNOWN] I have a little bit.
+[01:16:45.202] [UNKNOWN] So you go.
+[01:16:53.202] [UNKNOWN] We call this one as .
+[01:17:00.202] [UNKNOWN] Okay.
+[01:17:01.202] [UNKNOWN] So.
+[01:17:06.202] [UNKNOWN] I'm going to move on.
+[01:17:18.202] [UNKNOWN] Okay, so there is another example here.
+[01:17:22.202] [UNKNOWN] It shows that population gradients is 3000 Again here I going to take quotations Okay so for all of this for example population is
+[01:17:44.005] [UNKNOWN] Okay, population is greater than 3,000, but this one is...
+[01:17:51.005] [UNKNOWN] I think the reason here is that because of these seals, it doesn't show well.
+[01:17:58.005] [UNKNOWN] You know why? Because here, if I want to make it clear, I should add something like this.
+[01:18:16.005] [UNKNOWN] Or otherwise, I need to first come right to integer, not to have decisions.
+[01:18:23.005] [UNKNOWN] See, right here.
+[01:18:26.005] [UNKNOWN] So, we have this much shape.
+[01:18:31.005] [UNKNOWN] So, let's back to this example.
+[01:18:37.005] [UNKNOWN] here.
+[01:18:38.005] [UNKNOWN] OK here we don get the error because yeah if you want this number you just
+[01:18:50.007] [UNKNOWN] Okay, this is one way and the other way is using the filter.
+[01:19:00.007] [UNKNOWN] This method.
+[01:19:08.007] [UNKNOWN] So rather than this, I'm using this similar thing but using the filter.
+[01:19:19.007] [UNKNOWN] if you can.
+[01:19:25.007] [UNKNOWN] OK.
+[01:19:26.007] [UNKNOWN] So let's do it here.
+[01:19:37.007] [UNKNOWN] OK.
+[01:19:37.507] [UNKNOWN] So I'm going to mention how I can use the .
+[01:19:49.007] [UNKNOWN] Okay, so I have the same code, but I'll be basing.
+[01:20:00.000] [UNKNOWN] So I have dfcse, df underline cse, and then I can say enter,
+[01:20:26.560] [UNKNOWN] And inside of the parentheses, as you see, like we just mentioned, similar things, power
+[01:20:37.560] [UNKNOWN] condition.
+[01:20:38.560] [UNKNOWN] Okay?
+[01:20:39.560] [UNKNOWN] So that's exactly the same as this one.
+[01:20:44.560] [UNKNOWN] I call this one as GF2.
+[01:20:47.560] [UNKNOWN] Okay?
+[01:20:48.560] [UNKNOWN] But what's the difference here?
+[01:20:53.560] [UNKNOWN] Here I have inside of the bracket, but here rather than having inside of the bracket, I use
+[01:21:01.560] [UNKNOWN] Pinch it.
+[01:21:02.560] [UNKNOWN] Ok?
+[01:21:03.560] [UNKNOWN] So similar.
+[01:21:04.560] [UNKNOWN] So then I can say that pinch pinch and just throw the polygons And that the same Ok So both of the way is possible This is the right there
+[01:21:21.997] [UNKNOWN] Approach 1, way 1.
+[01:21:23.997] [UNKNOWN] Okay, way 1.
+[01:21:27.997] [UNKNOWN] And this is way 2.
+[01:21:33.997] [UNKNOWN] Okay, we'll take that one.
+[01:21:39.997] [UNKNOWN] So here we have filter keyboard and everything should be inside of the parentheses.
+[01:21:46.997] [UNKNOWN] But this one is inside of the bracket.
+[01:21:50.997] [UNKNOWN] Like majorly this is the standard, okay?
+[01:21:53.997] [UNKNOWN] We have exactly the same thing in Pandas.
+[01:21:57.997] [UNKNOWN] Okay, so in Pandas if you want to filter, we don't use a dot filter.
+[01:22:03.997] [UNKNOWN] We use just one.
+[01:22:09.997] [UNKNOWN] Um?
+[01:22:11.997] [UNKNOWN] I don't know.
+[01:22:13.997] [UNKNOWN] I don't know.
+[01:22:15.997] [UNKNOWN] I don't know.
+[01:22:17.997] [UNKNOWN] Yeah.
+[01:22:19.997] [UNKNOWN] Yeah, this is a good question.
+[01:22:21.997] [UNKNOWN] I don't know.
+[01:22:23.997] [UNKNOWN] I don know But I don know Oh I sorry I know there Oh
+[01:22:43.494] [UNKNOWN] OK.
+[01:22:45.414] [UNKNOWN] OK so is there one saying
+[01:22:48.454] [UNKNOWN] all right you need to make that.
+[01:22:50.334] [UNKNOWN] Even I believe this one
+[01:22:52.314] [UNKNOWN] let's have to create a thousand
+[01:22:54.954] [UNKNOWN] Yeah.
+[01:23:24.954] [UNKNOWN] This one is green So this is Okay Yeah We gonna make it
+[01:23:49.991] [UNKNOWN] Okay.
+[01:23:51.991] [UNKNOWN] And...
+[01:23:53.991] [UNKNOWN] I think
+[01:23:55.991] [UNKNOWN] about
+[01:23:57.991] [UNKNOWN] for example...
+[01:23:59.991] [UNKNOWN] Okay.
+[01:24:01.991] [UNKNOWN] So, the other
+[01:24:03.991] [UNKNOWN] question here is that, what if
+[01:24:05.991] [UNKNOWN] I want to
+[01:24:07.991] [UNKNOWN] male's white conditions.
+[01:24:09.991] [UNKNOWN] Okay?
+[01:24:11.991] [UNKNOWN] So I want to have
+[01:24:13.991] [UNKNOWN] the one house
+[01:24:15.991] [UNKNOWN] median age is less than 20
+[01:24:17.991] [UNKNOWN] and
+[01:24:19.991] [UNKNOWN] other conditions.
+[01:24:21.991] [UNKNOWN] Okay? So in that case
+[01:24:23.991] [UNKNOWN] so these are the operators
+[01:24:25.991] [UNKNOWN] that we're going to use
+[01:24:27.991] [UNKNOWN] it's and
+[01:24:29.991] [UNKNOWN] this is or
+[01:24:31.991] [UNKNOWN] okay and
+[01:24:33.991] [UNKNOWN] like ampersine
+[01:24:35.991] [UNKNOWN] and this one is 4
+[01:24:38.851] [UNKNOWN] so this one is 10
+[01:24:42.871] [UNKNOWN] and this one is 4
+[01:24:45.611] [UNKNOWN] so what I need to do
+[01:24:48.191] [UNKNOWN] I just print
+[01:24:51.731] [UNKNOWN] like 5
+[01:24:52.831] [UNKNOWN] I need to add
+[01:24:56.991] [UNKNOWN] something like
+[01:25:00.000] [UNKNOWN] Suppose that I want to see the records will reach the age of less than 20 and the total
+[01:25:11.199] [UNKNOWN] loss is greater than something.
+[01:25:14.199] [UNKNOWN] And.
+[01:25:15.199] [UNKNOWN] Okay?
+[01:25:16.199] [UNKNOWN] So I'm going to have the same thing, but here I have this one and the second dimension.
+[01:25:25.199] [UNKNOWN] Okay?
+[01:25:26.199] [UNKNOWN] Let me see that I have examples like that.
+[01:25:31.199] [UNKNOWN] So what I mean is like this.
+[01:25:33.199] [UNKNOWN] Let's go here.
+[01:25:40.199] [UNKNOWN] Okay, so.
+[01:25:50.199] [UNKNOWN] Okay.
+[01:25:52.199] [UNKNOWN] So.
+[01:25:56.199] [UNKNOWN] This is the first condition.
+[01:25:58.199] [UNKNOWN] I have to put this side of the campuses and then say, and.
+[01:26:03.199] [UNKNOWN] And this is the second condition So the format is like this And then I want to have second condition like futile room is less than something
+[01:26:15.925] [UNKNOWN] So what I need to do is write the list if cst.totalTones is greater than 1000.
+[01:26:36.925] [UNKNOWN] Okay, and I'll run the .
+[01:26:43.925] [UNKNOWN] Because our data otherwise is better to .
+[01:26:49.925] [UNKNOWN] Okay, so this is the first condition, and this is the second condition.
+[01:26:57.925] [UNKNOWN] Now I can run it.
+[01:26:59.925] [UNKNOWN] Call this one as df3 and df3 and df3.
+[01:27:09.925] [UNKNOWN] Let's see that.
+[01:27:11.925] [UNKNOWN] Okay.
+[01:27:13.925] [UNKNOWN] I will have the number part Let see that as 2000 Okay I changed to 2000
+[01:27:25.930] [UNKNOWN] We see that the number decreased from 654 to 501.
+[01:27:32.950] [UNKNOWN] This is how we can combine our conditions.
+[01:27:37.650] [UNKNOWN] Okay, so exactly the same as before,
+[01:27:41.310] [UNKNOWN] but we can add more conditions.
+[01:27:45.310] [UNKNOWN] Let's put inside of the practices, this one, and this one, and then add second one.
+[01:27:55.310] [UNKNOWN] Okay? Or you can say four.
+[01:27:59.310] [UNKNOWN] So four. Second one.
+[01:28:03.310] [UNKNOWN] Okay?
+[01:28:05.310] [UNKNOWN] But if you have only one condition, this parenthesis is not
+[01:28:12.930] [UNKNOWN] .
+[01:28:14.190] [UNKNOWN] You can have or it's not .
+[01:28:18.090] [UNKNOWN] OK?
+[01:28:22.590] [UNKNOWN] Question OK Let take a break and then we can take a break at work after that
+[01:28:54.775] [UNKNOWN] Thank you.
+[01:29:24.775] [UNKNOWN] Thank you.

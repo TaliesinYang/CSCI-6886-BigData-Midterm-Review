@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# Week 04\n# PySpark DataFrame\n# Operations\n\nDataFrame 操作回顾\n\n[[Week04/notes|完整笔记]]","x":0,"y":250,"width":280,"height":200,"color":"6"},
+		{"id":"branch1","type":"text","text":"## 数据过滤\n\n单条件：\ndf.filter(df[\"Age\"] > 25)\n\n多条件（铁律）：\n(cond1) & (cond2)\n(cond1) | (cond2)\n~(cond)\n\n必须：括号 + &|~\n禁止：and/or/not\n\n[[Week04/notes#4) 条件过滤|详细说明]]","x":350,"y":-40,"width":300,"height":380,"color":"3"},
+		{"id":"branch2","type":"text","text":"## 缺失值处理\n\nfillna 方法：\n- fillna(0)：全部填 0\n- fillna({\"A\": val})：指定列\n- 均值填充：avg() → fillna\n\n选择策略：\n- 对称分布 → 均值\n- 有异常值 → 中位数\n- 类别列 → 众数\n\n[[Week04/notes#5) 缺失值处理|详细内容]]","x":350,"y":380,"width":300,"height":380,"color":"2"},
+		{"id":"branch3","type":"text","text":"## DataFrame Join\n\n四种类型：\n- inner：只保留匹配\n- left：保留左表全部\n- right：保留右表全部\n- outer：保留全部\n\n语法：\ndf1.join(df2, on=\"key\",\n         how=\"inner\")\n\n[[Week04/notes#6) DataFrame 合并|详细内容]]","x":720,"y":-40,"width":300,"height":360,"color":"5"},
+		{"id":"branch4","type":"text","text":"## GroupBy + Aggregation\n\ngroupBy(\"col\").agg(\n  avg(\"val\").alias(\"avg\"),\n  sum(\"val\").alias(\"total\"),\n  count(\"*\").alias(\"cnt\")\n)\n\n聚合函数：\navg, sum, count, max, min\n\n必须：用 alias() 命名\n\n[[Week04/notes#7) 分组与聚合|详细内容]]","x":720,"y":360,"width":300,"height":380,"color":"4"},
+		{"id":"branch5","type":"text","text":"## 常见错误\n\n1. 多条件不加括号\n2. 用 and 代替 &\n3. 聚合不用 alias\n4. 忘记 header=True\n5. 忘记 SparkSession\n6. Join 列名冲突\n\n[[Week04/notes#9) 课堂强调的常见错误|详细内容]]\n[[Week04/Reminders|重点提醒]]","x":1090,"y":120,"width":300,"height":380,"color":"1"}
+	],
+	"edges":[
+		{"id":"c-b1","fromNode":"center","toNode":"branch1","fromSide":"right","toSide":"left"},
+		{"id":"c-b2","fromNode":"center","toNode":"branch2","fromSide":"right","toSide":"left"},
+		{"id":"b1-b3","fromNode":"branch1","toNode":"branch3","fromSide":"right","toSide":"left"},
+		{"id":"b2-b4","fromNode":"branch2","toNode":"branch4","fromSide":"right","toSide":"left"},
+		{"id":"b3-b5","fromNode":"branch3","toNode":"branch5","fromSide":"right","toSide":"left"},
+		{"id":"b4-b5","fromNode":"branch4","toNode":"branch5","fromSide":"right","toSide":"left"}
+	]
+}

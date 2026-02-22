@@ -1,0 +1,2046 @@
+[00:02:33.610] [UNKNOWN] Okay.
+[00:02:34.150] [UNKNOWN] Are you here?
+[00:02:39.960] [UNKNOWN] Do we have anyone lying?
+[00:02:42.620] [UNKNOWN] Okay.
+[00:02:43.300] [UNKNOWN] You are here, right?
+[00:02:45.740] [UNKNOWN] Okay.
+[00:02:46.219] [UNKNOWN] Are you ready?
+[00:02:59.240] [UNKNOWN] One more.
+[00:03:02.759] [UNKNOWN] Let's say that you are here.
+[00:03:04.199] [UNKNOWN] One more.
+[00:03:04.680] [UNKNOWN] You are here.
+[00:03:05.139] [UNKNOWN] Okay.
+[00:03:06.340] [UNKNOWN] Do we have any?
+[00:03:07.900] [UNKNOWN] One more.
+[00:03:08.639] [UNKNOWN] What's the name?
+[00:03:10.139] [UNKNOWN] One more.
+[00:03:11.599] [UNKNOWN] One more.
+[00:03:13.180] [UNKNOWN] One more.
+[00:03:17.360] [UNKNOWN] What's the name?
+[00:03:18.159] [UNKNOWN] One more.
+[00:03:18.460] [UNKNOWN] One more.
+[00:03:19.439] [UNKNOWN] One more.
+[00:03:22.419] [UNKNOWN] One more.
+[00:03:29.379] [UNKNOWN] Okay.
+[00:03:47.840] [UNKNOWN] Keep going.
+[00:03:51.520] [UNKNOWN] Keep going.
+[00:03:53.199] [UNKNOWN] One more.
+[00:03:54.240] [UNKNOWN] Okay.
+[00:03:57.669] [UNKNOWN] Oh
+[00:04:30.990] [UNKNOWN] Which yeah, but I don't bring my laptops
+[00:04:51.139] [UNKNOWN] I
+[00:06:04.079] [UNKNOWN] I
+[00:06:47.100] [UNKNOWN] I'm quickly want to go to the next topic
+[00:06:51.139] [UNKNOWN] So there is one more
+[00:06:53.759] [UNKNOWN] computer notebook about the Pi Spark
+[00:06:56.339] [UNKNOWN] Okay, maybe we're gonna get back to that one later
+[00:07:00.579] [UNKNOWN] So for now, I'm going to the other slides
+[00:07:06.379] [UNKNOWN] There's a topic which is
+[00:07:08.920] [UNKNOWN] called plastic
+[00:07:11.339] [UNKNOWN] Okay, so there are a couple of initial slides
+[00:07:15.819] [UNKNOWN] about the machine learning
+[00:07:21.209] [UNKNOWN] And it's
+[00:07:26.240] [UNKNOWN] Frank's what we have here. I'm going to give this introduction first, maybe four or five
+[00:07:35.629] [UNKNOWN] slides and then I'm going to go
+[00:07:38.670] [UNKNOWN] focus on the
+[00:07:41.290] [UNKNOWN] cluster
+[00:07:41.649] [UNKNOWN] In general, machine learning is under the
+[00:07:47.110] [UNKNOWN] branch of AI
+[00:07:49.170] [UNKNOWN] Okay
+[00:07:51.490] [UNKNOWN] We have some big data and we want to see that what kind of pattern we can find inside of this data
+[00:08:01.790] [UNKNOWN] Okay, so
+[00:08:03.069] [UNKNOWN] Sometimes our data is labeled means that we have our target
+[00:08:08.649] [UNKNOWN] Sometimes it's not labeled. Okay, so if it's labeled data, we call that one supervised
+[00:08:17.639] [UNKNOWN] supervised data and the algorithm which is applied on top of that one is called supervised learning algorithm
+[00:08:25.170] [UNKNOWN] If our data is not labeled, we have to use unsupervised algorithm
+[00:08:29.980] [UNKNOWN] And one of those unsupervised algorithm is in the cluster
+[00:08:38.070] [UNKNOWN] For supervised algorithm, if our target is classes, there is going to be classification
+[00:08:45.570] [UNKNOWN] It's a float number or something like integer numbers, but unlimited numbers
+[00:08:53.450] [UNKNOWN] It's going to be a deviation problem
+[00:08:56.960] [UNKNOWN] So the majority of you would know about that one, but it's just a recall
+[00:09:05.720] [UNKNOWN] We have AI as a big
+[00:09:09.500] [UNKNOWN] set and we have machine learning and a subset of this
+[00:09:14.299] [UNKNOWN] Inside of machine learning we have neural network
+[00:09:17.340] [UNKNOWN] or deep learning. So as I mentioned, type of learning is supervised, majorly unsupervised
+[00:09:37.509] [UNKNOWN] Sometimes part of our data is labeled, part of that one is not labeled. It's called semi-supervised
+[00:09:45.529] [UNKNOWN] Another type of learning is called
+[00:09:49.129] [UNKNOWN] important learning
+[00:09:51.029] [UNKNOWN] But generally we focus on supervised and unsupervised
+[00:09:54.789] [UNKNOWN] We have this category. This one is not very common
+[00:09:58.610] [UNKNOWN] Which common is this two?
+[00:10:01.450] [UNKNOWN] And sometimes we focus on learning
+[00:10:08.220] [UNKNOWN] Okay
+[00:10:08.899] [UNKNOWN] In supervised learning, for example, we have some data, the blue ones
+[00:10:14.879] [UNKNOWN] We have here and this is the level of ice
+[00:10:19.799] [UNKNOWN] Okay, sea ice
+[00:10:24.159] [UNKNOWN] So what we see here is that whenever the years are increasing, the level of sea ice is decreasing
+[00:10:31.080] [UNKNOWN] This is natural
+[00:10:32.159] [UNKNOWN] So we have some blue points here
+[00:10:35.659] [UNKNOWN] So the problem here is that can you keep the function?
+[00:10:40.559] [UNKNOWN] To have all of this data, to cover all of this data, you might have different function
+[00:10:45.600] [UNKNOWN] One of those could be the screen one
+[00:10:48.299] [UNKNOWN] Or it could be a linear function like the red one
+[00:10:52.779] [UNKNOWN] Because here we want to predict the level of the sea ice
+[00:10:59.200] [UNKNOWN] So it's the float number, so it's regression problem
+[00:11:06.769] [UNKNOWN] Sometimes we want to just classify
+[00:11:09.269] [UNKNOWN] We have some points here
+[00:11:10.769] [UNKNOWN] And we want to see that can we split them into groups?
+[00:11:14.909] [UNKNOWN] And we are red and blue
+[00:11:16.169] [UNKNOWN] So we are looking for a line like this
+[00:11:19.269] [UNKNOWN] Which can separate our data
+[00:11:22.090] [UNKNOWN] This line, in other words, is a function
+[00:11:26.029] [UNKNOWN] We want to learn that function
+[00:11:28.769] [UNKNOWN] Okay
+[00:11:30.169] [UNKNOWN] So we have a couple of slides
+[00:11:32.169] [UNKNOWN] I'm not going to
+[00:11:33.690] [UNKNOWN] Like you can read them
+[00:11:35.990] [UNKNOWN] Probably in other courses
+[00:11:37.149] [UNKNOWN] In general
+[00:11:44.070] [UNKNOWN] Our focus is on the label data
+[00:11:47.490] [UNKNOWN] On supervised
+[00:11:48.429] [UNKNOWN] And we are going to focus on that one
+[00:11:53.129] [UNKNOWN] Yeah, let's focus here
+[00:11:56.129] [UNKNOWN] So what is that unsupervised learning?
+[00:11:59.269] [UNKNOWN] Unsupervised learning is something like this
+[00:12:01.429] [UNKNOWN] Suppose that we have a couple of data points
+[00:12:05.610] [UNKNOWN] Like this one
+[00:12:07.909] [UNKNOWN] Okay
+[00:12:08.389] [UNKNOWN] And we don't have any target here
+[00:12:10.909] [UNKNOWN] We don't have any label data
+[00:12:12.750] [UNKNOWN] Okay
+[00:12:14.190] [UNKNOWN] And just an example
+[00:12:18.450] [UNKNOWN] We have interest one on X
+[00:12:21.100] [UNKNOWN] And it says two people online, right?
+[00:12:27.460] [UNKNOWN] So for example
+[00:12:31.639] [UNKNOWN] This one shows that
+[00:12:33.340] [UNKNOWN] What kind of sport the person is interested
+[00:12:37.720] [UNKNOWN] And this one shows that what type of movie, for example
+[00:12:40.799] [UNKNOWN] The person is interested
+[00:12:42.539] [UNKNOWN] Okay
+[00:12:43.620] [UNKNOWN] And then based on that one
+[00:12:45.840] [UNKNOWN] We have some points here
+[00:12:47.679] [UNKNOWN] Okay, for example
+[00:12:49.039] [UNKNOWN] This one is soccer
+[00:12:50.440] [UNKNOWN] And the type of movie, for example
+[00:12:52.600] [UNKNOWN] Is a comic movie
+[00:12:54.659] [UNKNOWN] Or this one is
+[00:12:56.820] [UNKNOWN] I don't know
+[00:12:58.120] [UNKNOWN] Ice hockey
+[00:12:59.259] [UNKNOWN] And this one is
+[00:13:02.659] [UNKNOWN] Science fiction
+[00:13:03.639] [UNKNOWN] Okay, science fiction
+[00:13:07.279] [UNKNOWN] So suppose that we have
+[00:13:08.919] [UNKNOWN] This couple of data
+[00:13:10.139] [UNKNOWN] What is the idea here?
+[00:13:13.039] [UNKNOWN] The idea here is that
+[00:13:16.840] [UNKNOWN] We want to see that can we
+[00:13:18.559] [UNKNOWN] Put our fiction data
+[00:13:20.559] [UNKNOWN] Into some groups
+[00:13:22.679] [UNKNOWN] So based on the similarity
+[00:13:25.059] [UNKNOWN] Of the people
+[00:13:26.059] [UNKNOWN] Of course
+[00:13:28.559] [UNKNOWN] We can consider
+[00:13:30.659] [UNKNOWN] Something like this
+[00:13:32.559] [UNKNOWN] Or let's say criterion like this
+[00:13:34.759] [UNKNOWN] That if your points are
+[00:13:37.179] [UNKNOWN] Close to each other
+[00:13:40.500] [UNKNOWN] They should be in the same group
+[00:13:42.740] [UNKNOWN] Let me say
+[00:13:44.200] [UNKNOWN] They are close to each other
+[00:13:45.740] [UNKNOWN] Means that the interest
+[00:13:47.299] [UNKNOWN] For soccer
+[00:13:48.700] [UNKNOWN] And your interest for the
+[00:13:51.639] [UNKNOWN] Movie are close
+[00:13:53.240] [UNKNOWN] To each other
+[00:13:55.139] [UNKNOWN] Okay, so if I look at
+[00:13:56.899] [UNKNOWN] On this table for example
+[00:13:58.399] [UNKNOWN] I see that the
+[00:14:00.360] [UNKNOWN] Points can be one partition
+[00:14:03.100] [UNKNOWN] This part can be another partition
+[00:14:04.980] [UNKNOWN] And this part can be
+[00:14:06.980] [UNKNOWN] The other partition, right?
+[00:14:09.059] [UNKNOWN] So we call each of those as
+[00:14:10.700] [UNKNOWN] A cluster
+[00:14:12.539] [UNKNOWN] Okay, but
+[00:14:14.580] [UNKNOWN] In 2D it's easy
+[00:14:16.519] [UNKNOWN] We usually can see that
+[00:14:18.179] [UNKNOWN] Okay, let's take this one and one
+[00:14:20.399] [UNKNOWN] The other one is like this
+[00:14:22.440] [UNKNOWN] The other one is
+[00:14:24.240] [UNKNOWN] As a ten group
+[00:14:25.659] [UNKNOWN] But our data is not always 2D
+[00:14:28.659] [UNKNOWN] Right? It could be 3D
+[00:14:30.919] [UNKNOWN] It could be any
+[00:14:32.799] [UNKNOWN] Okay?
+[00:14:34.519] [UNKNOWN] I mean that's
+[00:14:38.080] [UNKNOWN] It's not always two columns
+[00:14:40.080] [UNKNOWN] Two features for each data
+[00:14:42.440] [UNKNOWN] Data point
+[00:14:43.419] [UNKNOWN] Maybe we have more data
+[00:14:45.179] [UNKNOWN] But that's why we cannot visualize
+[00:14:48.379] [UNKNOWN] We can visualize
+[00:14:49.679] [UNKNOWN] Just 2D and 3D
+[00:14:51.480] [UNKNOWN] More than that's what we can visualize
+[00:14:53.220] [UNKNOWN] We need to think about
+[00:14:55.480] [UNKNOWN] Automatic
+[00:14:58.460] [UNKNOWN] Detecting those points
+[00:14:59.779] [UNKNOWN] Which are close to each other
+[00:15:02.159] [UNKNOWN] Make sense?
+[00:15:04.159] [UNKNOWN] Good
+[00:15:04.519] [UNKNOWN] And that is called cluster algorithms
+[00:15:07.799] [UNKNOWN] Okay?
+[00:15:09.320] [UNKNOWN] So there are a couple
+[00:15:13.159] [UNKNOWN] Algorithms
+[00:15:17.350] [UNKNOWN] We have here
+[00:15:19.009] [UNKNOWN] The most common one is
+[00:15:21.649] [UNKNOWN] We have two algorithms
+[00:15:22.970] [UNKNOWN] Which is very common
+[00:15:24.370] [UNKNOWN] One of them is hierarchical
+[00:15:26.610] [UNKNOWN] Or sometimes we call it agglomerative
+[00:15:30.350] [UNKNOWN] Okay?
+[00:15:32.389] [UNKNOWN] And the other one is called
+[00:15:34.570] [UNKNOWN] What is that?
+[00:15:37.210] [UNKNOWN] K-means
+[00:15:38.289] [UNKNOWN] K-means, okay?
+[00:15:40.129] [UNKNOWN] So we are focusing on
+[00:15:41.450] [UNKNOWN] K-means today
+[00:15:43.090] [UNKNOWN] What is that?
+[00:15:52.870] [UNKNOWN] Okay
+[00:15:53.529] [UNKNOWN] So if I want to show
+[00:15:56.409] [UNKNOWN] What I mean
+[00:16:00.950] [UNKNOWN] Suppose that we have
+[00:16:11.009] [UNKNOWN] So we have some points here
+[00:16:14.169] [UNKNOWN] Okay?
+[00:16:15.490] [UNKNOWN] This is x1
+[00:16:18.129] [UNKNOWN] This is x2
+[00:16:22.809] [UNKNOWN] Here is 1
+[00:16:24.429] [UNKNOWN] 2, 3, 4
+[00:16:28.809] [UNKNOWN] 5, 6
+[00:16:30.509] [UNKNOWN] 7 and so on
+[00:16:33.070] [UNKNOWN] And here same
+[00:16:34.169] [UNKNOWN] 1, 2, 4
+[00:16:40.169] [UNKNOWN] And we have couple of points here
+[00:16:53.590] [UNKNOWN] Okay?
+[00:16:56.919] [UNKNOWN] How I can prove them
+[00:16:59.600] [UNKNOWN] I need to know about the distance
+[00:17:02.120] [UNKNOWN] Between the points
+[00:17:03.700] [UNKNOWN] Right?
+[00:17:04.799] [UNKNOWN] So if I want to know that for example
+[00:17:07.740] [UNKNOWN] These are in the same group or not
+[00:17:10.079] [UNKNOWN] I need to know that
+[00:17:11.579] [UNKNOWN] What is the distance between the points
+[00:17:13.319] [UNKNOWN] Are they close to each other or not?
+[00:17:16.380] [UNKNOWN] In other words
+[00:17:17.000] [UNKNOWN] When we say they are close to each other
+[00:17:19.299] [UNKNOWN] We call it they are similar to each other
+[00:17:22.500] [UNKNOWN] Okay?
+[00:17:23.599] [UNKNOWN] If they are dissimilar
+[00:17:24.839] [UNKNOWN] It means that they are distant
+[00:17:27.019] [UNKNOWN] They are far from each other
+[00:17:29.440] [UNKNOWN] Okay?
+[00:17:30.460] [UNKNOWN] So that's why like for finding
+[00:17:32.900] [UNKNOWN] The distance
+[00:17:33.880] [UNKNOWN] Distance is something electric that we need to use here
+[00:17:37.240] [UNKNOWN] So for example
+[00:17:38.799] [UNKNOWN] I want to know the distance
+[00:17:41.079] [UNKNOWN] Between these two
+[00:17:42.519] [UNKNOWN] So it is 1
+[00:17:44.319] [UNKNOWN] And this is 1, this is 2
+[00:17:46.660] [UNKNOWN] Here is 4.5
+[00:17:49.319] [UNKNOWN] And here is
+[00:17:51.059] [UNKNOWN] 5.5
+[00:17:52.180] [UNKNOWN] How can I find the
+[00:17:54.339] [UNKNOWN] Distance between A and B?
+[00:18:01.019] [UNKNOWN] I can use the
+[00:18:02.960] [UNKNOWN] Uplian distance, right?
+[00:18:05.000] [UNKNOWN] Uplian distance means that
+[00:18:06.420] [UNKNOWN] We have a triangle here
+[00:18:08.559] [UNKNOWN] So this one is going to be
+[00:18:11.500] [UNKNOWN] This one squared
+[00:18:13.220] [UNKNOWN] Plus this one squared
+[00:18:14.900] [UNKNOWN] Right?
+[00:18:15.920] [UNKNOWN] So if I call this one as B
+[00:18:18.460] [UNKNOWN] I'm not sure it's B
+[00:18:19.680] [UNKNOWN] So B
+[00:18:22.140] [UNKNOWN] Is going to be
+[00:18:26.650] [UNKNOWN] The distance between X
+[00:18:30.289] [UNKNOWN] X1
+[00:18:32.490] [UNKNOWN] X11
+[00:18:34.009] [UNKNOWN] Or X1A
+[00:18:39.390] [UNKNOWN] Or let's say XA1
+[00:18:42.690] [UNKNOWN] Minus
+[00:18:43.609] [UNKNOWN] XB1
+[00:18:46.990] [UNKNOWN] Squared
+[00:18:50.250] [UNKNOWN] Plus YB1
+[00:18:57.849] [UNKNOWN] YA1
+[00:19:04.779] [UNKNOWN] XA2
+[00:19:05.539] [UNKNOWN] Minus
+[00:19:15.180] [UNKNOWN] And then
+[00:19:16.140] [UNKNOWN] We take the square root of this
+[00:19:19.849] [UNKNOWN] Which means
+[00:19:21.390] [UNKNOWN] The distance between these two is going to be
+[00:19:25.309] [UNKNOWN] Here is
+[00:19:26.829] [UNKNOWN] 2 minus 1
+[00:19:29.410] [UNKNOWN] 2 minus 1 squared
+[00:19:32.730] [UNKNOWN] Plus
+[00:19:33.490] [UNKNOWN] Again
+[00:19:34.869] [UNKNOWN] The distance between their Ys is also
+[00:19:37.890] [UNKNOWN] 1
+[00:19:39.250] [UNKNOWN] Okay?
+[00:19:40.009] [UNKNOWN] 5.5
+[00:19:42.109] [UNKNOWN] Minus 4.5
+[00:19:44.750] [UNKNOWN] Squared
+[00:19:46.009] [UNKNOWN] Means
+[00:19:47.690] [UNKNOWN] Square root of 2
+[00:19:52.220] [UNKNOWN] It is 1, it is 1
+[00:19:54.420] [UNKNOWN] So it's going to be
+[00:19:56.920] [UNKNOWN] Because of the triangle
+[00:19:58.420] [UNKNOWN] In equality, right?
+[00:20:00.140] [UNKNOWN] It's going to be square root of 2
+[00:20:02.259] [UNKNOWN] So
+[00:20:03.819] [UNKNOWN] We call this one as
+[00:20:05.599] [UNKNOWN] Uplian distance
+[00:20:07.099] [UNKNOWN] Okay?
+[00:20:08.039] [UNKNOWN] Uplian distance
+[00:20:16.650] [UNKNOWN] We have more than
+[00:20:19.190] [UNKNOWN] 2D
+[00:20:20.289] [UNKNOWN] It's 3D, it's going to be the same thing
+[00:20:23.150] [UNKNOWN] But we're going to add
+[00:20:25.029] [UNKNOWN] The third sentence
+[00:20:26.549] [UNKNOWN] Okay? The distance of
+[00:20:29.210] [UNKNOWN] Third dimension
+[00:20:30.569] [UNKNOWN] Fourth dimension
+[00:20:32.789] [UNKNOWN] That's one answer
+[00:20:34.569] [UNKNOWN] This ND
+[00:20:35.569] [UNKNOWN] Is going to have N sentence
+[00:20:38.549] [UNKNOWN] Make sense?
+[00:20:41.529] [UNKNOWN] It's clear, right?
+[00:20:43.569] [UNKNOWN] Any question?
+[00:20:50.329] [UNKNOWN] If you want to group
+[00:20:51.829] [UNKNOWN] You just check the Uplian distance
+[00:20:54.349] [UNKNOWN] And if you see that
+[00:20:55.589] [UNKNOWN] See that which points
+[00:20:58.269] [UNKNOWN] For which point
+[00:20:59.869] [UNKNOWN] The Uplian distance is a small number
+[00:21:02.130] [UNKNOWN] That you're going to group together
+[00:21:05.029] [UNKNOWN] How about for others?
+[00:21:06.950] [UNKNOWN] How about for others?
+[00:21:08.210] [UNKNOWN] The general idea
+[00:21:09.990] [UNKNOWN] The general idea that
+[00:21:11.630] [UNKNOWN] You want to consider
+[00:21:30.230] [UNKNOWN] What kind of issues you can consider
+[00:21:36.059] [UNKNOWN] Suppose that
+[00:21:38.990] [UNKNOWN] We have 100 dimension
+[00:21:41.079] [UNKNOWN] 200 dimension
+[00:21:43.339] [UNKNOWN] What kind of potential
+[00:21:45.759] [UNKNOWN] Issue you can consider
+[00:21:47.480] [UNKNOWN] For this high dimensional
+[00:21:49.420] [UNKNOWN] Data cluster
+[00:21:51.210] [UNKNOWN] If you want to apply
+[00:21:53.200] [UNKNOWN] Clustering of high dimensional data
+[00:21:55.619] [UNKNOWN] Like 200D
+[00:21:57.339] [UNKNOWN] What kind of potential issue
+[00:21:59.160] [UNKNOWN] You can consider?
+[00:22:01.799] [UNKNOWN] You can imagine
+[00:22:10.599] [UNKNOWN] Overlapping?
+[00:22:11.220] [UNKNOWN] The points will overlap?
+[00:22:14.799] [UNKNOWN] Overlap
+[00:22:15.839] [UNKNOWN] Overlap of what?
+[00:22:17.819] [UNKNOWN] The points
+[00:22:19.000] [UNKNOWN] Okay
+[00:22:20.819] [UNKNOWN] What did you explain before?
+[00:22:24.559] [UNKNOWN] Like when you see
+[00:22:25.380] [UNKNOWN] The clustering diagram
+[00:22:26.740] [UNKNOWN] You'll see more overlapping points
+[00:22:29.059] [UNKNOWN] Okay
+[00:22:30.960] [UNKNOWN] Yes, somehow
+[00:22:33.500] [UNKNOWN] Okay
+[00:22:34.400] [UNKNOWN] What else?
+[00:22:43.630] [UNKNOWN] One dimension
+[00:22:50.670] [UNKNOWN] Okay
+[00:22:52.190] [UNKNOWN] Okay
+[00:22:55.230] [UNKNOWN] Dominated by one of those?
+[00:23:00.470] [UNKNOWN] Yeah
+[00:23:00.670] [UNKNOWN] Okay, because we have N dimension
+[00:23:02.849] [UNKNOWN] At the end
+[00:23:04.490] [UNKNOWN] The total of
+[00:23:06.319] [UNKNOWN] Suppose that we have 200
+[00:23:08.910] [UNKNOWN] 200 dimension
+[00:23:10.309] [UNKNOWN] You want to find the distance
+[00:23:12.569] [UNKNOWN] Between these two points
+[00:23:15.750] [UNKNOWN] Which is like this one in 3D
+[00:23:18.789] [UNKNOWN] But suppose it's in 200
+[00:23:21.609] [UNKNOWN] Okay
+[00:23:22.410] [UNKNOWN] So the distance between these two points
+[00:23:24.930] [UNKNOWN] Is going to be
+[00:23:26.109] [UNKNOWN] X difference
+[00:23:28.369] [UNKNOWN] Y difference and Z difference
+[00:23:31.730] [UNKNOWN] Plus the other
+[00:23:33.829] [UNKNOWN] Dimensions
+[00:23:37.029] [UNKNOWN] Okay
+[00:23:38.450] [UNKNOWN] But if I have
+[00:23:40.470] [UNKNOWN] Both of them
+[00:23:45.119] [UNKNOWN] At the end
+[00:23:45.880] [UNKNOWN] Close to each other
+[00:23:48.920] [UNKNOWN] Because what we are doing
+[00:23:50.480] [UNKNOWN] We are summing up
+[00:23:53.200] [UNKNOWN] Some numbers together
+[00:23:54.779] [UNKNOWN] It's getting bigger
+[00:23:55.640] [UNKNOWN] Like something at the end
+[00:23:57.819] [UNKNOWN] It's going to be
+[00:23:59.640] [UNKNOWN] For example, 1000
+[00:24:01.140] [UNKNOWN] And the difference between these two is going to be
+[00:24:05.480] [UNKNOWN] 1001
+[00:24:06.039] [UNKNOWN] Okay, because both of them are getting
+[00:24:08.339] [UNKNOWN] A big number
+[00:24:10.119] [UNKNOWN] You know what I mean?
+[00:24:11.480] [UNKNOWN] Both of them are getting a big number
+[00:24:14.259] [UNKNOWN] So you can't
+[00:24:17.579] [UNKNOWN] Differentiate
+[00:24:18.220] [UNKNOWN] The distances
+[00:24:19.140] [UNKNOWN] And then
+[00:24:21.720] [UNKNOWN] Any point you consider
+[00:24:24.000] [UNKNOWN] These two points
+[00:24:25.059] [UNKNOWN] For these two points
+[00:24:27.259] [UNKNOWN] Because you are going to sum up
+[00:24:29.779] [UNKNOWN] Too much
+[00:24:31.640] [UNKNOWN] Too many differences
+[00:24:34.200] [UNKNOWN] Right?
+[00:24:35.599] [UNKNOWN] And then both of these are going to be
+[00:24:38.099] [UNKNOWN] A big number
+[00:24:39.440] [UNKNOWN] Like it's going to be something like infinity
+[00:24:42.720] [UNKNOWN] Infinity number
+[00:24:43.779] [UNKNOWN] Right?
+[00:24:45.180] [UNKNOWN] So then you can say that
+[00:24:46.799] [UNKNOWN] This distance was
+[00:24:48.720] [UNKNOWN] Bigger than this distance
+[00:24:50.759] [UNKNOWN] Because both of them are getting a very big number
+[00:24:53.460] [UNKNOWN] Okay?
+[00:24:55.200] [UNKNOWN] So that's why we have such an issue
+[00:24:57.619] [UNKNOWN] If our
+[00:24:58.940] [UNKNOWN] Dimensionality is higher
+[00:25:01.559] [UNKNOWN] Applying clustering
+[00:25:04.319] [UNKNOWN] Algorithm
+[00:25:05.079] [UNKNOWN] Would be problematic
+[00:25:06.759] [UNKNOWN] Would be challenge
+[00:25:07.779] [UNKNOWN] Would have the challenge
+[00:25:09.539] [UNKNOWN] The reason is that
+[00:25:11.279] [UNKNOWN] You can't define
+[00:25:12.759] [UNKNOWN] A very good
+[00:25:15.180] [UNKNOWN] Distance matrix
+[00:25:17.910] [UNKNOWN] 2D, for 2D, for even 10D
+[00:25:20.829] [UNKNOWN] It's okay
+[00:25:21.809] [UNKNOWN] For 200D, 1000D
+[00:25:24.269] [UNKNOWN] And sometimes our data has the
+[00:25:26.529] [UNKNOWN] 1000 colors, right?
+[00:25:29.089] [UNKNOWN] So it's not something that we can
+[00:25:31.950] [UNKNOWN] We can skip
+[00:25:33.930] [UNKNOWN] We need to know
+[00:25:35.089] [UNKNOWN] But that's the
+[00:25:37.630] [UNKNOWN] That's the issue, okay?
+[00:25:39.289] [UNKNOWN] So, okay
+[00:25:45.089] [UNKNOWN] So
+[00:25:58.690] [UNKNOWN] Take one of these
+[00:26:02.930] [UNKNOWN] The new one
+[00:26:05.970] [UNKNOWN] What do you call this?
+[00:26:08.630] [UNKNOWN] Where is the color?
+[00:26:12.049] [UNKNOWN] Or maybe
+[00:26:14.480] [UNKNOWN] Ask the technician
+[00:26:16.920] [UNKNOWN] Why don't you ask the
+[00:26:18.930] [UNKNOWN] Technician
+[00:26:30.240] [UNKNOWN] Okay
+[00:26:32.079] [UNKNOWN] So, this is what I discussed
+[00:26:43.609] [UNKNOWN] Euclidean distance
+[00:26:45.730] [UNKNOWN] Right?
+[00:26:47.049] [UNKNOWN] But the distance
+[00:26:48.069] [UNKNOWN] Is not always Euclidean
+[00:26:51.049] [UNKNOWN] That depends on the product
+[00:26:52.670] [UNKNOWN] That depends on the data
+[00:26:54.430] [UNKNOWN] Sometimes we have cosine distance
+[00:26:56.490] [UNKNOWN] We have jocard distance
+[00:26:58.509] [UNKNOWN] We have edit distance
+[00:27:00.630] [UNKNOWN] From the algorithm course
+[00:27:02.410] [UNKNOWN] From this person
+[00:27:06.930] [UNKNOWN] Any other
+[00:27:08.609] [UNKNOWN] I mean
+[00:27:09.930] [UNKNOWN] So, we have
+[00:27:12.230] [UNKNOWN] Okay
+[00:27:13.750] [UNKNOWN] So, let's talk about the jocard distance
+[00:27:23.809] [UNKNOWN] So, our data points
+[00:27:31.079] [UNKNOWN] Is not always linear
+[00:27:33.700] [UNKNOWN] Okay?
+[00:27:35.119] [UNKNOWN] Sometimes our points
+[00:27:37.119] [UNKNOWN] Are coming from the categories
+[00:27:39.119] [UNKNOWN] Okay? For example
+[00:27:41.299] [UNKNOWN] Suppose that I have
+[00:27:43.740] [UNKNOWN] Point here
+[00:27:46.279] [UNKNOWN] Okay?
+[00:27:47.920] [UNKNOWN] And the values I have here
+[00:27:50.740] [UNKNOWN] Is
+[00:27:51.460] [UNKNOWN] Jocard
+[00:27:54.589] [UNKNOWN] Okay?
+[00:27:56.890] [UNKNOWN] Fighting and then
+[00:28:09.250] [UNKNOWN] He's out for rescue
+[00:28:14.789] [UNKNOWN] Okay?
+[00:28:19.170] [UNKNOWN] This is one point
+[00:28:26.569] [UNKNOWN] There is someone there or not?
+[00:28:28.730] [UNKNOWN] In the security
+[00:28:29.210] [UNKNOWN] That is good
+[00:28:39.390] [UNKNOWN] This one is good
+[00:28:40.569] [UNKNOWN] This one is good
+[00:28:42.109] [UNKNOWN] This one is good
+[00:28:42.750] [UNKNOWN] This one is good
+[00:28:43.529] [UNKNOWN] This one is good
+[00:28:44.230] [UNKNOWN] Great
+[00:28:44.549] [UNKNOWN] Both of them is good
+[00:28:45.670] [UNKNOWN] Thank you
+[00:29:00.029] [UNKNOWN] Okay, so what I'm telling is
+[00:29:02.190] [UNKNOWN] Suppose this is point A
+[00:29:06.329] [UNKNOWN] Okay?
+[00:29:08.349] [UNKNOWN] And this is point B
+[00:29:11.730] [UNKNOWN] Okay? For point B
+[00:29:14.089] [UNKNOWN] The person
+[00:29:16.349] [UNKNOWN] Interested to
+[00:29:17.430] [UNKNOWN] Fighting
+[00:29:20.980] [UNKNOWN] And
+[00:29:22.440] [UNKNOWN] Interested to
+[00:29:24.119] [UNKNOWN] To
+[00:29:30.019] [UNKNOWN] Okay?
+[00:29:32.119] [UNKNOWN] And
+[00:29:32.559] [UNKNOWN] Other thing is
+[00:29:36.019] [UNKNOWN] For example
+[00:29:38.059] [UNKNOWN] Here
+[00:29:42.309] [UNKNOWN] Okay? I want to know what is the
+[00:29:46.940] [UNKNOWN] Distance between these two points
+[00:29:48.859] [UNKNOWN] Okay?
+[00:29:50.299] [UNKNOWN] So, this is A
+[00:29:51.700] [UNKNOWN] And this is B
+[00:29:58.640] [UNKNOWN] Note that
+[00:30:00.599] [UNKNOWN] A and B is not the numeric value
+[00:30:04.680] [UNKNOWN] It's not something like
+[00:30:06.640] [UNKNOWN] Two and five
+[00:30:07.900] [UNKNOWN] And this one is
+[00:30:10.339] [UNKNOWN] Five and six
+[00:30:12.220] [UNKNOWN] It's not something like this to get them
+[00:30:20.250] [UNKNOWN] To do the power data set
+[00:30:21.750] [UNKNOWN] In this format
+[00:30:24.170] [UNKNOWN] Which is
+[00:30:25.390] [UNKNOWN] Each point is kind of like sets
+[00:30:28.970] [UNKNOWN] But they are not numeric
+[00:30:31.009] [UNKNOWN] There are some categories or whatever
+[00:30:32.910] [UNKNOWN] How we can find it is
+[00:30:36.849] [UNKNOWN] What's your suggestion?
+[00:30:41.890] [UNKNOWN] You want to find the similarity
+[00:30:43.170] [UNKNOWN] Okay
+[00:30:44.390] [UNKNOWN] So what kind of similarity?
+[00:30:50.440] [UNKNOWN] Intersection
+[00:30:51.900] [UNKNOWN] Right?
+[00:30:53.619] [UNKNOWN] If they have more intersection
+[00:30:56.299] [UNKNOWN] Like
+[00:30:57.019] [UNKNOWN] If their intersection is
+[00:30:59.299] [UNKNOWN] Like
+[00:31:01.599] [UNKNOWN] Intersection is higher
+[00:31:02.960] [UNKNOWN] It shows that they are close to each other
+[00:31:05.619] [UNKNOWN] You don't have any
+[00:31:07.119] [UNKNOWN] Intersection, it means that they are really far from each other
+[00:31:10.200] [UNKNOWN] Okay?
+[00:31:10.599] [UNKNOWN] This is the general idea
+[00:31:12.859] [UNKNOWN] But
+[00:31:14.829] [UNKNOWN] What we call it
+[00:31:26.500] [UNKNOWN] What I'm explaining is that
+[00:31:30.559] [UNKNOWN] If I know that
+[00:31:31.559] [UNKNOWN] What is the intersection of
+[00:31:32.980] [UNKNOWN] A and B
+[00:31:34.099] [UNKNOWN] A intersection B
+[00:31:37.140] [UNKNOWN] Is cardinality
+[00:31:39.140] [UNKNOWN] Or number of elements there
+[00:31:42.160] [UNKNOWN] And divide that
+[00:31:43.519] [UNKNOWN] By
+[00:31:45.119] [UNKNOWN] A union
+[00:31:47.900] [UNKNOWN] Okay?
+[00:31:48.779] [UNKNOWN] How many elements do I have
+[00:31:50.220] [UNKNOWN] In the intersection of A and B?
+[00:31:53.279] [UNKNOWN] I have only one
+[00:31:54.200] [UNKNOWN] Right?
+[00:31:58.390] [UNKNOWN] So how many distinct value I have
+[00:32:00.690] [UNKNOWN] In the union of these two?
+[00:32:07.900] [UNKNOWN] I remember I keep
+[00:32:10.119] [UNKNOWN] I keep
+[00:32:12.559] [UNKNOWN] Okay?
+[00:32:15.400] [UNKNOWN] So like this
+[00:32:22.410] [UNKNOWN] Which is
+[00:32:25.069] [UNKNOWN] The similarity
+[00:32:26.789] [UNKNOWN] Okay?
+[00:32:27.589] [UNKNOWN] So this is the similarity
+[00:32:31.369] [UNKNOWN] If I want to find
+[00:32:33.650] [UNKNOWN] The distance
+[00:32:36.180] [UNKNOWN] Okay? Distance is going to be
+[00:32:38.920] [UNKNOWN] 1 minus
+[00:32:43.250] [UNKNOWN] Exactly opposite of each other
+[00:32:46.430] [UNKNOWN] Okay?
+[00:32:47.990] [UNKNOWN] It will be
+[00:32:50.650] [UNKNOWN] 4.4 over
+[00:32:52.970] [UNKNOWN] 1 minus
+[00:32:56.140] [UNKNOWN] Okay? So we call this one a
+[00:32:58.440] [UNKNOWN] Jokhar distance
+[00:32:59.440] [UNKNOWN] Okay?
+[00:33:31.440] [UNKNOWN] So if you have some extreme
+[00:33:32.900] [UNKNOWN] You have some categories, some numeric
+[00:33:36.099] [UNKNOWN] Go with Jokhar
+[00:33:37.579] [UNKNOWN] It shows that all of these two people
+[00:33:41.869] [UNKNOWN] Are close to each other
+[00:33:43.470] [UNKNOWN] Not too much
+[00:33:45.230] [UNKNOWN] Right? Because the distance is
+[00:33:48.150] [UNKNOWN] 0.8
+[00:33:51.299] [UNKNOWN] The distance can be in this
+[00:33:53.119] [UNKNOWN] For you the distance can be between
+[00:33:56.299] [UNKNOWN] What?
+[00:33:57.440] [UNKNOWN] 0 and 1
+[00:33:58.740] [UNKNOWN] Okay?
+[00:33:59.779] [UNKNOWN] Okay?
+[00:34:00.880] [UNKNOWN] So closer to 1
+[00:34:02.640] [UNKNOWN] Means that they are far from each other
+[00:34:08.590] [UNKNOWN] Okay? Any question?
+[00:34:11.010] [UNKNOWN] Yes?
+[00:34:12.789] [UNKNOWN] A and B
+[00:34:14.329] [UNKNOWN] A and B is one data point
+[00:34:20.030] [UNKNOWN] And our data point
+[00:34:21.670] [UNKNOWN] Are set here
+[00:34:24.130] [UNKNOWN] Yeah
+[00:34:25.630] [UNKNOWN] It's something like this
+[00:34:27.150] [UNKNOWN] Suppose that our data points
+[00:34:29.929] [UNKNOWN] Are the individual's
+[00:34:31.710] [UNKNOWN] Interest
+[00:34:32.889] [UNKNOWN] You have a data set
+[00:34:34.190] [UNKNOWN] In that data set you have Ali
+[00:34:36.170] [UNKNOWN] Ali is interested to this
+[00:34:41.110] [UNKNOWN] The third person is
+[00:34:43.389] [UNKNOWN] Interested to the other
+[00:34:44.630] [UNKNOWN] Okay? So each point is one
+[00:34:46.889] [UNKNOWN] Set up
+[00:34:52.329] [UNKNOWN] It's not just exactly the way
+[00:34:59.809] [UNKNOWN] We can use one-hunting code
+[00:35:02.170] [UNKNOWN] One-hunting code is one way
+[00:35:05.030] [UNKNOWN] But
+[00:35:06.190] [UNKNOWN] The issue here is that
+[00:35:10.090] [UNKNOWN] I suppose that
+[00:35:11.489] [UNKNOWN] One-hunting code is good
+[00:35:12.690] [UNKNOWN] If your
+[00:35:14.469] [UNKNOWN] Categories are coming from
+[00:35:16.769] [UNKNOWN] Limited
+[00:35:18.190] [UNKNOWN] For example you have
+[00:35:20.489] [UNKNOWN] One thousand category
+[00:35:22.369] [UNKNOWN] One point
+[00:35:24.030] [UNKNOWN] You need to define one thousand
+[00:35:26.570] [UNKNOWN] Extra points
+[00:35:27.750] [UNKNOWN] Right? That's why
+[00:35:31.050] [UNKNOWN] It's not good to
+[00:35:33.070] [UNKNOWN] One-hunting code
+[00:35:34.630] [UNKNOWN] You can't find
+[00:35:36.190] [UNKNOWN] When you are doing like that
+[00:35:38.469] [UNKNOWN] Yes, you can work it to number
+[00:35:41.489] [UNKNOWN] Maybe you can go
+[00:35:42.809] [UNKNOWN] You can understand
+[00:35:44.190] [UNKNOWN] The number of categories is
+[00:35:46.650] [UNKNOWN] A lot so it's not
+[00:35:48.210] [UNKNOWN] This one is easy
+[00:35:50.559] [UNKNOWN] Right? I'll show that how much they are
+[00:35:52.530] [UNKNOWN] They have over that
+[00:35:55.530] [UNKNOWN] Okay
+[00:35:57.510] [UNKNOWN] So this is
+[00:36:00.389] [UNKNOWN] And
+[00:36:01.010] [UNKNOWN] The other thing that's like
+[00:36:02.590] [UNKNOWN] You know about the cosine
+[00:36:04.550] [UNKNOWN] Okay, so we got
+[00:36:20.960] [UNKNOWN] This distance
+[00:36:22.059] [UNKNOWN] But it's not a linear distance necessarily
+[00:36:25.599] [UNKNOWN] It's not nice
+[00:36:37.840] [UNKNOWN] Another distance function that
+[00:36:47.699] [UNKNOWN] We can use
+[00:36:49.039] [UNKNOWN] Is called cosine distance
+[00:36:51.719] [UNKNOWN] Okay? So cosine
+[00:36:54.800] [UNKNOWN] Distance
+[00:36:59.690] [UNKNOWN] Okay? So suppose that you have a point
+[00:37:02.150] [UNKNOWN] Here
+[00:37:05.510] [UNKNOWN] Something like this
+[00:37:09.570] [UNKNOWN] You have one point here
+[00:37:11.710] [UNKNOWN] And you have one point here
+[00:37:14.590] [UNKNOWN] You want to know
+[00:37:16.190] [UNKNOWN] The distance between these two
+[00:37:19.010] [UNKNOWN] Okay?
+[00:37:21.329] [UNKNOWN] Both of the points overlap each other
+[00:37:25.090] [UNKNOWN] The angle
+[00:37:26.110] [UNKNOWN] Between these two
+[00:37:27.530] [UNKNOWN] Suppose that's right now
+[00:37:30.170] [UNKNOWN] This is A
+[00:37:31.510] [UNKNOWN] And this is B
+[00:37:34.380] [UNKNOWN] And this is the angle between them, right?
+[00:37:39.289] [UNKNOWN] Yes?
+[00:37:41.090] [UNKNOWN] If these two points
+[00:37:42.849] [UNKNOWN] Overlap each other
+[00:37:44.670] [UNKNOWN] What would be the value for theta?
+[00:37:49.090] [UNKNOWN] Zero, right?
+[00:37:50.590] [UNKNOWN] Zero
+[00:37:52.909] [UNKNOWN] But exactly
+[00:37:56.630] [UNKNOWN] Like this
+[00:37:57.670] [UNKNOWN] That means that they are completely different from each other
+[00:38:00.769] [UNKNOWN] For some maybe it's like this
+[00:38:02.610] [UNKNOWN] Right? So one point here
+[00:38:05.369] [UNKNOWN] One point here
+[00:38:06.949] [UNKNOWN] So
+[00:38:08.829] [UNKNOWN] The easy way here is that
+[00:38:10.849] [UNKNOWN] Finding the cosine distance
+[00:38:12.829] [UNKNOWN] Find the cosine for this
+[00:38:14.909] [UNKNOWN] So
+[00:38:16.829] [UNKNOWN] I can find it
+[00:38:19.829] [UNKNOWN] Cosine of theta
+[00:38:21.809] [UNKNOWN] And multiply that by
+[00:38:23.849] [UNKNOWN] Size of A
+[00:38:28.539] [UNKNOWN] It's called cosine
+[00:38:32.039] [UNKNOWN] Overlap
+[00:38:40.599] [UNKNOWN] We know that
+[00:38:42.400] [UNKNOWN] Cosine of
+[00:38:46.480] [UNKNOWN] Cosine of zero is?
+[00:38:49.300] [UNKNOWN] One
+[00:38:51.179] [UNKNOWN] Cosine of 90 degrees
+[00:38:53.119] [UNKNOWN] Zero
+[00:38:55.099] [UNKNOWN] So
+[00:38:55.840] [UNKNOWN] If I have one like this
+[00:38:59.239] [UNKNOWN] Other one is like this
+[00:39:00.900] [UNKNOWN] This is A
+[00:39:02.000] [UNKNOWN] This is B
+[00:39:03.860] [UNKNOWN] They are completely different from each other
+[00:39:06.119] [UNKNOWN] Their similarity is zero
+[00:39:08.000] [UNKNOWN] And this one has the same thing
+[00:39:10.929] [UNKNOWN] Because it has 90 degrees
+[00:39:15.389] [UNKNOWN] And cosine of 90 degrees is zero
+[00:39:17.670] [UNKNOWN] Right?
+[00:39:18.829] [UNKNOWN] So that's why these two points are completely different
+[00:39:22.710] [UNKNOWN] Right?
+[00:39:23.449] [UNKNOWN] But when these two points
+[00:39:26.929] [UNKNOWN] One is here
+[00:39:28.090] [UNKNOWN] The other one is here
+[00:39:29.630] [UNKNOWN] That means that they are going to be
+[00:39:31.949] [UNKNOWN] Very similar to each other
+[00:39:33.710] [UNKNOWN] This one is going to be
+[00:39:35.730] [UNKNOWN] A, one
+[00:39:37.389] [UNKNOWN] And these are
+[00:39:39.730] [UNKNOWN] Depending on how much they are
+[00:39:42.690] [UNKNOWN] Close to each other
+[00:39:43.710] [UNKNOWN] Make sense?
+[00:39:45.429] [UNKNOWN] It's simple
+[00:39:46.530] [UNKNOWN] If you want to know how much two points are close to each other
+[00:39:52.389] [UNKNOWN] Let's see that
+[00:39:53.730] [UNKNOWN] If they are in the same
+[00:39:55.929] [UNKNOWN] Axis
+[00:39:56.969] [UNKNOWN] Or
+[00:39:58.610] [UNKNOWN] They are in two different axes
+[00:40:01.070] [UNKNOWN] Or maybe like this
+[00:40:02.949] [UNKNOWN] What is important is this angle
+[00:40:05.769] [UNKNOWN] If this angle is bigger
+[00:40:08.030] [UNKNOWN] It means that they are far from each other
+[00:40:10.449] [UNKNOWN] If this angle is
+[00:40:12.050] [UNKNOWN] Like something zero or smaller
+[00:40:13.789] [UNKNOWN] It means that two points are close to each other
+[00:40:16.469] [UNKNOWN] Right?
+[00:40:18.489] [UNKNOWN] Which you three understand
+[00:40:20.670] [UNKNOWN] Okay
+[00:40:21.309] [UNKNOWN] We call that one as cosine of 90 degrees
+[00:40:24.150] [UNKNOWN] Any questions?
+[00:40:26.889] [UNKNOWN] It depends on the context
+[00:40:29.030] [UNKNOWN] We use
+[00:40:31.429] [UNKNOWN] Either of them
+[00:40:37.989] [UNKNOWN] Okay?
+[00:40:38.670] [UNKNOWN] When any distance is used
+[00:40:39.969] [UNKNOWN] Maybe we want to see that how much
+[00:40:45.420] [UNKNOWN] Are similar
+[00:40:48.420] [UNKNOWN] Remember we had this one
+[00:40:50.340] [UNKNOWN] We wanted to convert that one into two
+[00:40:53.159] [UNKNOWN] With how many
+[00:40:56.019] [UNKNOWN] Let's say addition
+[00:40:58.300] [UNKNOWN] Prevents
+[00:40:58.900] [UNKNOWN] We could convert A to B
+[00:41:01.280] [UNKNOWN] And that was called the
+[00:41:02.960] [UNKNOWN] Edit Distance
+[00:41:04.679] [UNKNOWN] Anyway
+[00:41:05.400] [UNKNOWN] So what is the takeaway here?
+[00:41:13.289] [UNKNOWN] What is the learning here?
+[00:41:20.369] [UNKNOWN] First of all, distance function
+[00:41:25.010] [UNKNOWN] Is our
+[00:41:28.469] [UNKNOWN] Our metric
+[00:41:30.690] [UNKNOWN] To group it
+[00:41:33.929] [UNKNOWN] Okay?
+[00:41:34.809] [UNKNOWN] If two points are close to each other
+[00:41:37.090] [UNKNOWN] It means that the distance function
+[00:41:38.710] [UNKNOWN] Is a smaller number
+[00:41:41.030] [UNKNOWN] Okay, they are similar
+[00:41:42.989] [UNKNOWN] That's first
+[00:41:45.010] [UNKNOWN] The second is that
+[00:41:47.389] [UNKNOWN] The distance function is not
+[00:41:49.969] [UNKNOWN] Necessarily
+[00:41:50.650] [UNKNOWN] It depends
+[00:41:53.269] [UNKNOWN] On type of our data set
+[00:41:55.269] [UNKNOWN] It could be
+[00:41:57.150] [UNKNOWN] Cosine and so on and so forth
+[00:41:59.670] [UNKNOWN] Okay, for example
+[00:42:00.789] [UNKNOWN] If we have set
+[00:42:02.849] [UNKNOWN] We can move based on the intersection
+[00:42:08.510] [UNKNOWN] Nuclear doesn't work
+[00:42:10.050] [UNKNOWN] The other thing we
+[00:42:12.190] [UNKNOWN] Learned that is that
+[00:42:13.829] [UNKNOWN] Our latest
+[00:42:16.190] [UNKNOWN] High dimensional
+[00:42:18.070] [UNKNOWN] Is going to have an issue here
+[00:42:19.849] [UNKNOWN] Because we can't find very good
+[00:42:22.869] [UNKNOWN] Distance metric
+[00:42:24.309] [UNKNOWN] For distance function
+[00:42:26.429] [UNKNOWN] Because again, for every
+[00:42:28.210] [UNKNOWN] Two points, these two points
+[00:42:31.840] [UNKNOWN] Or these two points
+[00:42:33.340] [UNKNOWN] The function
+[00:42:35.320] [UNKNOWN] The distance is going to be
+[00:42:38.099] [UNKNOWN] Almost similar
+[00:42:39.820] [UNKNOWN] Anyway, so you can't say that
+[00:42:41.679] [UNKNOWN] These are close to each other
+[00:42:43.139] [UNKNOWN] Or these are close to each other
+[00:42:44.519] [UNKNOWN] Grouping these two
+[00:42:46.019] [UNKNOWN] Or grouping these two
+[00:42:59.400] [UNKNOWN] Okay
+[00:43:01.320] [UNKNOWN] So, suppose this is the example
+[00:43:04.840] [UNKNOWN] Right?
+[00:43:06.519] [UNKNOWN] And we want to
+[00:43:07.840] [UNKNOWN] See how we can do
+[00:43:09.619] [UNKNOWN] I see that these are okay
+[00:43:11.460] [UNKNOWN] These are one group
+[00:43:13.239] [UNKNOWN] These points belong to
+[00:43:15.800] [UNKNOWN] One group
+[00:43:16.699] [UNKNOWN] This belongs to another group
+[00:43:18.860] [UNKNOWN] And this belongs to the third group
+[00:43:21.320] [UNKNOWN] Right?
+[00:43:22.159] [UNKNOWN] It's going to be something like this
+[00:43:24.900] [UNKNOWN] Master one
+[00:43:25.940] [UNKNOWN] Master two
+[00:43:27.300] [UNKNOWN] Master three
+[00:43:29.280] [UNKNOWN] There are some points that
+[00:43:30.639] [UNKNOWN] Doesn't belong to either of these groups
+[00:43:34.119] [UNKNOWN] And we call those as
+[00:43:38.139] [UNKNOWN] Abnormal groups
+[00:43:39.099] [UNKNOWN] Or outlier
+[00:43:40.639] [UNKNOWN] Those are abnormal
+[00:43:42.719] [UNKNOWN] Right? Those are not normal groups
+[00:43:45.380] [UNKNOWN] Those are something from
+[00:43:47.099] [UNKNOWN] Far from either of these groups
+[00:43:49.719] [UNKNOWN] Like isolated groups
+[00:43:51.260] [UNKNOWN] Okay?
+[00:43:52.719] [UNKNOWN] So it's possible
+[00:43:54.340] [UNKNOWN] Some of the points are isolated
+[00:43:57.099] [UNKNOWN] They don't belong to any group
+[00:43:59.639] [UNKNOWN] We call those as outlier
+[00:44:03.079] [UNKNOWN] Okay?
+[00:44:03.900] [UNKNOWN] What would be the application of our flyer
+[00:44:06.780] [UNKNOWN] For example?
+[00:44:08.980] [UNKNOWN] Finding out how many points
+[00:44:11.349] [UNKNOWN] Yeah, like crowd, right?
+[00:44:13.789] [UNKNOWN] So, for example, you have
+[00:44:15.409] [UNKNOWN] Set of data, you have some transactions
+[00:44:18.369] [UNKNOWN] And you see that all the transactions
+[00:44:20.849] [UNKNOWN] Are on some
+[00:44:22.730] [UNKNOWN] Range
+[00:44:23.349] [UNKNOWN] But there's one transaction
+[00:44:25.829] [UNKNOWN] Which is far from
+[00:44:27.909] [UNKNOWN] Like this group or this group or that group
+[00:44:30.510] [UNKNOWN] Right? Like say that
+[00:44:32.170] [UNKNOWN] For example, we have more great
+[00:44:34.170] [UNKNOWN] People's transactions
+[00:44:35.889] [UNKNOWN] And then try to get worse
+[00:44:39.949] [UNKNOWN] Like a
+[00:44:41.269] [UNKNOWN] Group transactions
+[00:44:42.849] [UNKNOWN] Right?
+[00:44:44.190] [UNKNOWN] And then
+[00:44:44.989] [UNKNOWN] Not too much
+[00:44:49.960] [UNKNOWN] Very
+[00:44:50.780] [UNKNOWN] Cool
+[00:44:54.969] [UNKNOWN] And there's one point
+[00:44:57.250] [UNKNOWN] That's very original
+[00:44:59.389] [UNKNOWN] It's called
+[00:45:01.690] [UNKNOWN] It's a kind of
+[00:45:02.889] [UNKNOWN] Outlier
+[00:45:04.869] [UNKNOWN] And that's intentional
+[00:45:06.610] [UNKNOWN] That one is for
+[00:45:10.710] [UNKNOWN] Based on the collection
+[00:45:13.710] [UNKNOWN] It's a very nice application
+[00:45:15.849] [UNKNOWN] For fraud
+[00:45:17.010] [UNKNOWN] It's used a lot
+[00:45:18.969] [UNKNOWN] It's used a lot in financial
+[00:45:21.989] [UNKNOWN] Kind of institutes
+[00:45:24.090] [UNKNOWN] Like banks or insurance
+[00:45:26.710] [UNKNOWN] It's important
+[00:45:29.130] [UNKNOWN] To
+[00:45:30.769] [UNKNOWN] Understand what the outlier is
+[00:45:33.369] [UNKNOWN] Okay?
+[00:45:34.969] [UNKNOWN] So you know that like for example
+[00:45:36.469] [UNKNOWN] Bank system
+[00:45:38.889] [UNKNOWN] There's a department for fraud
+[00:45:41.050] [UNKNOWN] We have a couple of data scientists
+[00:45:43.610] [UNKNOWN] Machine learning working there
+[00:45:45.590] [UNKNOWN] And they are working on this
+[00:45:47.150] [UNKNOWN] Social project
+[00:45:48.510] [UNKNOWN] Because it's very important for them
+[00:45:50.489] [UNKNOWN] To detect that
+[00:45:51.949] [UNKNOWN] Like is there any fraud here
+[00:45:54.510] [UNKNOWN] Especially in the insurance
+[00:45:56.010] [UNKNOWN] Like the person is claiming
+[00:45:58.309] [UNKNOWN] Right? Is it a right claim
+[00:46:00.530] [UNKNOWN] Or it's not
+[00:46:01.769] [UNKNOWN] Okay? Or for example
+[00:46:03.949] [UNKNOWN] If I want to make example from the insurance
+[00:46:06.730] [UNKNOWN] Like suppose that you are
+[00:46:13.030] [UNKNOWN] Getting more policy
+[00:46:14.230] [UNKNOWN] You know what is the policy
+[00:46:15.809] [UNKNOWN] Like if you want to drive a car
+[00:46:18.309] [UNKNOWN] You need to get the insurance right?
+[00:46:20.269] [UNKNOWN] It is called policy
+[00:46:21.809] [UNKNOWN] So you got the policy for your auto
+[00:46:24.329] [UNKNOWN] And you have
+[00:46:25.849] [UNKNOWN] Property as well
+[00:46:27.730] [UNKNOWN] If you get another property for that one
+[00:46:30.150] [UNKNOWN] Under the same company
+[00:46:31.650] [UNKNOWN] You can get the discount
+[00:46:34.690] [UNKNOWN] Sometimes what happens
+[00:46:36.130] [UNKNOWN] I get
+[00:46:38.929] [UNKNOWN] Auto policy
+[00:46:40.889] [UNKNOWN] And then I go
+[00:46:42.210] [UNKNOWN] And get the property
+[00:46:44.050] [UNKNOWN] Policy
+[00:46:45.230] [UNKNOWN] I have both of them
+[00:46:47.369] [UNKNOWN] After six months
+[00:46:48.889] [UNKNOWN] I go and cancel one of those
+[00:46:52.050] [UNKNOWN] Right?
+[00:46:53.230] [UNKNOWN] But I get the discount for those
+[00:46:55.760] [UNKNOWN] For one year they calculate
+[00:46:57.349] [UNKNOWN] You are going to pay this much
+[00:46:59.809] [UNKNOWN] Per month
+[00:47:00.690] [UNKNOWN] And they consider
+[00:47:03.090] [UNKNOWN] What?
+[00:47:05.289] [UNKNOWN] They consider that okay
+[00:47:06.690] [UNKNOWN] I had auto and property
+[00:47:11.530] [UNKNOWN] But they cancel one of those
+[00:47:14.389] [UNKNOWN] Right? For example I sold my house
+[00:47:16.949] [UNKNOWN] I don't have anything
+[00:47:18.289] [UNKNOWN] But I am getting the discount
+[00:47:20.690] [UNKNOWN] Right?
+[00:47:22.510] [UNKNOWN] So and they consider that
+[00:47:24.530] [UNKNOWN] One year later
+[00:47:30.820] [UNKNOWN] Suppose that
+[00:47:34.320] [UNKNOWN] I don't know what they are
+[00:47:37.420] [UNKNOWN] Thousands of people like this
+[00:47:39.139] [UNKNOWN] Or a lot of people like this
+[00:47:41.280] [UNKNOWN] Multiply by how much
+[00:47:45.539] [UNKNOWN] Discount
+[00:47:46.179] [UNKNOWN] We have given to you
+[00:47:48.099] [UNKNOWN] It's going to be very big
+[00:47:49.360] [UNKNOWN] Million dollars
+[00:47:51.980] [UNKNOWN] That's why
+[00:47:53.539] [UNKNOWN] I mean that
+[00:47:57.579] [UNKNOWN] Clustering
+[00:47:58.139] [UNKNOWN] Is very important
+[00:48:00.119] [UNKNOWN] You get the grouping
+[00:48:02.139] [UNKNOWN] And sometimes
+[00:48:07.610] [UNKNOWN] You have some clusters
+[00:48:09.969] [UNKNOWN] Some customers
+[00:48:12.269] [UNKNOWN] Okay?
+[00:48:13.530] [UNKNOWN] On Amazon
+[00:48:14.190] [UNKNOWN] And then you want to group them
+[00:48:16.989] [UNKNOWN] Based on their interest
+[00:48:18.269] [UNKNOWN] You can group them
+[00:48:19.570] [UNKNOWN] And then you can apply some
+[00:48:21.969] [UNKNOWN] Marketing
+[00:48:24.130] [UNKNOWN] Strategy for each group
+[00:48:25.949] [UNKNOWN] Right?
+[00:48:27.489] [UNKNOWN] I think that this group are from one segment
+[00:48:30.010] [UNKNOWN] The other group is from another segment
+[00:48:32.429] [UNKNOWN] Right?
+[00:48:34.230] [UNKNOWN] So
+[00:48:34.949] [UNKNOWN] Then you can do marketing
+[00:48:37.769] [UNKNOWN] Do advertising
+[00:48:40.010] [UNKNOWN] There is some advertisement
+[00:48:42.130] [UNKNOWN] Or campaign for this guy
+[00:48:44.130] [UNKNOWN] Some campaign for this guy
+[00:48:45.550] [UNKNOWN] Right?
+[00:48:45.889] [UNKNOWN] It could be different
+[00:48:47.010] [UNKNOWN] For example someone is in this group
+[00:48:49.989] [UNKNOWN] Maybe it doesn't make sense
+[00:48:52.869] [UNKNOWN] To send the same advertisement
+[00:48:55.550] [UNKNOWN] To this group
+[00:48:57.650] [UNKNOWN] Right?
+[00:48:58.889] [UNKNOWN] So that's why the clustering is very important
+[00:49:02.090] [UNKNOWN] Very important
+[00:49:03.230] [UNKNOWN] To grouping
+[00:49:04.570] [UNKNOWN] And also for finding their group
+[00:49:07.269] [UNKNOWN] Isolated from recall
+[00:49:11.349] [UNKNOWN] Any questions?
+[00:49:24.650] [UNKNOWN] Okay
+[00:49:32.170] [UNKNOWN] Okay
+[00:49:32.989] [UNKNOWN] So you mean that the features we are going to use for
+[00:49:36.550] [UNKNOWN] Clustering
+[00:49:37.050] [UNKNOWN] I think you asked this question
+[00:49:40.050] [UNKNOWN] So there are some couple of algorithms
+[00:49:42.309] [UNKNOWN] For this
+[00:49:43.369] [UNKNOWN] For feature solution
+[00:49:47.010] [UNKNOWN] Like PCA
+[00:49:50.030] [UNKNOWN] Yeah
+[00:49:50.670] [UNKNOWN] Same answer
+[00:49:52.670] [UNKNOWN] There are many different questions but
+[00:49:56.190] [UNKNOWN] Okay
+[00:49:57.829] [UNKNOWN] So clustering is not an easy problem
+[00:50:00.969] [UNKNOWN] Okay?
+[00:50:01.650] [UNKNOWN] Because sometimes you see that
+[00:50:03.949] [UNKNOWN] The points are very
+[00:50:05.250] [UNKNOWN] Like overlap to each other
+[00:50:07.329] [UNKNOWN] It's not easy to differentiate between the groups
+[00:50:10.050] [UNKNOWN] Right?
+[00:50:11.889] [UNKNOWN] So
+[00:50:12.630] [UNKNOWN] Like this
+[00:50:16.550] [UNKNOWN] You might
+[00:50:17.750] [UNKNOWN] Consider this one to this group
+[00:50:19.429] [UNKNOWN] Or consider that one as the
+[00:50:21.630] [UNKNOWN] Independent group
+[00:50:23.340] [UNKNOWN] Right? Okay
+[00:50:29.929] [UNKNOWN] So as I mentioned clustering in two dimensions
+[00:50:32.570] [UNKNOWN] Looks easy
+[00:50:34.150] [UNKNOWN] But
+[00:50:35.969] [UNKNOWN] If you go to high dimension
+[00:50:39.010] [UNKNOWN] Like
+[00:50:39.650] [UNKNOWN] You have
+[00:50:41.809] [UNKNOWN] 10,000 dimensions
+[00:50:43.349] [UNKNOWN] Not easy
+[00:50:44.510] [UNKNOWN] You're going to have the issue
+[00:50:50.489] [UNKNOWN] Almost all the pair of points
+[00:50:52.469] [UNKNOWN] Are about the same
+[00:50:54.849] [UNKNOWN] That's what I talked about
+[00:50:56.750] [UNKNOWN] You call this issue as a
+[00:50:58.170] [UNKNOWN] Cursive dimensionality
+[00:50:59.909] [UNKNOWN] Okay? You're going to hear
+[00:51:01.849] [UNKNOWN] This concept a lot
+[00:51:03.789] [UNKNOWN] Cursive dimensionality
+[00:51:06.190] [UNKNOWN] Cursive dimensionality means
+[00:51:07.690] [UNKNOWN] That if the dimensionality is
+[00:51:09.690] [UNKNOWN] Getting bigger
+[00:51:11.699] [UNKNOWN] The distance function will not be
+[00:51:13.650] [UNKNOWN] That much accurate
+[00:51:15.710] [UNKNOWN] Okay? They're explaining
+[00:51:21.690] [UNKNOWN] Cursive dimensionality here
+[00:51:23.630] [UNKNOWN] With some numbers
+[00:51:28.369] [UNKNOWN] Okay?
+[00:51:30.730] [UNKNOWN] So there's some
+[00:51:31.670] [UNKNOWN] Cases here that okay
+[00:51:33.409] [UNKNOWN] For galaxies sometimes we want to know that
+[00:51:36.889] [UNKNOWN] Cluster is
+[00:51:37.829] [UNKNOWN] A similar object
+[00:51:38.909] [UNKNOWN] For example
+[00:51:40.829] [UNKNOWN] Galaxy blue, white stars
+[00:51:44.130] [UNKNOWN] Et cetera
+[00:51:46.010] [UNKNOWN] So it's one application
+[00:51:47.769] [UNKNOWN] Okay?
+[00:51:51.650] [UNKNOWN] So
+[00:51:52.369] [UNKNOWN] It's a different application
+[00:51:54.409] [UNKNOWN] You have different objects on the sky
+[00:51:57.409] [UNKNOWN] The guys who are similar to each other
+[00:51:59.289] [UNKNOWN] Are going to be different
+[00:52:04.690] [UNKNOWN] Okay, so this example
+[00:52:22.280] [UNKNOWN] Is for music CDs
+[00:52:23.960] [UNKNOWN] I don't think it's for
+[00:52:25.960] [UNKNOWN] Music CDs, right?
+[00:52:29.059] [UNKNOWN] This is a music CD
+[00:52:30.039] [UNKNOWN] I don't know
+[00:52:32.789] [UNKNOWN] Maybe later
+[00:52:37.869] [UNKNOWN] Yeah
+[00:52:39.329] [UNKNOWN] Maybe some way
+[00:52:41.110] [UNKNOWN] So, okay
+[00:52:56.780] [UNKNOWN] So, like the other
+[00:53:00.340] [UNKNOWN] The other
+[00:53:01.099] [UNKNOWN] In this case is for
+[00:53:04.659] [UNKNOWN] Documents
+[00:53:05.480] [UNKNOWN] You have two documents and then you want to know that
+[00:53:08.760] [UNKNOWN] How the two documents are
+[00:53:12.219] [UNKNOWN] Similar or not
+[00:53:13.179] [UNKNOWN] How you can find
+[00:53:14.059] [UNKNOWN] You have two documents, right?
+[00:53:18.000] [UNKNOWN] File one, file two
+[00:53:19.420] [UNKNOWN] Both of them are fixed
+[00:53:20.780] [UNKNOWN] How you can find the similarity
+[00:53:26.860] [UNKNOWN] Jakar distance
+[00:53:28.940] [UNKNOWN] Right? See that how much they have over
+[00:53:31.000] [UNKNOWN] How many of the worlds are
+[00:53:34.079] [UNKNOWN] Like shared
+[00:53:35.300] [UNKNOWN] In both of them
+[00:53:37.019] [UNKNOWN] But the intersection over the union
+[00:53:39.619] [UNKNOWN] That's it
+[00:53:40.579] [UNKNOWN] Jakar distance is the best
+[00:53:46.510] [UNKNOWN] Okay, so I just want to mention
+[00:53:48.619] [UNKNOWN] That at each point
+[00:53:55.690] [UNKNOWN] Each document can be represented by
+[00:53:57.900] [UNKNOWN] By a base system
+[00:53:59.539] [UNKNOWN] Like suppose that you have one whole world
+[00:54:02.940] [UNKNOWN] Each of those worlds are
+[00:54:04.659] [UNKNOWN] Available in that case
+[00:54:05.639] [UNKNOWN] It's going to be one, otherwise it's going to be zero
+[00:54:09.869] [UNKNOWN] If you talk something like that
+[00:54:11.750] [UNKNOWN] You can even apply
+[00:54:15.570] [UNKNOWN] The
+[00:54:16.150] [UNKNOWN] Wikileon distance
+[00:54:17.500] [UNKNOWN] But if you don't show like that one
+[00:54:20.050] [UNKNOWN] The Jakar distance you don't show
+[00:54:21.869] [UNKNOWN] This one is talking about the Jakar distance
+[00:54:27.769] [UNKNOWN] Cosine distance
+[00:54:29.110] [UNKNOWN] And Wikileon distance
+[00:54:30.389] [UNKNOWN] That we discussed already
+[00:54:32.909] [UNKNOWN] Maybe the same thing
+[00:54:48.530] [UNKNOWN] So I'm going to get back to this
+[00:54:50.489] [UNKNOWN] Slide
+[00:54:52.639] [UNKNOWN] So first I'm going to explain what is a hierarchical
+[00:54:59.210] [UNKNOWN] By the way
+[00:55:03.219] [UNKNOWN] In general
+[00:55:04.980] [UNKNOWN] You have two male classes
+[00:55:07.219] [UNKNOWN] One is called
+[00:55:09.099] [UNKNOWN] Hierarchical
+[00:55:10.599] [UNKNOWN] The other one is called
+[00:55:12.400] [UNKNOWN] Point assignment
+[00:55:14.739] [UNKNOWN] In mindset
+[00:55:16.000] [UNKNOWN] The idea behind this
+[00:55:18.760] [UNKNOWN] Is different, right?
+[00:55:20.360] [UNKNOWN] But both of them are useful classes
+[00:55:22.699] [UNKNOWN] Example of hierarchical
+[00:55:25.000] [UNKNOWN] Is the agglomerative
+[00:55:26.980] [UNKNOWN] Algorithm
+[00:55:28.800] [UNKNOWN] Example of point assignment is
+[00:55:31.539] [UNKNOWN] Aids
+[00:55:32.920] [UNKNOWN] So that's why
+[00:55:34.780] [UNKNOWN] First I have explained
+[00:55:36.760] [UNKNOWN] One hierarchical
+[00:55:37.840] [UNKNOWN] Or agglomerative
+[00:55:39.840] [UNKNOWN] And then point assignment
+[00:55:42.760] [UNKNOWN] Or
+[00:55:43.659] [UNKNOWN] Tents
+[00:55:44.199] [UNKNOWN] Point assignment is a big category
+[00:55:47.260] [UNKNOWN] Tent is one of them
+[00:55:49.179] [UNKNOWN] Again hierarchical is a big category
+[00:55:51.659] [UNKNOWN] Agglomerative is
+[00:55:53.500] [UNKNOWN] Only one of them
+[00:55:54.980] [UNKNOWN] So I can explain
+[00:55:57.360] [UNKNOWN] Here all the hierarchical methods
+[00:56:00.389] [UNKNOWN] But we can focus on
+[00:56:02.510] [UNKNOWN] Agglomerative
+[00:56:03.019] [UNKNOWN] And for here we can focus on the
+[00:56:05.460] [UNKNOWN] Tents
+[00:56:06.699] [UNKNOWN] But they are similar
+[00:56:09.360] [UNKNOWN] The ideas are going to be
+[00:56:10.920] [UNKNOWN] For example we have payments here
+[00:56:13.420] [UNKNOWN] We have payments plus plus
+[00:56:15.039] [UNKNOWN] We have other family of the
+[00:56:17.639] [UNKNOWN] Point assignment
+[00:56:18.340] [UNKNOWN] Okay let's go
+[00:56:19.860] [UNKNOWN] And get familiar with 12 rules
+[00:56:26.349] [UNKNOWN] I can get back to this slide
+[00:56:28.070] [UNKNOWN] I explained somehow
+[00:56:30.329] [UNKNOWN] What's again like
+[00:56:32.050] [UNKNOWN] For this one I'm going to get back
+[00:56:40.880] [UNKNOWN] Okay
+[00:56:41.599] [UNKNOWN] The first one that I'm going to
+[00:56:44.599] [UNKNOWN] Explain here is
+[00:56:46.039] [UNKNOWN] Hierarchical or agglomerative
+[00:56:48.739] [UNKNOWN] Okay
+[00:56:50.900] [UNKNOWN] So
+[00:56:53.699] [UNKNOWN] Let me see how I can
+[00:56:56.400] [UNKNOWN] Explain
+[00:56:58.199] [UNKNOWN] Supposing we have some data for
+[00:57:00.119] [UNKNOWN] Us like this
+[00:57:02.480] [UNKNOWN] How many data for us do I have
+[00:57:10.869] [UNKNOWN] And then I want to see
+[00:57:12.650] [UNKNOWN] How I can apply
+[00:57:14.170] [UNKNOWN] Hierarchical plus plus
+[00:57:16.610] [UNKNOWN] So
+[00:57:27.170] [UNKNOWN] So
+[00:57:28.349] [UNKNOWN] So
+[00:57:28.469] [UNKNOWN] Can someone
+[00:57:33.190] [UNKNOWN] Just on
+[00:57:38.039] [UNKNOWN] And then
+[00:57:45.789] [UNKNOWN] Okay
+[00:57:47.190] [UNKNOWN] Okay
+[00:57:49.550] [UNKNOWN] Okay
+[00:57:57.869] [UNKNOWN] Okay
+[00:57:59.269] [UNKNOWN] Okay
+[00:57:59.329] [UNKNOWN] Okay
+[00:58:25.420] [UNKNOWN] Okay
+[00:58:26.820] [UNKNOWN] Okay
+[00:58:27.539] [UNKNOWN] Some points like this
+[00:59:21.360] [UNKNOWN] And then
+[00:59:22.659] [UNKNOWN] You want to get the idea behind the
+[00:59:26.219] [UNKNOWN] Hierarchical
+[00:59:26.760] [UNKNOWN] Okay
+[00:59:27.460] [UNKNOWN] So what I have here
+[00:59:29.699] [UNKNOWN] I have six points right
+[00:59:33.679] [UNKNOWN] And these are the six points
+[00:59:35.320] [UNKNOWN] One of them is red
+[00:59:37.559] [UNKNOWN] The green and so on
+[00:59:40.820] [UNKNOWN] Okay
+[00:59:42.380] [UNKNOWN] At first
+[00:59:43.699] [UNKNOWN] We consider each of these points
+[00:59:46.320] [UNKNOWN] As one cluster
+[00:59:48.280] [UNKNOWN] It means that I have
+[00:59:50.579] [UNKNOWN] How many clusters at first
+[00:59:54.869] [UNKNOWN] Okay
+[00:59:58.690] [UNKNOWN] And then what I'm going to do here is that
+[01:00:01.630] [UNKNOWN] Step by step
+[01:00:02.610] [UNKNOWN] You want to reduce the number of clusters
+[01:00:05.550] [UNKNOWN] Okay at first is six
+[01:00:07.329] [UNKNOWN] Means that all the points are separate
+[01:00:09.349] [UNKNOWN] And I want to
+[01:00:11.369] [UNKNOWN] Reduce the number of clusters
+[01:00:13.489] [UNKNOWN] That means that if there are two
+[01:00:15.449] [UNKNOWN] Clusters I can check
+[01:00:17.289] [UNKNOWN] To see if I can measure together
+[01:00:19.210] [UNKNOWN] Or not
+[01:00:19.789] [UNKNOWN] Okay
+[01:00:22.150] [UNKNOWN] Kind of like
+[01:00:24.489] [UNKNOWN] Bottom up
+[01:00:25.389] [UNKNOWN] Okay
+[01:00:27.349] [UNKNOWN] To do so like I check that
+[01:00:29.949] [UNKNOWN] Which points are closest here
+[01:00:32.630] [UNKNOWN] Which two points are the closest
+[01:00:35.789] [UNKNOWN] Like among all possibilities
+[01:00:38.309] [UNKNOWN] You have here
+[01:00:39.670] [UNKNOWN] Right
+[01:00:41.170] [UNKNOWN] So like for example
+[01:00:43.230] [UNKNOWN] I see that this point and this point
+[01:00:45.429] [UNKNOWN] Are not the closest
+[01:00:46.829] [UNKNOWN] For example the closest
+[01:00:49.210] [UNKNOWN] This might be
+[01:00:50.789] [UNKNOWN] This
+[01:00:51.530] [UNKNOWN] Which is square root of two
+[01:00:56.949] [UNKNOWN] Or this should be this
+[01:00:59.030] [UNKNOWN] Because for both of them
+[01:01:01.090] [UNKNOWN] They have a similar distance
+[01:01:03.190] [UNKNOWN] For this one
+[01:01:04.789] [UNKNOWN] It's either
+[01:01:06.170] [UNKNOWN] That's why like
+[01:01:07.449] [UNKNOWN] At first what you can do
+[01:01:10.030] [UNKNOWN] You can measure these two points
+[01:01:12.949] [UNKNOWN] You can measure this two points
+[01:01:14.909] [UNKNOWN] Or you can measure this two points
+[01:01:16.989] [UNKNOWN] Right
+[01:01:17.829] [UNKNOWN] At the same time
+[01:01:19.989] [UNKNOWN] So
+[01:01:20.610] [UNKNOWN] Let's measure together
+[01:01:22.389] [UNKNOWN] What I did, I measured this together
+[01:01:24.710] [UNKNOWN] It means that these two points are measured together
+[01:01:27.090] [UNKNOWN] Right
+[01:01:27.730] [UNKNOWN] This one is called dendrogram
+[01:01:29.610] [UNKNOWN] Dendrogram shows that those
+[01:01:31.329] [UNKNOWN] And then
+[01:01:38.559] [UNKNOWN] Like when I measure two points
+[01:01:41.440] [UNKNOWN] I need to find
+[01:01:42.940] [UNKNOWN] A meter
+[01:01:43.679] [UNKNOWN] Or we call that one
+[01:01:46.219] [UNKNOWN] Representative
+[01:01:47.500] [UNKNOWN] Or sometimes we call that prototype
+[01:01:50.039] [UNKNOWN] All of them are there
+[01:01:51.920] [UNKNOWN] Same
+[01:01:52.739] [UNKNOWN] We need to find a representative for
+[01:01:56.619] [UNKNOWN] That cluster
+[01:01:58.059] [UNKNOWN] Okay
+[01:01:59.579] [UNKNOWN] If I have only one point
+[01:02:02.219] [UNKNOWN] In the cluster
+[01:02:03.849] [UNKNOWN] The representative is going to be
+[01:02:06.199] [UNKNOWN] That point
+[01:02:06.780] [UNKNOWN] If I have two points
+[01:02:09.900] [UNKNOWN] The easy way is
+[01:02:12.460] [UNKNOWN] Like for example
+[01:02:14.360] [UNKNOWN] You can see the average
+[01:02:16.360] [UNKNOWN] Something like this
+[01:02:20.329] [UNKNOWN] So the average of these points
+[01:02:21.909] [UNKNOWN] Two is going to be
+[01:02:27.699] [UNKNOWN] In that
+[01:02:28.679] [UNKNOWN] Two plus one divided by two
+[01:02:32.219] [UNKNOWN] Two plus one divided by two
+[01:02:33.860] [UNKNOWN] Now I have
+[01:02:35.219] [UNKNOWN] How many clusters? Five
+[01:02:39.110] [UNKNOWN] That was six, now it's five
+[01:02:41.010] [UNKNOWN] So
+[01:02:43.329] [UNKNOWN] Again what I'm doing here
+[01:02:45.769] [UNKNOWN] Is a repetitive algorithm
+[01:02:47.190] [UNKNOWN] Like check what is the next two points
+[01:02:49.929] [UNKNOWN] Which are closest to each other
+[01:02:54.070] [UNKNOWN] I have this one, I know that
+[01:02:55.789] [UNKNOWN] This is square root of two, but let's see that
+[01:02:58.070] [UNKNOWN] What is the distance between these two
+[01:02:59.849] [UNKNOWN] It's going to be bigger, bigger than this
+[01:03:02.809] [UNKNOWN] Right?
+[01:03:03.550] [UNKNOWN] Because it's going to be 1.5 square
+[01:03:06.150] [UNKNOWN] Plus 1.5 square
+[01:03:08.110] [UNKNOWN] But this one is square root of two
+[01:03:10.489] [UNKNOWN] Right?
+[01:03:12.010] [UNKNOWN] So I can measure these two now
+[01:03:15.469] [UNKNOWN] And find the average
+[01:03:17.070] [UNKNOWN] As the prototype
+[01:03:20.289] [UNKNOWN] Now I have
+[01:03:21.809] [UNKNOWN] Here you see that
+[01:03:22.730] [UNKNOWN] I have four clusters
+[01:03:25.650] [UNKNOWN] The radius number of clusters
+[01:03:27.949] [UNKNOWN] From six to four
+[01:03:29.769] [UNKNOWN] Still I continue
+[01:03:32.369] [UNKNOWN] Okay, so I have four points
+[01:03:34.050] [UNKNOWN] One, two, three, four
+[01:03:35.750] [UNKNOWN] The two points are closest
+[01:03:40.449] [UNKNOWN] Not this two
+[01:03:42.150] [UNKNOWN] Not this two
+[01:03:44.409] [UNKNOWN] Not this two, but this two
+[01:03:46.730] [UNKNOWN] Right? This one is the one that
+[01:03:49.409] [UNKNOWN] Is going to match
+[01:03:50.889] [UNKNOWN] In this system
+[01:03:52.289] [UNKNOWN] Okay?
+[01:03:53.789] [UNKNOWN] And then taking the average
+[01:03:56.349] [UNKNOWN] Of all the points
+[01:04:00.050] [UNKNOWN] So we get
+[01:04:09.159] [UNKNOWN] Now
+[01:04:11.059] [UNKNOWN] The average of all the points
+[01:04:12.940] [UNKNOWN] Is this one
+[01:04:15.199] [UNKNOWN] Okay
+[01:04:16.800] [UNKNOWN] So we have two points
+[01:04:19.599] [UNKNOWN] Maybe you can ask them
+[01:04:21.139] [UNKNOWN] How many should I follow
+[01:04:23.119] [UNKNOWN] That depends
+[01:04:25.019] [UNKNOWN] That depends
+[01:04:25.980] [UNKNOWN] Sometimes the problem is that
+[01:04:28.739] [UNKNOWN] You have to cluster into three groups
+[01:04:31.719] [UNKNOWN] Cluster into four groups
+[01:04:33.679] [UNKNOWN] Cluster into two groups
+[01:04:36.849] [UNKNOWN] Ask
+[01:04:39.329] [UNKNOWN] Input
+[01:04:41.150] [UNKNOWN] Okay?
+[01:04:42.449] [UNKNOWN] So let's continue
+[01:04:44.550] [UNKNOWN] Again, one is the closest
+[01:04:46.670] [UNKNOWN] Two points
+[01:04:49.440] [UNKNOWN] Going to this group
+[01:04:53.409] [UNKNOWN] That's why I measure them
+[01:04:55.710] [UNKNOWN] And the average is going to this group
+[01:04:58.610] [UNKNOWN] And now I have to cluster
+[01:05:00.170] [UNKNOWN] If I do one more
+[01:05:02.289] [UNKNOWN] Clustering is going to be useless, right?
+[01:05:05.170] [UNKNOWN] Because I'm putting all of them
+[01:05:06.469] [UNKNOWN] In the same group
+[01:05:08.170] [UNKNOWN] Right? So I can stop here
+[01:05:12.769] [UNKNOWN] The
+[01:05:13.289] [UNKNOWN] I mean
+[01:05:14.769] [UNKNOWN] The maximum thing I can
+[01:05:16.989] [UNKNOWN] I can do is
+[01:05:18.710] [UNKNOWN] To cluster
+[01:05:19.449] [UNKNOWN] Because more than that one means all the points in the same
+[01:05:22.170] [UNKNOWN] We didn't need
+[01:05:24.710] [UNKNOWN] Any
+[01:05:26.690] [UNKNOWN] Cost for that cluster
+[01:05:28.170] [UNKNOWN] We pushed all of them to one group
+[01:05:30.050] [UNKNOWN] That was easier
+[01:05:31.929] [UNKNOWN] So that's what I did
+[01:05:33.250] [UNKNOWN] You can stop here
+[01:05:35.590] [UNKNOWN] So what I did
+[01:05:39.429] [UNKNOWN] That's two groups
+[01:05:41.800] [UNKNOWN] If I wanted to stop here for this
+[01:05:44.019] [UNKNOWN] That was also possible
+[01:05:46.659] [UNKNOWN] Easy? Very easy, right?
+[01:05:50.039] [UNKNOWN] Check on the points
+[01:05:50.760] [UNKNOWN] If two points are closest to each other
+[01:05:52.599] [UNKNOWN] Measure them together
+[01:05:53.679] [UNKNOWN] Get their average at the same point
+[01:05:55.900] [UNKNOWN] Okay?
+[01:05:58.340] [UNKNOWN] Again, you have
+[01:05:59.840] [UNKNOWN] We have four points
+[01:06:01.800] [UNKNOWN] Now there are three points
+[01:06:03.360] [UNKNOWN] Take like a
+[01:06:05.820] [UNKNOWN] Pairwise check
+[01:06:06.500] [UNKNOWN] We are doing pairwise, right?
+[01:06:10.400] [UNKNOWN] Why do you call this one hierarchical?
+[01:06:18.510] [UNKNOWN] Because there's a hierarchy, right?
+[01:06:20.670] [UNKNOWN] Start from the bottom
+[01:06:21.809] [UNKNOWN] And then go to
+[01:06:23.989] [UNKNOWN] Up
+[01:06:24.309] [UNKNOWN] And you see that
+[01:06:26.630] [UNKNOWN] I'm showing the hierarchy
+[01:06:31.150] [UNKNOWN] Okay? And also like
+[01:06:33.210] [UNKNOWN] It's agglomerative, right?
+[01:06:35.829] [UNKNOWN] Agglomerative means that
+[01:06:37.369] [UNKNOWN] It's increasing
+[01:06:38.969] [UNKNOWN] Step by step it's increasing, right?
+[01:06:43.210] [UNKNOWN] That's why we
+[01:06:44.929] [UNKNOWN] So now that we
+[01:06:50.800] [UNKNOWN] Get the idea
+[01:06:55.389] [UNKNOWN] I get back to the algorithm
+[01:06:59.389] [UNKNOWN] And
+[01:07:00.230] [UNKNOWN] Explain a bit more
+[01:07:02.230] [UNKNOWN] About the detail
+[01:07:04.250] [UNKNOWN] So the idea
+[01:07:06.050] [UNKNOWN] Is easy, repetitively
+[01:07:08.329] [UNKNOWN] But we combine two nearest clusters
+[01:07:15.190] [UNKNOWN] Okay?
+[01:07:16.489] [UNKNOWN] There are some questions here
+[01:07:18.630] [UNKNOWN] How we can represent the cluster
+[01:07:20.829] [UNKNOWN] More than one point?
+[01:07:24.050] [UNKNOWN] How we did?
+[01:07:27.880] [UNKNOWN] How we did?
+[01:07:30.079] [UNKNOWN] It's the average, right?
+[01:07:31.820] [UNKNOWN] It's the average
+[01:07:33.070] [UNKNOWN] We have more than
+[01:07:35.360] [UNKNOWN] One point
+[01:07:36.900] [UNKNOWN] In the cluster
+[01:07:39.239] [UNKNOWN] The center is going to be
+[01:07:41.460] [UNKNOWN] Average, okay?
+[01:07:42.980] [UNKNOWN] How we can define the nearness
+[01:07:46.909] [UNKNOWN] Of clusters
+[01:07:52.480] [UNKNOWN] According to the distance between the centers
+[01:07:54.760] [UNKNOWN] Right? We're using
+[01:07:56.300] [UNKNOWN] According to the distance between
+[01:07:58.420] [UNKNOWN] The centers
+[01:08:00.599] [UNKNOWN] Yes? No
+[01:08:04.630] [UNKNOWN] What I did
+[01:08:09.739] [UNKNOWN] Here
+[01:08:10.159] [UNKNOWN] And I want you to check the
+[01:08:14.179] [UNKNOWN] Distance of the point
+[01:08:15.480] [UNKNOWN] Because we are checking the
+[01:08:19.729] [UNKNOWN] According to the distance
+[01:08:21.430] [UNKNOWN] Right?
+[01:08:22.090] [UNKNOWN] And when we stop combining
+[01:08:29.340] [UNKNOWN] The clusters
+[01:08:34.149] [UNKNOWN] When we have two clusters
+[01:08:36.149] [UNKNOWN] We can stop beforehand as well
+[01:08:38.449] [UNKNOWN] Like if someone asked us
+[01:08:41.090] [UNKNOWN] Okay, stop
+[01:08:42.510] [UNKNOWN] When you have three clusters
+[01:08:44.090] [UNKNOWN] We can
+[01:08:45.029] [UNKNOWN] But if nobody tells us
+[01:08:48.470] [UNKNOWN] We continue off to do
+[01:08:50.010] [UNKNOWN] Two clusters
+[01:08:56.659] [UNKNOWN] How we choose the first two points?
+[01:09:02.539] [UNKNOWN] How we choose the first two points?
+[01:09:06.619] [UNKNOWN] How we choose the first two points?
+[01:09:07.859] [UNKNOWN] The first two points?
+[01:09:12.770] [UNKNOWN] Two points which are the closest
+[01:09:15.949] [UNKNOWN] All the pair voices
+[01:09:22.930] [UNKNOWN] Yeah, like
+[01:09:24.210] [UNKNOWN] Like if you have
+[01:09:27.329] [UNKNOWN] N points
+[01:09:29.050] [UNKNOWN] Or it's going to be
+[01:09:30.670] [UNKNOWN] Combination of N
+[01:09:32.609] [UNKNOWN] Over 2, right?
+[01:09:34.810] [UNKNOWN] So
+[01:09:36.090] [UNKNOWN] If you have N points
+[01:09:38.029] [UNKNOWN] It's going to be N times N minus 1
+[01:09:41.069] [UNKNOWN] Divided by 2
+[01:09:42.210] [UNKNOWN] For example, 10
+[01:09:44.350] [UNKNOWN] It's going to be 45
+[01:09:45.869] [UNKNOWN] Half of it
+[01:09:48.289] [UNKNOWN] Okay, 45
+[01:09:49.949] [UNKNOWN] Then it's decreasing to
+[01:09:54.210] [UNKNOWN] That was 10
+[01:09:55.670] [UNKNOWN] It's going to be 9, 9 times 8
+[01:09:58.170] [UNKNOWN] Divided by 56
+[01:10:01.829] [UNKNOWN] Okay?
+[01:10:06.659] [UNKNOWN] It's kind of like
+[01:10:09.359] [UNKNOWN] It's kind of like
+[01:10:11.159] [UNKNOWN] Because each time we are looking for
+[01:10:13.880] [UNKNOWN] What is the
+[01:10:16.539] [UNKNOWN] Closest
+[01:10:17.140] [UNKNOWN] It's exactly the same
+[01:10:22.520] [UNKNOWN] Actually
+[01:10:23.119] [UNKNOWN] Every time we check
+[01:10:24.699] [UNKNOWN] The amount of the one point
+[01:10:27.460] [UNKNOWN] Yeah, yeah
+[01:10:29.739] [UNKNOWN] Five and then four
+[01:10:32.100] [UNKNOWN] Yes
+[01:10:32.699] [UNKNOWN] In each step
+[01:10:34.000] [UNKNOWN] In each step, the number of points is
+[01:10:37.439] [UNKNOWN] Like
+[01:10:39.020] [UNKNOWN] Every step again
+[01:10:48.130] [UNKNOWN] So
+[01:10:49.850] [UNKNOWN] I think we've explained everything
+[01:10:52.029] [UNKNOWN] Here, we repeatedly combine
+[01:10:54.050] [UNKNOWN] Two points
+[01:10:55.750] [UNKNOWN] The average of points, I call that
+[01:10:58.149] [UNKNOWN] One as
+[01:10:59.869] [UNKNOWN] We call that one as I mentioned centroid
+[01:11:02.149] [UNKNOWN] We can call that one as
+[01:11:04.609] [UNKNOWN] The presentative
+[01:11:05.630] [UNKNOWN] Or prototype
+[01:11:08.470] [UNKNOWN] Okay?
+[01:11:09.670] [UNKNOWN] So here
+[01:11:11.810] [UNKNOWN] That's representative
+[01:11:12.909] [UNKNOWN] Is the centroid
+[01:11:14.810] [UNKNOWN] Is the average of the points
+[01:11:19.989] [UNKNOWN] And here is the answer, how to determine the nearness
+[01:11:23.590] [UNKNOWN] You can use
+[01:11:24.789] [UNKNOWN] By the
+[01:11:26.029] [UNKNOWN] Your question here
+[01:11:34.819] [UNKNOWN] Is the answer
+[01:11:35.699] [UNKNOWN] This is very common measure
+[01:11:52.649] [UNKNOWN] Okay, my question here
+[01:11:59.939] [UNKNOWN] Is that, what if our points
+[01:12:02.100] [UNKNOWN] Are not numeric
+[01:12:05.170] [UNKNOWN] In other words, our space
+[01:12:07.470] [UNKNOWN] Is not too clear
+[01:12:10.069] [UNKNOWN] Non-nuclear space
+[01:12:11.850] [UNKNOWN] Non-nuclear space
+[01:12:12.970] [UNKNOWN] Like sets
+[01:12:15.010] [UNKNOWN] Okay, can we apply this algorithm
+[01:12:18.029] [UNKNOWN] You know what, what's the question
+[01:12:22.470] [UNKNOWN] The question is that, what if our points
+[01:12:24.789] [UNKNOWN] Is not like this numeric
+[01:12:28.170] [UNKNOWN] Values
+[01:12:28.810] [UNKNOWN] Consider each point is one set
+[01:12:33.060] [UNKNOWN] Can we apply the same
+[01:12:35.159] [UNKNOWN] Algorithm, same idea
+[01:12:36.720] [UNKNOWN] Same, let's say
+[01:12:39.000] [UNKNOWN] Idea
+[01:12:41.000] [UNKNOWN] You can
+[01:12:43.319] [UNKNOWN] Yes?
+[01:12:46.380] [UNKNOWN] Okay, why we can?
+[01:12:49.819] [UNKNOWN] Because what we need is just a
+[01:12:51.659] [UNKNOWN] Distance between two points
+[01:12:53.159] [UNKNOWN] Rather than Euclidean distance
+[01:12:55.640] [UNKNOWN] We can use it different
+[01:12:57.140] [UNKNOWN] If you have two points
+[01:12:59.420] [UNKNOWN] Two sets
+[01:13:00.979] [UNKNOWN] The only thing you need is that
+[01:13:03.279] [UNKNOWN] How much these two points are close to each other
+[01:13:05.500] [UNKNOWN] Let's find the intersection over here
+[01:13:08.060] [UNKNOWN] Okay, I have two points
+[01:13:10.479] [UNKNOWN] Two points, two sets
+[01:13:11.979] [UNKNOWN] Right?
+[01:13:12.659] [UNKNOWN] Another two sets
+[01:13:15.359] [UNKNOWN] In one of those
+[01:13:16.739] [UNKNOWN] I see that's like too much overlap
+[01:13:18.539] [UNKNOWN] So they are close to each other
+[01:13:20.520] [UNKNOWN] Right, let's manage them together
+[01:13:24.789] [UNKNOWN] So, I mean that algorithm
+[01:13:26.729] [UNKNOWN] Is a general algorithm
+[01:13:28.529] [UNKNOWN] You can use that for both
+[01:13:30.750] [UNKNOWN] Euclidean space or non-euclidean space
+[01:13:33.689] [UNKNOWN] The only difference is going to be
+[01:13:35.170] [UNKNOWN] The distance function
+[01:13:36.329] [UNKNOWN] If it's a Euclidean space
+[01:13:38.710] [UNKNOWN] Apply Euclidean distance
+[01:13:40.369] [UNKNOWN] If it's non-euclidean
+[01:13:42.869] [UNKNOWN] Like the
+[01:13:45.949] [UNKNOWN] Like the sets
+[01:13:46.590] [UNKNOWN] Apply
+[01:13:47.430] [UNKNOWN] Non-euclidean
+[01:13:51.689] [UNKNOWN] Function
+[01:13:53.989] [UNKNOWN] Make sense?
+[01:13:56.850] [UNKNOWN] What would be the challenge?
+[01:13:59.350] [UNKNOWN] If for example
+[01:14:00.149] [UNKNOWN] Rather than numeric values
+[01:14:02.569] [UNKNOWN] We have the
+[01:14:06.739] [UNKNOWN] We have the sets
+[01:14:08.039] [UNKNOWN] Where you can see the challenge?
+[01:14:18.720] [UNKNOWN] The centroid
+[01:14:19.500] [UNKNOWN] How you want to take the average?
+[01:14:22.739] [UNKNOWN] Right?
+[01:14:23.539] [UNKNOWN] Suppose that you have a cluster
+[01:14:26.100] [UNKNOWN] And inside of that cluster
+[01:14:27.859] [UNKNOWN] You have three sets
+[01:14:29.859] [UNKNOWN] You want to find the centroid
+[01:14:32.000] [UNKNOWN] Can you take the average?
+[01:14:34.939] [UNKNOWN] You're not numeric
+[01:14:35.899] [UNKNOWN] To take the average
+[01:14:37.279] [UNKNOWN] For two sets
+[01:14:39.579] [UNKNOWN] Like we have hockey
+[01:14:42.720] [UNKNOWN] Soccer, cinema
+[01:14:43.840] [UNKNOWN] And then we have hockey
+[01:14:46.239] [UNKNOWN] I don't know
+[01:14:48.920] [UNKNOWN] Hockey, hockey
+[01:14:50.100] [UNKNOWN] Right?
+[01:14:51.680] [UNKNOWN] If you want to take the average of this
+[01:14:53.239] [UNKNOWN] What would be the hockey plus soccer
+[01:14:55.640] [UNKNOWN] Divided by two? No
+[01:14:58.100] [UNKNOWN] Right?
+[01:15:01.340] [UNKNOWN] So that's the only challenge we need to see
+[01:15:04.260] [UNKNOWN] The solution
+[01:15:17.579] [UNKNOWN] Is using the cluster
+[01:15:21.630] [UNKNOWN] Okay?
+[01:15:23.470] [UNKNOWN] The cluster is a
+[01:15:25.449] [UNKNOWN] A point inside of the cluster
+[01:15:27.510] [UNKNOWN] Which is closest
+[01:15:29.710] [UNKNOWN] To all the points
+[01:15:32.930] [UNKNOWN] For example
+[01:15:34.010] [UNKNOWN] If I have A
+[01:15:35.250] [UNKNOWN] I have B
+[01:15:36.430] [UNKNOWN] And I have C
+[01:15:40.569] [UNKNOWN] I have A, B, C
+[01:16:01.960] [UNKNOWN] If I have A
+[01:16:05.520] [UNKNOWN] I have B
+[01:16:07.159] [UNKNOWN] And I have C
+[01:16:11.840] [UNKNOWN] Okay?
+[01:16:14.680] [UNKNOWN] So suppose these are
+[01:16:16.260] [UNKNOWN] Not centroid
+[01:16:16.859] [UNKNOWN] If I want
+[01:16:19.180] [UNKNOWN] Your opinion is going to be
+[01:16:21.239] [UNKNOWN] Centroid
+[01:16:23.119] [UNKNOWN] Okay?
+[01:16:24.260] [UNKNOWN] Okay?
+[01:16:25.020] [UNKNOWN] This is called centroid
+[01:16:27.739] [UNKNOWN] Fine
+[01:16:28.460] [UNKNOWN] Suppose I have these three points
+[01:16:30.420] [UNKNOWN] And I want to find one
+[01:16:33.539] [UNKNOWN] Which one I need to consider
+[01:16:40.130] [UNKNOWN] The one which is closest
+[01:16:42.170] [UNKNOWN] To
+[01:16:44.529] [UNKNOWN] To most of them
+[01:16:46.289] [UNKNOWN] Right?
+[01:16:46.989] [UNKNOWN] For example
+[01:16:49.590] [UNKNOWN] If I want to consider
+[01:16:58.079] [UNKNOWN] This one
+[01:17:01.359] [UNKNOWN] This one is like this
+[01:17:05.430] [UNKNOWN] At this point
+[01:17:07.729] [UNKNOWN] Like this
+[01:17:09.949] [UNKNOWN] Right?
+[01:17:12.350] [UNKNOWN] I mean, of course
+[01:17:13.390] [UNKNOWN] This one is not the closest to others
+[01:17:16.930] [UNKNOWN] Right?
+[01:17:17.789] [UNKNOWN] But this point
+[01:17:18.729] [UNKNOWN] Or this point
+[01:17:21.369] [UNKNOWN] Is a better option
+[01:17:23.050] [UNKNOWN] Right? Because this point
+[01:17:26.789] [UNKNOWN] Is
+[01:17:27.489] [UNKNOWN] Distances from this one
+[01:17:31.710] [UNKNOWN] Right? That's why you can take this point
+[01:17:34.649] [UNKNOWN] Because
+[01:17:35.890] [UNKNOWN] Among all the points that we have
+[01:17:38.170] [UNKNOWN] This point is
+[01:17:40.130] [UNKNOWN] Kind of like
+[01:17:43.369] [UNKNOWN] Center
+[01:17:44.630] [UNKNOWN] Right? It's not exactly center
+[01:17:46.430] [UNKNOWN] But the point that
+[01:17:47.729] [UNKNOWN] Close to this
+[01:17:49.670] [UNKNOWN] Right? If I have one point here
+[01:17:51.949] [UNKNOWN] For example
+[01:17:55.430] [UNKNOWN] As B
+[01:17:57.590] [UNKNOWN] Which one is the centroid here?
+[01:17:59.789] [UNKNOWN] Which one is the close?
+[01:18:02.189] [UNKNOWN] Glossroid?
+[01:18:04.109] [UNKNOWN] Again C, right? Because C is
+[01:18:06.050] [UNKNOWN] Close to this, close to this, close to this
+[01:18:08.590] [UNKNOWN] And this one
+[01:18:10.510] [UNKNOWN] Is not close to this
+[01:18:12.550] [UNKNOWN] Is not close to this
+[01:18:14.449] [UNKNOWN] Right?
+[01:18:16.930] [UNKNOWN] This point is called cluster
+[01:18:19.350] [UNKNOWN] The difference between clusteroid
+[01:18:21.569] [UNKNOWN] And centroid is that
+[01:18:23.390] [UNKNOWN] Centroid
+[01:18:24.350] [UNKNOWN] Is artificial point
+[01:18:27.050] [UNKNOWN] Why we call artificial point?
+[01:18:29.109] [UNKNOWN] Because we are taking the average of the score
+[01:18:31.649] [UNKNOWN] From something here
+[01:18:33.130] [UNKNOWN] We don't have
+[01:18:34.210] [UNKNOWN] Probably don't have that point in our
+[01:18:36.930] [UNKNOWN] Data points
+[01:18:37.770] [UNKNOWN] But the clusteroid is the point
+[01:18:40.770] [UNKNOWN] That among these four
+[01:18:42.369] [UNKNOWN] Is we select one of those
+[01:18:44.090] [UNKNOWN] Which is closest to
+[01:18:46.369] [UNKNOWN] Everyone, which is close to everyone
+[01:18:49.149] [UNKNOWN] Make sense?
+[01:18:53.750] [UNKNOWN] So that's why centroid
+[01:18:55.189] [UNKNOWN] Is artificial points
+[01:18:57.350] [UNKNOWN] Clusteroid is one of those
+[01:18:59.609] [UNKNOWN] Four points
+[01:19:01.350] [UNKNOWN] We select the one which is
+[01:19:03.449] [UNKNOWN] Close to everyone
+[01:19:04.390] [UNKNOWN] But actually
+[01:19:10.289] [UNKNOWN] On the first one, we only have
+[01:19:12.529] [UNKNOWN] Two points
+[01:19:13.369] [UNKNOWN] In this situation, which one is
+[01:19:15.829] [UNKNOWN] Close to everyone
+[01:19:17.970] [UNKNOWN] You have two points?
+[01:19:22.029] [UNKNOWN] Which one is the close?
+[01:19:24.689] [UNKNOWN] In that term, you take one of those
+[01:19:27.029] [UNKNOWN] But those are the
+[01:19:28.750] [UNKNOWN] It's still fine, right?
+[01:19:31.109] [UNKNOWN] Yeah
+[01:19:31.729] [UNKNOWN] If you have two points, just take one of those
+[01:19:34.569] [UNKNOWN] After two points, check
+[01:19:36.449] [UNKNOWN] Which one is there?
+[01:19:40.840] [UNKNOWN] Okay
+[01:19:44.310] [UNKNOWN] So I think this one
+[01:19:46.130] [UNKNOWN] Exactly shows what I mean
+[01:19:48.329] [UNKNOWN] You see?
+[01:19:50.069] [UNKNOWN] Supposedly we have this cluster
+[01:19:52.409] [UNKNOWN] There are three points
+[01:19:54.069] [UNKNOWN] In this cluster
+[01:19:59.109] [UNKNOWN] So we have these
+[01:20:00.609] [UNKNOWN] Three points
+[01:20:02.210] [UNKNOWN] The centroid is the average of this
+[01:20:04.850] [UNKNOWN] But the clusteroid
+[01:20:06.949] [UNKNOWN] Is this
+[01:20:10.989] [UNKNOWN] Centroid
+[01:20:11.670] [UNKNOWN] In artificial
+[01:20:13.449] [UNKNOWN] Points
+[01:20:14.130] [UNKNOWN] This one is one of those
+[01:20:16.890] [UNKNOWN] Actual points
+[01:20:17.930] [UNKNOWN] Make sense?
+[01:20:22.300] [UNKNOWN] So that's why I care
+[01:20:25.680] [UNKNOWN] Clusteroid
+[01:20:26.079] [UNKNOWN] Can be used when our space
+[01:20:29.619] [UNKNOWN] Is non-nuclear
+[01:20:35.670] [UNKNOWN] Okay, so centroid is the average
+[01:20:39.310] [UNKNOWN] Of all the points
+[01:20:40.289] [UNKNOWN] Clusteroid is the existing
+[01:20:42.229] [UNKNOWN] Of one of the actual points
+[01:20:44.449] [UNKNOWN] Which is closest to all other points
+[01:20:47.170] [UNKNOWN] In that cluster
+[01:20:59.109] [UNKNOWN] Possible meaning of closest
+[01:21:01.250] [UNKNOWN] Means that smallest maximum distance
+[01:21:03.430] [UNKNOWN] To other point
+[01:21:04.350] [UNKNOWN] Smallest average distance to other points
+[01:21:07.409] [UNKNOWN] Smallest solid square distance
+[01:21:09.270] [UNKNOWN] To other point
+[01:21:10.430] [UNKNOWN] So if you get
+[01:21:13.430] [UNKNOWN] For each point, if you get
+[01:21:14.949] [UNKNOWN] What is the summation of
+[01:21:17.430] [UNKNOWN] For example
+[01:21:18.850] [UNKNOWN] Consider this point
+[01:21:20.189] [UNKNOWN] This distance is square
+[01:21:22.750] [UNKNOWN] This distance is square
+[01:21:24.529] [UNKNOWN] And then for this one
+[01:21:27.550] [UNKNOWN] It's going to be
+[01:21:28.210] [UNKNOWN] This distance is square
+[01:21:29.350] [UNKNOWN] This is plus this distance
+[01:21:33.569] [UNKNOWN] And for this one
+[01:21:35.210] [UNKNOWN] It's going to be
+[01:21:36.170] [UNKNOWN] Square root of this, square root of this
+[01:21:38.069] [UNKNOWN] So plus, square root of this
+[01:21:40.050] [UNKNOWN] So this is the indicator
+[01:21:42.649] [UNKNOWN] So I should just say that
+[01:21:44.550] [UNKNOWN] For each point
+[01:21:46.850] [UNKNOWN] Find the distance between
+[01:21:49.789] [UNKNOWN] That center
+[01:21:51.810] [UNKNOWN] And all other points
+[01:21:53.430] [UNKNOWN] Which you see in the cluster
+[01:21:56.850] [UNKNOWN] And
+[01:21:57.489] [UNKNOWN] Right
+[01:21:58.310] [UNKNOWN] One try for this point
+[01:22:00.310] [UNKNOWN] The other try for this point
+[01:22:02.149] [UNKNOWN] The other try for this point
+[01:22:04.050] [UNKNOWN] To get one in this band
+[01:22:07.189] [UNKNOWN] And which one is the
+[01:22:09.270] [UNKNOWN] Smallest going to be our
+[01:22:11.510] [UNKNOWN] Plus
+[01:22:15.359] [UNKNOWN] Intuitively check which point
+[01:22:17.840] [UNKNOWN] Is closest to
+[01:22:20.319] [UNKNOWN] All the points
+[01:22:22.039] [UNKNOWN] And this point is not
+[01:22:24.159] [UNKNOWN] Okay
+[01:22:28.819] [UNKNOWN] So, intuitively
+[01:22:31.640] [UNKNOWN] Here
+[01:22:32.439] [UNKNOWN] Is that if you
+[01:22:35.159] [UNKNOWN] You want to find the representative
+[01:22:37.060] [UNKNOWN] Of that cluster
+[01:22:39.039] [UNKNOWN] If it's a numeric
+[01:22:41.260] [UNKNOWN] Take average
+[01:22:42.000] [UNKNOWN] If it's not a numeric value
+[01:22:44.420] [UNKNOWN] Go with cluster
+[01:22:47.619] [UNKNOWN] Okay
+[01:22:48.420] [UNKNOWN] A cluster also can be useful here
+[01:22:51.619] [UNKNOWN] Any of the cluster
+[01:22:52.680] [UNKNOWN] For numeric space
+[01:22:54.380] [UNKNOWN] For non-Euclidean space
+[01:22:57.640] [UNKNOWN] You can use that
+[01:22:59.119] [UNKNOWN] Right
+[01:23:00.260] [UNKNOWN] I mean that's supposed to be for
+[01:23:02.680] [UNKNOWN] The Euclidean space
+[01:23:03.979] [UNKNOWN] Rather than finding the centroid
+[01:23:06.140] [UNKNOWN] And just take this one
+[01:23:08.399] [UNKNOWN] And put them in
+[01:23:13.800] [UNKNOWN] But centroid
+[01:23:15.060] [UNKNOWN] Cannot be used for
+[01:23:17.619] [UNKNOWN] Non-Euclidean
+[01:23:19.939] [UNKNOWN] The cluster can be used for
+[01:23:22.039] [UNKNOWN] Euclidean, non-Euclidean
+[01:23:24.520] [UNKNOWN] Space
+[01:23:26.590] [UNKNOWN] But centroid
+[01:23:28.609] [UNKNOWN] Can only be used for
+[01:23:31.630] [UNKNOWN] Euclidean space
+[01:23:54.989] [UNKNOWN] Okay, any question?
+[01:24:00.060] [UNKNOWN] Let me see that what else
+[01:24:01.779] [UNKNOWN] Do we have? Okay
+[01:24:20.520] [UNKNOWN] So, we have some
+[01:24:22.800] [UNKNOWN] Concept here, we call that
+[01:24:24.340] [UNKNOWN] Intracluster distance
+[01:24:26.699] [UNKNOWN] Okay, intracluster distance
+[01:24:29.380] [UNKNOWN] Means exactly this
+[01:24:31.899] [UNKNOWN] This is called
+[01:24:32.920] [UNKNOWN] Intracluster distance
+[01:24:34.859] [UNKNOWN] Distance between
+[01:24:38.590] [UNKNOWN] Each point and the
+[01:24:40.369] [UNKNOWN] Center, within the same cluster
+[01:24:43.590] [UNKNOWN] Okay
+[01:24:48.359] [UNKNOWN] So
+[01:24:49.020] [UNKNOWN] Like it's easy, suppose I do have
+[01:24:51.180] [UNKNOWN] Two clusters
+[01:24:53.100] [UNKNOWN] And then we have two concepts
+[01:24:54.979] [UNKNOWN] One is intracluster
+[01:24:56.939] [UNKNOWN] The other one is intercluster
+[01:24:59.539] [UNKNOWN] So intracluster means that
+[01:25:01.960] [UNKNOWN] How much the points
+[01:25:03.119] [UNKNOWN] Inside of one cluster are
+[01:25:05.680] [UNKNOWN] Close to each other
+[01:25:08.539] [UNKNOWN] Intracluster means that
+[01:25:10.319] [UNKNOWN] How much the two clusters
+[01:25:12.579] [UNKNOWN] Are close to each other
+[01:25:15.890] [UNKNOWN] Which one is good for us
+[01:25:17.829] [UNKNOWN] Which one we are looking for
+[01:25:19.909] [UNKNOWN] Intracluster
+[01:25:23.810] [UNKNOWN] Or intercluster
+[01:25:26.229] [UNKNOWN] Or both
+[01:25:32.069] [UNKNOWN] Yeah, what we require is
+[01:25:34.210] [UNKNOWN] That we want to see that
+[01:25:35.529] [UNKNOWN] The cluster should be compact
+[01:25:38.449] [UNKNOWN] When the clusters are compact
+[01:25:40.229] [UNKNOWN] What does it mean?
+[01:25:43.729] [UNKNOWN] Intracluster
+[01:25:44.470] [UNKNOWN] Are a small valley
+[01:25:47.710] [UNKNOWN] On the other hand
+[01:25:49.329] [UNKNOWN] We want to see that
+[01:25:50.590] [UNKNOWN] Two groups should be completely
+[01:25:52.329] [UNKNOWN] Far from each other
+[01:25:53.810] [UNKNOWN] It should be completely far from each other
+[01:25:57.609] [UNKNOWN] In other words
+[01:25:59.010] [UNKNOWN] At the same time
+[01:26:01.130] [UNKNOWN] Intercluster should be
+[01:26:03.590] [UNKNOWN] Higher
+[01:26:04.109] [UNKNOWN] In a sense
+[01:26:07.689] [UNKNOWN] The points inside of the cluster
+[01:26:10.390] [UNKNOWN] Should be compact
+[01:26:12.390] [UNKNOWN] But this cluster and this cluster
+[01:26:14.489] [UNKNOWN] Should be far from each other
+[01:26:16.449] [UNKNOWN] It shouldn't be close
+[01:26:18.069] [UNKNOWN] Because if they are close to each other
+[01:26:20.590] [UNKNOWN] They should be near
+[01:26:22.850] [UNKNOWN] That's why we have two concepts
+[01:26:25.949] [UNKNOWN] Intracluster
+[01:26:26.630] [UNKNOWN] And intercluster
+[01:26:28.689] [UNKNOWN] Intercluster should be
+[01:26:30.550] [UNKNOWN] Higher
+[01:26:31.949] [UNKNOWN] Intracluster should be
+[01:26:34.069] [UNKNOWN] Lowest
+[01:26:41.979] [UNKNOWN] Because the best
+[01:26:45.319] [UNKNOWN] Clustering is that
+[01:26:46.319] [UNKNOWN] Suppose in this class we have some people
+[01:26:48.779] [UNKNOWN] Which are similar to each other
+[01:26:51.039] [UNKNOWN] In terms of dating tricks
+[01:26:53.260] [UNKNOWN] So if we have some groups here
+[01:26:55.539] [UNKNOWN] It should be completely
+[01:26:57.220] [UNKNOWN] Different from that group
+[01:26:59.699] [UNKNOWN] Or this group
+[01:27:00.960] [UNKNOWN] To be
+[01:27:03.380] [UNKNOWN] Separated
+[01:27:04.319] [UNKNOWN] Otherwise we can merge them together
+[01:27:07.279] [UNKNOWN] That's important
+[01:27:09.020] [UNKNOWN] Within the cluster and
+[01:27:12.239] [UNKNOWN] Outside of the cluster
+[01:27:13.260] [UNKNOWN] Or intracluster and intercluster
+[01:27:17.460] [UNKNOWN] Make sense?
+[01:27:20.020] [UNKNOWN] Is it clear or not?
+[01:27:22.520] [UNKNOWN] Okay, good
+[01:27:23.380] [UNKNOWN] Take a break
+[01:27:24.739] [UNKNOWN] Go
+[01:27:27.079] [UNKNOWN] Take a break
+[01:27:28.579] [UNKNOWN] We can get back at
+[01:27:31.180] [UNKNOWN] 20, 25
+[01:27:32.720] [UNKNOWN] Yeah, 25
+[01:28:08.770] [UNKNOWN] I don't know if I can talk about it later
+[01:28:09.829] [UNKNOWN] I don't know
+[01:28:11.010] [UNKNOWN] I don't know
+[01:28:16.130] [UNKNOWN] I don't know
+[01:28:17.109] [UNKNOWN] I don't know
+[01:28:17.350] [UNKNOWN] What's the first one?
+[01:28:31.789] [UNKNOWN] I've been studying other things
+[01:28:33.989] [UNKNOWN] I've been studying
+[01:28:35.670] [UNKNOWN] Embodied AI
+[01:28:37.289] [UNKNOWN] Which is
+[01:28:39.289] [UNKNOWN] I want to be a mechanical
+[01:28:41.449] [UNKNOWN] In training
+[01:28:42.890] [UNKNOWN] Yeah, training AI to grab that bottle
+[01:28:45.130] [UNKNOWN] To grab
+[01:28:45.850] [UNKNOWN] I don't know what you're talking about
+[01:28:47.550] [UNKNOWN] You can use Python
+[01:28:49.789] [UNKNOWN] You can write a algorithm
+[01:28:52.109] [UNKNOWN] Yeah, but
+[01:28:53.090] [UNKNOWN] It's not the bottom, it's the training
+[01:28:55.189] [UNKNOWN] You have to train it to grab that thing
+[01:28:57.170] [UNKNOWN] But you have to do the algorithm training first
+[01:28:59.670] [UNKNOWN] To really do this
+[01:29:01.350] [UNKNOWN] Yeah, maybe 99 hours of training
+[01:29:03.609] [UNKNOWN] In a virtual environment
+[01:29:05.689] [UNKNOWN] Then it will be 100% training
+[01:29:10.590] [UNKNOWN] It's like a robot
+[01:29:11.789] [UNKNOWN] Because I think
+[01:29:12.689] [UNKNOWN] Why is it so hard to get a job now?
+[01:29:15.449] [UNKNOWN] You can get clothes like that
+[01:29:16.750] [UNKNOWN] Make a stir-fry and get a cup of coffee
+[01:29:20.289] [UNKNOWN] It's just a trend
+[01:29:21.350] [UNKNOWN] Pure software
+[01:29:22.590] [UNKNOWN] I will definitely get a job
+[01:29:23.850] [UNKNOWN] I think it's a good idea to do it yourself
+[01:29:27.409] [UNKNOWN] Yeah, you can do it yourself
+[01:29:29.369] [UNKNOWN] Do it yourself and then go buy that chopper
+[01:29:31.489] [UNKNOWN] To train
+[01:29:31.989] [UNKNOWN] I've been learning a lot
+[01:29:45.289] [UNKNOWN] It's more expensive here
+[01:29:46.609] [UNKNOWN] I still want to buy here
+[01:29:48.909] [UNKNOWN] For example, 200 knives in China
+[01:29:51.550] [UNKNOWN] There are more than 390 machines here
+[01:29:56.579] [UNKNOWN] It's interesting
+[01:30:01.390] [UNKNOWN] Because I think pure software
+[01:30:03.489] [UNKNOWN] Will be replaced
+[01:30:05.270] [UNKNOWN] Yeah
+[01:30:08.569] [UNKNOWN] After three or four years
+[01:30:10.590] [UNKNOWN] Pure software will be replaced
+[01:30:11.829] [UNKNOWN] So your programmers have to turn into hardware
+[01:30:14.430] [UNKNOWN] That is to say
+[01:30:15.770] [UNKNOWN] It's harder to bring AI into real life
+[01:30:18.569] [UNKNOWN] Currently, AI has no way
+[01:30:20.130] [UNKNOWN] To interact with real life
+[01:30:22.529] [UNKNOWN] So maybe
+[01:30:23.710] [UNKNOWN] Interact with real life
+[01:30:24.449] [UNKNOWN] I think it's interesting
+[01:30:26.810] [UNKNOWN] I think it should lead to this
+[01:30:45.739] [UNKNOWN] Yeah, it's simple
+[01:30:59.409] [UNKNOWN] I haven't seen it in a while
+[01:32:53.439] [UNKNOWN] I don't know what it looks like
+[01:32:56.239] [UNKNOWN] I think it should be
+[01:32:57.600] [UNKNOWN] You need to have enough training
+[01:32:59.500] [UNKNOWN] You need to have enough training
+[01:33:02.180] [UNKNOWN] Where do you get this resource
+[01:33:08.069] [UNKNOWN] Yeah
+[01:33:12.729] [UNKNOWN] That's a backup
+[01:33:13.590] [UNKNOWN] That's a backup
+[01:33:14.010] [UNKNOWN] Because I'm not a software engineer
+[01:33:17.329] [UNKNOWN] I don't know what that is
+[01:33:18.409] [UNKNOWN] I'm a customer
+[01:33:19.869] [UNKNOWN] I don't know what that is
+[01:33:23.500] [UNKNOWN] I don't know what that is
+[01:33:25.039] [UNKNOWN] But if you want it, you need to have enough training
+[01:33:27.420] [UNKNOWN] You need to have a training
+[01:33:29.119] [UNKNOWN] You can't just look at it and say
+[01:33:32.899] [UNKNOWN] It's not that good
+[01:33:34.699] [UNKNOWN] I don't know what it is
+[01:33:40.720] [UNKNOWN] I don't know what it is
+[01:33:45.029] [UNKNOWN] I don't know what that is
+[01:33:45.590] [UNKNOWN] Well this market
+[01:33:46.529] [UNKNOWN] Some people are willing to come home
+[01:33:49.890] [UNKNOWN] In the future, I will learn English
+[01:33:57.609] [UNKNOWN] I will learn English
+[01:33:58.949] [UNKNOWN] Learning English is so important
+[01:34:00.289] [UNKNOWN] Learning English
+[01:34:03.149] [UNKNOWN] Learning English
+[01:34:04.890] [UNKNOWN] Yeah, I will learn English
+[01:34:07.270] [UNKNOWN] No matter what you do
+[01:34:08.430] [UNKNOWN] When your system is mature
+[01:34:13.789] [UNKNOWN] And your system
+[01:34:14.970] [UNKNOWN] You don't have to worry about people
+[01:34:15.989] [UNKNOWN] you only need to sell the products.
+[01:34:21.760] [UNKNOWN] How can you do that?
+[01:34:25.470] [UNKNOWN] Even if you can't do service,
+[01:34:28.949] [UNKNOWN] you can do it.
+[01:34:30.850] [UNKNOWN] But no matter what,
+[01:34:31.350] [UNKNOWN] for example, like me, Yasi,
+[01:34:32.989] [UNKNOWN] not only Yasi is much better,
+[01:34:34.630] [UNKNOWN] other people are doing the same thing,
+[01:34:35.869] [UNKNOWN] but he can sell it.
+[01:34:37.590] [UNKNOWN] Then you wonder why.
+[01:34:39.829] [UNKNOWN] Other people are doing the same thing,
+[01:34:41.649] [UNKNOWN] why can't they sell it?
+[01:34:56.449] [UNKNOWN] When you do service,
+[01:34:58.029] [UNKNOWN] it's hard for you to pull out and put on clothes,
+[01:34:59.810] [UNKNOWN] because you don't have any technical skills.
+[01:35:01.989] [UNKNOWN] You don't have anything that you can do,
+[01:35:02.850] [UNKNOWN] that others can't do.
+[01:35:03.930] [UNKNOWN] The only difference is that
+[01:35:10.829] [UNKNOWN] everything is different.
+[01:35:12.130] [UNKNOWN] It's very difficult.
+[01:35:13.630] [UNKNOWN] It's very difficult.
+[01:35:14.529] [UNKNOWN] For example,
+[01:35:15.189] [UNKNOWN] when I'm in the middle of something,
+[01:35:16.390] [UNKNOWN] I don't think I can do it.
+[01:35:18.369] [UNKNOWN] So I have to do two things.
+[01:35:20.810] [UNKNOWN] One is standard,
+[01:35:22.149] [UNKNOWN] and the other is special.
+[01:35:24.029] [UNKNOWN] You have to let me know.
+[01:35:25.229] [UNKNOWN] What about other people in the middle?
+[01:35:26.430] [UNKNOWN] I think it's better for me to put on clothes myself.
+[01:35:28.109] [UNKNOWN] He can change the clothes.
+[01:35:29.670] [UNKNOWN] Later,
+[01:35:29.970] [UNKNOWN] when he comes back,
+[01:35:30.649] [UNKNOWN] I'll take care of him.
+[01:35:34.210] [UNKNOWN] I think you can find that...
+[01:35:37.869] [UNKNOWN] Let's talk with Gao Yuzhe.
+[01:35:39.409] [UNKNOWN] Gao Yuzhe hasn't seen it yet.
+[01:35:40.289] [UNKNOWN] He's been asking me recently
+[01:35:41.210] [UNKNOWN] what ideas I can use to make my life better.
+[01:35:43.970] [UNKNOWN] He wants to do this.
+[01:35:57.289] [UNKNOWN] These two can find a heart, right?
+[01:36:00.989] [UNKNOWN] The center point,
+[01:36:01.909] [UNKNOWN] and then the center point.
+[01:36:04.310] [UNKNOWN] He drew a circle with this center point, right?
+[01:36:05.750] [UNKNOWN] It means he's a cross-tip.
+[01:36:11.850] [UNKNOWN] And this point is for these three, right?
+[01:36:17.270] [UNKNOWN] You can say that.
+[01:36:18.609] [UNKNOWN] Actually, you don't have to worry about it.
+[01:36:20.489] [UNKNOWN] Because they've already found a place.
+[01:36:23.689] [UNKNOWN] When you find it,
+[01:36:25.029] [UNKNOWN] you must use these two to find it.
+[01:36:28.289] [UNKNOWN] But I think this thing
+[01:36:30.930] [UNKNOWN] is not the center of these two points.
+[01:36:34.909] [UNKNOWN] Really?
+[01:36:36.609] [UNKNOWN] Because if you really count these two centers,
+[01:36:43.010] [UNKNOWN] then these two centers are 0.75 and 0.75.
+[01:36:46.350] [UNKNOWN] But it's a circle.
+[01:36:47.229] [UNKNOWN] So I think this circle
+[01:36:48.350] [UNKNOWN] is the heart of these three points.
+[01:36:51.470] [UNKNOWN] It's a triangle.
+[01:36:54.390] [UNKNOWN] Triangles can't make three lines.
+[01:36:56.930] [UNKNOWN] But if you have a high grade,
+[01:36:59.430] [UNKNOWN] I can't count these points.
+[01:37:00.670] [UNKNOWN] Then I can only take 50 points
+[01:37:03.430] [UNKNOWN] to calculate the center point.
+[01:37:07.050] [UNKNOWN] It's okay.
+[01:37:07.850] [UNKNOWN] Because it's actually very simple to calculate.
+[01:37:09.630] [UNKNOWN] Isn't it X, Y, Z?
+[01:37:11.909] [UNKNOWN] X, Y, Z.
+[01:37:16.670] [UNKNOWN] But it has several data samples, right?
+[01:37:20.010] [UNKNOWN] Several groups.
+[01:37:21.729] [UNKNOWN] What does it ask you to find?
+[01:37:23.529] [UNKNOWN] Find the center point.
+[01:37:25.970] [UNKNOWN] These two centers are no problem.
+[01:37:27.710] [UNKNOWN] I think it's like what you said.
+[01:37:30.649] [UNKNOWN] These three.
+[01:37:31.630] [UNKNOWN] You choose.
+[01:37:33.069] [UNKNOWN] Yes.
+[01:37:34.090] [UNKNOWN] Because this...
+[01:37:35.149] [UNKNOWN] I think it's like what you said.
+[01:37:38.310] [UNKNOWN] I forgot.
+[01:37:38.850] [UNKNOWN] Thank you.
+[01:37:40.050] [UNKNOWN] Because it should be like what you said.
+[01:37:41.649] [UNKNOWN] But at the very least...
+[01:37:43.270] [UNKNOWN] Several samples like this.
+[01:37:44.750] [UNKNOWN] And the most dense place is the median.
+[01:37:49.750] [UNKNOWN] Yes.
+[01:37:50.689] [UNKNOWN] It looks very similar.
+[01:37:52.270] [UNKNOWN] I'm not very interested.
+[01:37:53.449] [UNKNOWN] I haven't heard of it.
+[01:37:55.850] [UNKNOWN] Look at this cluster.
+[01:38:06.489] [UNKNOWN] This is the cluster.
+[01:38:09.250] [UNKNOWN] Different styles.
+[01:38:10.989] [UNKNOWN] It's like this.
+[01:38:15.819] [UNKNOWN] Last time I lost.
+[01:38:38.729] [UNKNOWN] Yes.
+[01:39:18.350] [UNKNOWN] Thank you.

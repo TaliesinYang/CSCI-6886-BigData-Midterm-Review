@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# Week 02\n# Python & PySpark\n# Fundamentals\n\nPySpark 基础操作\n\n[[Week02/notes|完整笔记]]","x":0,"y":250,"width":280,"height":200,"color":"6"},
+		{"id":"branch1","type":"text","text":"## SparkSession\n\n创建入口点：\n```\nspark = SparkSession.builder\n  .appName(\"App\")\n  .getOrCreate()\n```\n\n- 必须第一步创建\n- getOrCreate 避免重复\n\n[[Week02/notes#1) PySpark 环境与 SparkSession|详细说明]]","x":350,"y":-40,"width":300,"height":360,"color":"3"},
+		{"id":"branch2","type":"text","text":"## DataFrame 创建\n\n三种方式：\n1. List of tuples\n2. Pandas → PySpark\n3. CSV 加载\n\n关键参数：\n- header=True（必须）\n- inferSchema=True\n\n[[Week02/notes#2) DataFrame 创建方法|详细内容]]","x":350,"y":360,"width":300,"height":360,"color":"2"},
+		{"id":"branch3","type":"text","text":"## 基本操作\n\nshow()：显示数据\ncount()：行数\ncolumns：列名\nprintSchema()：类型\ndescribe()：统计\n\n注意：\n- 用 show() 不是 print()\n- describe() 返回 DataFrame\n\n[[Week02/notes#3) DataFrame 基本操作|详细内容]]","x":720,"y":-40,"width":300,"height":380,"color":"5"},
+		{"id":"branch4","type":"text","text":"## 数据过滤\n\n单条件：df.filter(df.Age > 25)\n多条件：(cond1) & (cond2)\n\n铁律：\n- 每个条件加括号\n- 用 & | ~ 不是 and or not\n\n常见错误：\n- 忘记括号\n- 用 and 代替 &\n\n[[Week02/notes#4) 数据过滤|详细内容]]","x":720,"y":380,"width":300,"height":380,"color":"4"},
+		{"id":"branch5","type":"text","text":"## 数据清洗\n\n原则：清洗先于分析\n\n常见问题：\n- 多余空格/引号\n- 类型不匹配\n- 缺失值\n\n工具：\n- trim()：去空格\n- cast()：类型转换\n\n[[Week02/notes#7) 数据清洗基础|详细内容]]","x":1090,"y":160,"width":300,"height":340,"color":"3"}
+	],
+	"edges":[
+		{"id":"c-b1","fromNode":"center","toNode":"branch1","fromSide":"right","toSide":"left"},
+		{"id":"c-b2","fromNode":"center","toNode":"branch2","fromSide":"right","toSide":"left"},
+		{"id":"b1-b3","fromNode":"branch1","toNode":"branch3","fromSide":"right","toSide":"left"},
+		{"id":"b2-b4","fromNode":"branch2","toNode":"branch4","fromSide":"right","toSide":"left"},
+		{"id":"b3-b5","fromNode":"branch3","toNode":"branch5","fromSide":"right","toSide":"left"},
+		{"id":"b4-b5","fromNode":"branch4","toNode":"branch5","fromSide":"right","toSide":"left"}
+	]
+}

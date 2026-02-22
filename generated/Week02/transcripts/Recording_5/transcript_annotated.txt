@@ -1,0 +1,239 @@
+[00:00:00.000] [UNKNOWN] So, who's CPD is miniteg.
+[00:00:05.000] [UNKNOWN] Okay.
+[00:00:07.000] [UNKNOWN] So, I will check that what's the data type.
+[00:00:11.000] [UNKNOWN] What is the D types for this data?
+[00:00:15.000] [UNKNOWN] It should be, for this one of course it should be...
+[00:00:20.000] [UNKNOWN] String, string.
+[00:00:22.000] [UNKNOWN] How about the others? Are they integer or they are string?
+[00:00:30.000] [UNKNOWN] Write the name of the frame dot p types.
+[00:00:38.000] [UNKNOWN] Form string.
+[00:00:40.000] [UNKNOWN] These are string.
+[00:00:42.000] [UNKNOWN] That works.
+[00:00:44.000] [UNKNOWN] Okay.
+[00:00:46.000] [UNKNOWN] Okay, the others are string.
+[00:00:48.000] [UNKNOWN] Okay, so let's see that
+[00:00:50.000] [UNKNOWN] the query is like this.
+[00:00:52.000] [UNKNOWN] Select the
+[00:00:54.000] [UNKNOWN] record
+[00:00:56.000] [UNKNOWN] in which the city
+[00:00:58.000] [UNKNOWN] So this is B and A And the last T is greater than 4T OK so I talking about this 2 figure
+[00:01:22.002] [UNKNOWN] So,
+[00:01:24.002] [UNKNOWN] ck
+[00:01:26.002] [UNKNOWN] equal
+[00:01:28.002] [UNKNOWN] like ck is
+[00:01:32.002] [UNKNOWN] maybe pay?
+[00:01:40.002] [UNKNOWN] and
+[00:02:10.002] [UNKNOWN] And let me know how many records like this to be done Thank you
+[00:02:55.005] [UNKNOWN] So note that cp is the string, but lat p I believe is .
+[00:03:13.005] [UNKNOWN] Let's check the d5 source.
+[00:03:25.005] [UNKNOWN] Thank you See you
+[00:04:10.007] [UNKNOWN] Yeah, John Cena's just getting a...
+[00:04:33.007] [UNKNOWN] Yeah, did you see that?
+[00:04:39.007] [UNKNOWN] Thank you.
+[00:05:00.000] [UNKNOWN] This is to Er weave aof.
+[00:05:14.879] [UNKNOWN] This will happen.
+[00:05:26.319] [UNKNOWN] Thank you.
+[00:05:56.319] [UNKNOWN] Here are the cards that we have here.
+[00:05:59.319] [UNKNOWN] So, this is why we have some extra cards.
+[00:06:03.319] [UNKNOWN] So what you can do, you can get back to the suggestion card.
+[00:06:09.319] [UNKNOWN] The one that you have probably just remove the extra cards quotes And then you know Because I believe you see that they have extra quotes
+[00:06:25.002] [UNKNOWN] Then you can do extra quotes.
+[00:06:29.002] [UNKNOWN] And then, load in blank.
+[00:06:39.002] [UNKNOWN] I need to remove this.
+[00:06:46.002] [UNKNOWN] I need to remove this.
+[00:06:54.002] [UNKNOWN] I need to remove this.
+[00:06:59.002] [UNKNOWN] Okay, now I'm going to replace here.
+[00:07:06.002] [UNKNOWN] So, let's see.
+[00:07:11.002] [UNKNOWN] Yeah, let's see if I can.
+[00:07:17.002] [UNKNOWN] Okay, I'm still going to be on a string, makes sense.
+[00:07:22.002] [UNKNOWN] And this is the name of columns So here our x plus space So let see this one is x plus space this one is x plus space
+[00:07:50.005] [UNKNOWN] So we're going to fix those in case,
+[00:07:54.005] [UNKNOWN] we'll slide those.
+[00:08:06.005] [UNKNOWN] And for that, we can save
+[00:08:10.005] [UNKNOWN] all the game here.
+[00:08:14.005] [UNKNOWN] it is
+[00:08:18.005] [UNKNOWN] from year 26 years old Thank you I got this C to C because I added some information Any of those C to C to C
+[00:08:55.187] [UNKNOWN] Okay.
+[00:08:56.847] [UNKNOWN] We don't do a lot of them.
+[00:09:10.007] [UNKNOWN] Thank you.
+[00:09:40.007] [UNKNOWN] so
+[00:10:00.000] [UNKNOWN] Thank you.
+[00:10:30.000] [UNKNOWN] Thank you.
+[00:11:00.000] [UNKNOWN] Okay just look at here Thank you
+[00:11:39.997] [UNKNOWN] So, look at this state log. I did some cleaning on the native, but I see that, for example,
+[00:11:54.997] [UNKNOWN] CPS takes strong quotations. Right? So, first of all, let's see that one is b-type. When
+[00:12:03.997] [UNKNOWN] when I check the d-type, all of them are straight.
+[00:12:07.997] [UNKNOWN] But I want to compare these guys
+[00:12:11.997] [UNKNOWN] right, to
+[00:12:15.997] [UNKNOWN] float. Okay, so
+[00:12:19.997] [UNKNOWN] this float, this one,
+[00:12:23.997] [UNKNOWN] lag e lag n lag s lag m lag s m y s So this one long D long S and EW we don really know for C to know and for the state
+[00:12:45.994] [UNKNOWN] Okay, so, what I'm going to do, I just want to prevent this to float, to make it easier, like the kind of way to make.
+[00:13:00.994] [UNKNOWN] So, and I say that for all the elements in this list, okay, this is the list, you can call them columns or whatever, and then you can say that it's column, means that each of this column, take that column to order, and then to make that one to close.
+[00:13:24.274] [UNKNOWN] OK, to make that one work.
+[00:13:27.274] [UNKNOWN] When I run that one, then I run this one.
+[00:13:31.274] [UNKNOWN] In the ocean guide, they're blue.
+[00:13:35.274] [UNKNOWN] Which was already the same, now they are blue.
+[00:13:39.274] [UNKNOWN] OK and then I can easily do that query here So see here underline VF
+[00:13:52.991] [UNKNOWN] I want to see that, like, which one?
+[00:13:59.991] [UNKNOWN] So, it's going to show me the ones for which that...
+[00:14:25.991] [UNKNOWN] Okay, let's assign that work as a new DF, like C-T-SOP, okay, and then we get 5-O-T.
+[00:14:49.991] [UNKNOWN] Okay, all those things have cooled down their feet.
+[00:14:53.991] [UNKNOWN] If you want to see their legs, just on here.
+[00:15:00.000] [UNKNOWN] So we have 54.
+[00:15:07.000] [UNKNOWN] And I just want to see you for example, 5 of those.
+[00:15:14.000] [UNKNOWN] This is the first request, but for the other one, like CDK,
+[00:15:20.000] [UNKNOWN] This is the first request, but for the other one, like a mini-peg, you see we have extra information.
+[00:15:31.000] [UNKNOWN] So, when I get it right to the JSON or mini-peg, I can get one of those here.
+[00:15:40.000] [UNKNOWN] I can do, okay, stay there, stay there, and, see this here,
+[00:16:05.000] [UNKNOWN] Thank you So we get dots We have c C
+[00:16:24.002] [UNKNOWN] Now c-peam.
+[00:16:27.002] [UNKNOWN] This is quog.
+[00:16:35.002] [UNKNOWN] Okay.
+[00:16:36.002] [UNKNOWN] So this is the quotation that I require for the screen, and the value that I have there is like this.
+[00:16:48.002] [UNKNOWN] So it's all it's all I'm saying. Okay? It doesn't show any space.
+[00:16:56.002] [UNKNOWN] Okay.
+[00:17:03.002] [UNKNOWN] So we don't have any greater.
+[00:17:06.002] [UNKNOWN] Let's change it.
+[00:17:09.002] [UNKNOWN] And then...
+[00:17:11.002] [UNKNOWN] Okay.
+[00:17:16.002] [UNKNOWN] Okay.
+[00:17:19.002] [UNKNOWN] Oh, it's greater.
+[00:17:20.002] [UNKNOWN] 49.
+[00:17:22.002] [UNKNOWN] It's 49?
+[00:17:23.002] [UNKNOWN] Greater.
+[00:17:24.002] [UNKNOWN] You write it less than
+[00:17:55.005] [UNKNOWN] to state. Okay. So otherwise I need to go over the data and see how I can clean that.
+[00:18:02.005] [UNKNOWN] So, change to state and see that we can load and the value for state is NB. Okay. NB.
+[00:18:15.005] [UNKNOWN] okay
+[00:18:38.205] [UNKNOWN] okay Thank you Maybe but copy paste I going to go Maybe you can try and identify the DF you can ignore the space
+[00:18:56.007] [UNKNOWN] When you define the DF, you can ignore the space.
+[00:19:02.007] [UNKNOWN] I mean, when you, the Python code.
+[00:19:05.007] [UNKNOWN] When you define the DF cities, you can ignore the space.
+[00:19:09.007] [UNKNOWN] Can you find the data place? What to do?
+[00:19:13.007] [UNKNOWN] In all the space and writing the quotas.
+[00:19:17.007] [UNKNOWN] Can you do the spaces? You can try it, yeah.
+[00:19:21.007] [UNKNOWN] Because I tried it, it's successful.
+[00:19:25.007] [UNKNOWN] I mean, not only in the data, in the code, in Python.
+[00:19:29.007] [UNKNOWN] In Python code, you will do the spaces? No, you can write
+[00:19:33.007] [UNKNOWN] in the Python, in...
+[00:19:37.007] [UNKNOWN] Can I?
+[00:20:00.000] [UNKNOWN] Thank you.
+[00:20:30.000] [UNKNOWN] like we are doing social combat training.
+[00:20:34.000] [UNKNOWN] So for some three.
+[00:20:38.000] [UNKNOWN] Majorly, it's a good point here to understand only
+[00:20:42.000] [UNKNOWN] our training is not clean. That's why the first step
+[00:20:46.000] [UNKNOWN] of before applying this condition,
+[00:20:50.000] [UNKNOWN] we need to clean our data.
+[00:20:54.000] [UNKNOWN] This one says that, okay,
+[00:20:58.000] [UNKNOWN] If you see something like this, I believe, and you have the white, ignore meeting, white space.
+[00:21:09.599] [UNKNOWN] If you add this one it a kind of a temporary situation But always we have a cleaning set to get the data make it clean at first and then apply the solution
+[00:21:24.257] [UNKNOWN] Okay?
+[00:21:25.317] [UNKNOWN] So, I think if we apply just more to the solution,
+[00:21:30.657] [UNKNOWN] also it should work.
+[00:21:36.337] [UNKNOWN] But, yeah, okay.
+[00:21:39.997] [UNKNOWN] Let's see.
+[00:21:46.997] [UNKNOWN] Okay, so...
+[00:21:50.997] [UNKNOWN] Why in here?
+[00:21:52.997] [UNKNOWN] It doesn't have any mark value.
+[00:21:54.997] [UNKNOWN] Okay?
+[00:21:55.997] [UNKNOWN] Yeah.
+[00:21:56.997] [UNKNOWN] So let's focus rather than...
+[00:21:59.997] [UNKNOWN] Stake.
+[00:22:01.997] [UNKNOWN] Let's take another...
+[00:22:04.997] [UNKNOWN] The Lord is very strange.
+[00:22:06.997] [UNKNOWN] Okay.
+[00:22:08.997] [UNKNOWN] So, they have a brain that we have.
+[00:22:12.997] [UNKNOWN] Yeah.
+[00:22:14.997] [UNKNOWN] Yeah.
+[00:22:16.997] [UNKNOWN] You can't get to 40 on this cause.
+[00:22:20.997] [UNKNOWN] I believe we have developed a month into there Oh okay We not having issues So like 40 and the last page this one
+[00:22:48.514] [UNKNOWN] Not equals.
+[00:22:54.994] [UNKNOWN] Okay, I'm adding more more things.
+[00:22:56.994] [UNKNOWN] Or not equal.
+[00:22:58.994] [UNKNOWN] Oh, I'm still using it.
+[00:23:02.994] [UNKNOWN] Because we're still using it.
+[00:23:04.994] [UNKNOWN] Okay, that's this one you know, for you.
+[00:23:07.994] [UNKNOWN] Let's see that.
+[00:23:08.994] [UNKNOWN] He's using it.
+[00:23:10.994] [UNKNOWN] This one must be used for us.
+[00:23:12.994] [UNKNOWN] Okay, we have a couple of items.
+[00:23:16.994] [UNKNOWN] So, at the end, I want to see that which one.
+[00:23:21.994] [UNKNOWN] So, we're not down.
+[00:23:28.994] [UNKNOWN] That's what you're back here.
+[00:23:31.994] [UNKNOWN] That's not the only one.
+[00:23:33.994] [UNKNOWN] That's S.
+[00:23:36.994] [UNKNOWN] Not E cos.
+[00:23:38.994] [UNKNOWN] Okay Just for sample Okay Okay So increase that one right So we can say that greater than 44 not equal to 15
+[00:23:49.991] [UNKNOWN] Just a little sample, right?
+[00:23:52.991] [UNKNOWN] Maybe it doesn't have any logical meaning, but I just want to show that sometimes we can
+[00:23:59.991] [UNKNOWN] use a 4 operation here.
+[00:24:02.991] [UNKNOWN] Okay.
+[00:24:03.991] [UNKNOWN] Okay, everyone loaded the data.
+[00:24:10.991] [UNKNOWN] Okay, I'll give you a video on this.
+[00:24:13.991] [UNKNOWN] I now go to...
+[00:24:19.991] [UNKNOWN] Convert to data frame.
+[00:24:22.991] [UNKNOWN] So this is good.
+[00:24:24.991] [UNKNOWN] You check the data and that's the screen.
+[00:24:28.991] [UNKNOWN] You can select which column you want to convert to...
+[00:24:33.991] [UNKNOWN] ...
+[00:24:34.991] [UNKNOWN] ...
+[00:24:36.991] [UNKNOWN] ...
+[00:24:39.991] [UNKNOWN] ...
+[00:24:41.991] [UNKNOWN] ...
+[00:24:47.991] [UNKNOWN] ...
+[00:24:49.991] [UNKNOWN] ...
+[00:24:51.991] [UNKNOWN] ...
+[00:24:53.991] [UNKNOWN] .
+[00:25:00.000] [UNKNOWN] Okay, so there's another thing that's maybe this one is the last one.
+[00:25:16.000] [UNKNOWN] So again, like, suppose that we have this takeoff frame.
+[00:25:21.000] [UNKNOWN] Let's go to the data, here we have show.
+[00:25:28.000] [UNKNOWN] This one is the original data frame that I have.
+[00:25:33.000] [UNKNOWN] And I want to change the name of column.
+[00:25:36.000] [UNKNOWN] Like occupation, I want to change the job.
+[00:25:39.000] [UNKNOWN] I want to change the salary to income.
+[00:25:42.000] [UNKNOWN] Sometimes it's like this.
+[00:25:44.000] [UNKNOWN] You loaded your data frame, you loaded your data,
+[00:25:48.000] [UNKNOWN] the column frame is not something meaningful.
+[00:25:52.000] [UNKNOWN] And you want to change that one,
+[00:25:54.000] [UNKNOWN] depending on your contents.
+[00:25:56.000] [UNKNOWN] So what we can do we can say that we need column so we call data frame dot column rename with capital and then we provide here the current column name and the new name for that
+[00:26:22.002] [UNKNOWN] Okay? And you can do that for example to add. Now I'm going to show, this is a key patient,
+[00:26:28.002] [UNKNOWN] I'm going to change the location, change the job, and salary change the work-up.
+[00:26:58.002] [UNKNOWN] Or you can use this one. Rather than this two, this one is also the same.
+[00:27:05.002] [UNKNOWN] So, rather than this two, we can provide them inside of the picture.
+[00:27:15.002] [UNKNOWN] So you don't have occupations and we change the job, salary, income.
+[00:27:20.002] [UNKNOWN] The difference here is that, here is the column, and here is the column itself.
+[00:27:25.002] [UNKNOWN] Right It means that you can be capable So both of them are the same Okay We have everything
+[00:27:39.005] [UNKNOWN] Okay.
+[00:27:42.005] [UNKNOWN] So, we have everything.
+[00:27:47.005] [UNKNOWN] Okay, so, we covered everything.
+[00:27:58.005] [UNKNOWN] Okay, so, it's all within the same extension we can continue with this one, but as the assignment,
+[00:28:09.005] [UNKNOWN] you need some activity in the class, but as the assignment for next time, you can load the data and new data.
+[00:28:19.005] [UNKNOWN] that's why if you want that you are you can google and find one maker csp5
+[00:28:25.645] [UNKNOWN] load that one and apply all the request that you do like
+[00:28:31.085] [UNKNOWN] i think you can follow probably this
+[00:28:35.565] [UNKNOWN] uh you can follow we have activities right apply all of them but you know the type of queries can be different Do some queries on that one You can define your queries Okay So it means that show the first five rows
+[00:28:55.007] [UNKNOWN] of the new data. Okay? Paint the column names. Describe the data set. And define some new
+[00:29:06.007] [UNKNOWN] define some new queries. Okay, these are just for a given problem, but for your data set,
+[00:29:15.007] [UNKNOWN] define three, four queries, okay, for filtering, which is single condition or combined condition.
+[00:29:28.007] [UNKNOWN] Okay? Clear? So, a request is like this. Upload a new data frame and follow the systems. But these three steps are done, you can define depends on your data sets.
+[00:29:46.007] [UNKNOWN] Okay? I don't know which shape of it, given I used to upload.
+[00:29:50.007] [UNKNOWN] So, we find some requests there.
+[00:29:54.007] [UNKNOWN] And like this one, probably two of those are single condition, and the last one is
+[00:30:00.000] [UNKNOWN] can be combined in time.
+[00:30:03.599] [UNKNOWN] OK.
+[00:30:09.740] [UNKNOWN] Yeah, and load your code.
+[00:30:11.759] [UNKNOWN] Maybe we can change that at the start of the class.
+[00:30:21.140] [UNKNOWN] OK, any questions?
+[00:30:30.000] [UNKNOWN] Thank you.
+[00:31:00.000] [UNKNOWN] Thank you Carrie Fortune Just a mer intend to record myself
+[00:31:15.229] [UNKNOWN] Mmm...
+[00:31:24.469] [UNKNOWN] You WHO Are notov Shoot okay if you just got Ga S apples하면
+[00:31:28.869] [UNKNOWN] Rosé Pete N direction
+[00:31:33.989] [UNKNOWN] Yes?
+[00:31:34.989] [UNKNOWN] zwei
+[00:31:40.449] [UNKNOWN] After a few days in this press
+[00:31:59.109] [UNKNOWN] After a few minutes I will check
+[00:32:03.989] [UNKNOWN] Okay, so, this is a week, right?
+[00:32:12.169] [UNKNOWN] Okay, let me take that 10 minutes.

@@ -1,0 +1,919 @@
+That's why we say that we have the issue of the biases.
+So, if I have underpinning, it means that both trade and twist error is high value.
+In other words, let me say, like, our model is a simple model, a very simple model.
+We call that one, our model has bias.
+It's a biased model, right?
+It's a kind of, there's a kind of, like, bias here.
+The model cannot detect very well.
+Okay, it's biased to something.
+Okay, so here, we say bias is high.
+So, simply, I mean, higher bias means that your model is super simple.
+I mean, higher variance means that your model is super complex.
+Okay, so then what is the solution?
+This is deep.
+I'm going to train everything.
+I'm going to learn every, let's say, here.
+Actually, inside of the data, those are nice.
+I don't need.
+If I go based on the shallow decision tree, the model is very simple.
+So, in the end, it's ensembling.
+What is ensembling?
+Ensembling means rather than having one model, we have different models.
+Okay, something like this.
+Suppose there's a group, and we've got 20.
+There's only one question here.
+Which try to lead a decision, and we know that that's a complicated method.
+Thinking too much, try to find problems, right?
+Always wants to be the person who wants to give the final, let's say, decision.
+Okay, what's going to be the issue here?
+It's going to be the issue of no democracy, right?
+So, what's going to happen?
+So, that person is sometimes thinking complicated.
+So, every problem, we don't leave that one.
+Rather than that, what we can do, we can ask everyone, what's your idea about this?
+So, what do you think about?
+Do you prefer this?
+Yes.
+How about you?
+Yes.
+You?
+No.
+The other one?
+Yes.
+Yes.
+No.
+Okay?
+So, what we can do, we can take all this and make it measurable.
+So, rather than one complicated model, we have ten shallow models, okay?
+These shallow models look at the problem from their angle, okay?
+I'm looking at this problem from this angle, but not really, okay?
+I'm looking at this problem from this angle, right?
+So, at the end, we take the vote of all the people, and the majority vote for this.
+Okay?
+Okay.
+So, which one is better?
+So, it's kind of like the majority vote.
+And it's called ensembling.
+So, ensembling means that rather than having very complicated and deep decision trees,
+we take some moderate, let's say shallow, let's say moderate-sized decision trees,
+maybe shallow to moderate, okay, most is possible.
+It's not complicated.
+So, let's say some deep decision trees.
+And then, we try to ask everyone, what's your vote, what's your prediction for this,
+what's your prediction, and then I can take the majority, or take the average.
+So, this is called the ensembling.
+So, that's the general idea.
+That's the general idea, why we learn the decision.
+I'm going to discuss there about the different ensembling methods.
+And how making ensembling models prevents the issue of variance and flex, okay?
+Because we don't want to have variance or flex, right?
+We don't want to have very complicated one.
+On the other hand, we don't want to have very simple one.
+Okay.
+So, what are ensembled models, ensembling?
+So, in ensembling, there are, in general, two big categories.
+One is called bagging, the other one is called boosting.
+What are the similarities?
+Similarities, both of them is based on the aggregation of the model, okay?
+Based on the aggregation of some simple models, okay?
+But their architecture is going on the field.
+So, for each category, we have.
+Some famous machine learning algorithms.
+For example, you may have heard about the random forest, okay?
+Example of this is random forest, okay?
+So, random forest.
+Example of good boosting are other boost, other boost is one of those.
+XT boost, okay?
+And we have cat boost, different type of boosting algorithms.
+Or gradient boosting, PBM, let's see, gradient boosting, which is called gradient boosting
+models, like PBM, okay?
+I want to go detail of each of this, right?
+I'm going to explain what is bagging.
+What is booster.
+If you understand this too, understanding either of these is going to be useful.
+So, in high level, what is the idea behind the attack?
+Well that's why example is random forests.
+So, let's take one example from here, one example from here, and explain that.
+Okay.
+So, what is the random forest?
+So, as I mentioned random forest is something like this.
+So.
+So, suppose that you have some samples in your data, okay? This is sample 1, sample 2, sample 3, and sample n, okay? And each sample has n features, n, so your data set is n by n, okay?
+So, what I'm going to do, I want to create, let's say, x number of decision sets. So, what I'm going to do, I'm creating the first decision model, let's call that one as n1, but for creation of this model, I don't use all the data sets.
+Because if I use all the data sets, I need to have...
+I'm going to use the model.
+Randomly take, so I do random sampling. Randomly take, if I have, for example, n samples here, I randomly take n1 sample here, okay?
+And then create my decision sequence. Because the number of samples is lower, I don't need to have very complicated models.
+Then, what I can do...
+I can take the second model. So, again, I do random sampling. I take some other features, okay? Let's say, out of 1,000 records, each time I take only 100.
+And that's just a random sample, right?
+The sampling can be replaced.
+The one that you have already taken.
+Because maybe it has overlap data.
+Okay?
+So...
+And then, this one is n2.
+I create model n2.
+And so on and so forth.
+Okay?
+I create the last model.
+Let's say, nh.
+Okay?
+And I call that one as model h.
+These models are not very deep.
+They are kind of like shallow ones.
+Shallow models.
+Okay?
+So...
+Now, rather than one model, I create 10 simple models.
+I want to create a...
+Suppose that this is a kind of like classification model.
+So...
+I want to know that this sample is its class is 1 or its class is 0.
+Okay?
+What I need to do...
+I need to pass that data to either of these models.
+Okay?
+And this one tells...
+Okay.
+To me, the prediction of that sample is going to be 1.
+This one tells...
+It's going to be 1.
+This one tells...
+Let's say, call that one as entry.
+Right?
+This one is 0.
+The other one is cell nh.
+Right?
+That was 1.
+And then, we do...
+Majority...
+Voting.
+Okay?
+What we did majority voting here.
+1, 1, 0, 1.
+For example.
+The 3.1 is...
+That's it.
+If your problem is a regression problem, what is the solution?
+Rather than...
+Taking note.
+Taking average.
+For example, first model tells that...
+The prediction is 25.2.
+This one tells it's 20.
+10. Whatever.
+That's the problem.
+That's the...
+This is called random thoughts.
+Sometimes...
+Rather than random sampling...
+I mean, in addition to random sampling...
+The columns is also...
+Is selected randomly.
+For example.
+You have...
+1000 records.
+And each record has...
+100 features.
+Okay?
+So, you select some sample records.
+N1.
+And some of the columns.
+Not all of the columns.
+Why we do that for just some of the columns?
+Because less columns means that...
+Your model is going to be...
+Simple. Right?
+Not complicated.
+You can have a...
+Let's say...
+Rational.
+Like a moderate...
+Sort of like...
+Okay?
+Not very complicated.
+We can have random sampling.
+And we can have feature sampling.
+Okay?
+So it can be feature sampling.
+Feature sampling.
+So...
+Artist plus...
+It is the decision tree.
+It is the random artist.
+So...
+Now let's get back to the...
+Our discussion.
+Is each of these models are...
+Complicated model?
+So then...
+We don't have the issue of...
+Underfitting.
+Do we have the issue of the...
+Sorry.
+It is not the issue of...
+Overfitting.
+Do we have the issue of underfitting here?
+It is simple.
+Simple model.
+Each model itself is simple.
+It is underfitting.
+But we aggregate them together.
+All together we are strong.
+Right?
+So that's why...
+The model may not have any issue of the...
+Underfitting.
+And because it is...
+Simple model.
+It is not very complex.
+It is not very overfitting.
+Make sense?
+Yes?
+So each of these models.
+Not necessarily.
+But we don't want to make very complex.
+So the depth of each of these...
+It is impossible.
+If you want to write in your...
+Python.
+For the first model.
+I want to have the depth.
+For example 10.
+For the second one.
+Let's suppose that...
+All of them have the same depth.
+And same number of columns.
+But it could be different samples.
+And different columns.
+No.
+No.
+We are just taking the average.
+For classification.
+We do the...
+We do the...
+No weighting.
+It might be different versions.
+But in the standard version.
+We don't have any weighting.
+For random values.
+Any question?
+So it is called the bagging.
+So the question.
+Are these models parallel or...
+They are sequential.
+They are parallel.
+They are not dependant of each other.
+The result of...
+A.
+Not dependant of both of them.
+So they are.
+Dependant of each other.
+So that's why it says parallel.
+Models are parallel.
+The important thing is that.
+Each model.
+For each model we have random sampling.
+And we can have...
+Random...
+That's it.
+That's it called bagging.
+So here.
+We don't have variance.
+High variance.
+And also biases also.
+No.
+It's not very simple.
+On the other hand.
+It is not very complicated.
+One of the important one is.
+Is decision.
+What are the hyper parameters here?
+We can consider.
+How we can make the model complex.
+Or.
+What is important here?
+Number of...
+Feature.
+Number of features is important.
+Number of features is important.
+Number of samples is.
+In each model is important.
+And also.
+What else?
+If I ask five people.
+And take the majority voting is better.
+Or ask more people.
+More people.
+More people.
+The number of.
+Those learner models.
+Is also important.
+So what we can consider.
+Beside that one.
+What else?
+Steps of each model.
+Right?
+So what is important here?
+How many learners do I have?
+How many models do I have?
+How much is deep each of those models?
+How many samples is used for training each model?
+How many samples is used for training each model?
+And how many columns?
+And how many columns?
+So these four hyper parameters.
+We have all random.
+And yeah.
+And the characteristic is that.
+They are independent of each other.
+So same thing here.
+So decision trees.
+Running in symbols.
+Okay.
+This is exactly.
+What I discuss on the web.
+Right?
+So we have some instances.
+We take some of those.
+Create three one.
+Three two.
+And three n.
+And then this one tells.
+Okay.
+My prediction is class A.
+And then this one.
+Okay.
+Sometimes we call bagging.
+As bootstrap aggregation as well.
+Okay.
+And.
+What we know is that.
+We have some.
+Multiple trees.
+And they are independent of each other.
+And they are parallel.
+Right?
+So our training is parallel training.
+Bootstrapping means that.
+We have one data set.
+It creates some samples.
+Samples of that one.
+Randomly.
+Okay.
+We sample data points randomly.
+And it is read replacement.
+Also the features can be selected.
+Right?
+Aggregation means.
+Just aggregation.
+It depends on the task.
+It's aggregation.
+It's an average.
+It's a classification.
+So.
+I want to say that.
+We can.
+We can sample.
+Just any sample.
+Right?
+Random sampling.
+Or we can do feature banding.
+Right?
+I want to discuss about that one.
+Okay.
+There might be question.
+How many features should I set?
+Okay.
+Like if I have.
+For example.
+I have a parameter.
+There is a rule of thumb.
+It says that.
+Take square root of b.
+If you have 1000.
+Just take 10.
+And all features.
+For each model.
+Okay.
+And the results of random bias are.
+Like this one.
+The other method is called boosting.
+I want to.
+But before that.
+Any question on the.
+Random bias?
+Okay.
+So.
+If I want to.
+Mention decision.
+In reality.
+Decision tree is solved.
+We don't use that one.
+Right?
+We don't use just one decision.
+What we use in practice.
+Is the aggregated one.
+Okay.
+But we know that.
+Any unrestricted.
+Decision tree.
+Is our feature is.
+Okay.
+So it's like.
+Decision tree.
+Kind of like.
+Okay.
+So.
+Other method of.
+As you see on the whiteboard.
+Is other method of aggregation.
+Or assembly.
+Is called boosting.
+Okay.
+So.
+So the difference here is that.
+Like we have a data set.
+Original data set.
+We create a model.
+This model is called stone.
+It is very.
+Big model.
+Very big model.
+Just one name.
+One.
+Let's say.
+I know that one is just one.
+Okay.
+So.
+And then.
+What we do.
+After creation of this model.
+Test all of this model on this.
+Let's say that we have 100 records.
+And then.
+I create one.
+One simple model.
+But the difference of this one.
+And that one.
+Here simplicity means that.
+It's just.
+Height of one.
+It cannot be height two or three.
+But there we have that.
+It can be anything.
+We don't want to make it.
+But here.
+It is the must to be just one.
+Okay.
+So.
+After creation of one decision tree.
+We pass all these data items.
+To this model.
+And see that.
+What will be prediction of this.
+What will be prediction of this.
+On those.
+Data items.
+Some of those.
+Is going to be predicted.
+Properly.
+But most likely we gonna have.
+Issue with some others.
+It will be.
+Wrongly classified by the model.
+Why?
+Why we expect such a thing?
+Because it's weak model.
+Just one layer.
+So.
+What we do.
+Okay.
+If we have.
+100 data here.
+Because we randomly select some of those.
+To train this model.
+Let's say.
+Each time we select only ten of those.
+The chance of each of these.
+Eight data items.
+To be selected is one.
+Out of 100.
+One percent.
+At first.
+What we do here.
+At first all the data items.
+To be selected.
+For training by G1.
+Model G1.
+Is one.
+Out of 100.
+And then.
+We create a model based on.
+Only ten of those.
+The randomly selected.
+And after that one.
+We train the model.
+On all these 100 data.
+And check that.
+Which one is correctly labeled.
+Correctly predicted.
+Which one wrongly.
+Predicted.
+So and what we do.
+We try to increase.
+The chance of.
+Those samples.
+Which wrongly classified.
+We want to increase the chance of this.
+Already that was one.
+Out of.
+100.
+Now I see that there are four cases.
+Which is wrongly classified.
+I try to increase the chance of this guy.
+And increase the chance of.
+The correct ones.
+What I mean is that.
+For the next step.
+For the next step.
+I create my model.
+For the next step.
+From the mistakes of the previous models.
+Okay.
+For the data items that G1.
+Classified them wrongly.
+I only choose those.
+And train my model.
+Okay.
+And then again.
+I test that one.
+Out of all of these.
+Again what's going to happen.
+Some of those are.
+Wrongly.
+Predicted.
+Some of those correctly.
+Predicted.
+I try to increase the chance of those.
+And keep it.
+Okay.
+What I mean is something like this.
+In here.
+Suppose that this is your original data.
+Okay.
+And.
+This is G1.
+You have 100 samples here.
+Okay.
+4.
+Okay.
+5.
+6.
+100.
+Each of these samples.
+Should be.
+Should have the.
+One chance.
+Right.
+For example this one is.
+Wrong percent.
+Let's say the probability.
+So for this one.
+The probability is.
+0.01.
+And.
+0.01.
+All of them is one person.
+That person.
+The chance of selection.
+Okay.
+I select 10 of those.
+Because it's an equal.
+Chance.
+Maybe sample 1.
+Sample 5.
+Sample 10.
+Okay.
+They are uniformly selected.
+I create a decision tree.
+A big decision tree.
+With only.
+One leaf.
+Okay.
+I call this one as machine 1.
+Or let's say as.
+You call here.
+You.
+Okay.
+Machine 1.
+And then what I do.
+I take this model.
+And.
+Back here.
+You see that this one is correctly.
+Classified.
+This one is correctly classified.
+This one is correctly.
+But this one.
+Is not correctly classified.
+This is correctly classified.
+What I do.
+I want to create my.
+Second model.
+So again.
+Second model is going to be.
+A big decision tree.
+So.
+But.
+For this.
+What I do.
+I increase the chance of this two.
+Increase the chance of this two.
+Why I increase the chance of this two.
+Because I want to give.
+This opportunity.
+For these three items.
+To be selected by.
+M2.
+In other words.
+I want to create M2.
+Based on the mistakes of.
+M1.
+Okay.
+So I increase.
+Decrease.
+Decrease a little bit.
+And I increase the chance of this.
+Okay.
+Increase the chance of this.
+Maybe this one.
+Increase.
+And this one.
+So for example.
+If already that was 0.01.
+Now I increase that one to.
+0.15.
+Or 0.
+Yeah.
+And others.
+Are going to decrease that one.
+To 0.001.
+You know what I mean.
+So.
+Then what's going to happen.
+When I'm doing random sampling.
+In other words.
+The random sampling is majorly.
+Based on this.
+That's why my model.
+2.
+Is created.
+Based on this case.
+Of M1.
+When I did M1.
+I apply.
+When I create M1.
+I apply M1 on all the samples.
+And see that.
+Which one is.
+Which one is.
+Classified correctly.
+Which one not.
+And then I take.
+Those mistake one.
+And send that one.
+To create the.
+How I do that one.
+Just again.
+I take chance.
+And decrease the others.
+And then.
+What I'm doing.
+I'm doing random sampling.
+Okay.
+So at first.
+All of them has.
+1%.
+Then some of them has.
+5%.
+Maybe for example.
+I have 2.
+Portion.
+And that's.
+Based on mistakes.
+Of the previous one.
+The one that I cannot.
+Depict well.
+I pass it to you.
+Okay.
+So.
+Suppose that after some steps.
+Like 100 steps.
+After 10 steps.
+After 10 steps.
+Okay.
+10 steps.
+I stop.
+I want to take the output of this.
+Take the output of this.
+Output of this.
+And just then.
+Do the majority voting.
+Do the average.
+Okay.
+So at the end.
+I'm taking the output of each of this.
+For.
+I mean for each model.
+Let's say I want to do prediction.
+I pass that big item to this.
+And return for example the number.
+This one return a number.
+And.
+Take the average.
+And say okay.
+For this sample.
+This property.
+The predicted.
+Average of this.
+Okay.
+So that's why you see that at the end.
+There is a kind of like.
+Average summation.
+That should be divided by the.
+.
+Okay.
+So what is the difference.
+.
+What is the similarity.
+Similarity is.
+Is.
+Is this.
+Majority voting.
+Or average.
+What is the difference.
+Are they in parallel.
+No.
+They are sequential.
+Are they independent of each other.
+No.
+No.
+This one is.
+So they are.
+Dependent of.
+Okay.
+So this is a general idea.
+Behind the.
+It doesn't matter.
+.
+They are just.
+Different in their.
+In general.
+So you see here.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+And then we can take the array of each model, okay, and multiply that with y, and this is
+just sine is, because it's a classification problem, that's why we are doing sine, to
+say positive or negative. When it's a regression problem, we don't use this, because sine means
+that take a number and return positive or negative. If it's greater than zero, it's
+positive, other than negative, to make it classical, or out of the classical. It's a
+regression, we don't use this. Okay, and this one is just a summary of what we did. All
+those steps I explained here, step one.
+We take a classifier to train the data, and then we calculate error. Based on error, we
+calculate alpha and update the rates, and then we keep doing it. We keep doing these
+steps, and then we take that. Okay, so the conclusion for all of this is that it's iterating
+and we train the deep learners. The decision stops is that the decision is based on the
+error. It's only one level, okay, and the trees with high accuracy are given more rates.
+In the final output, okay, we just, we have, because of this, the one which is going to
+have more accuracy, for those, this alpha t, is going to be bigger, because the error,
+the error is small, so it's going to be bigger.
+Okay.
+Okay.
+So this, the rate is going to be higher. So, and, okay, and it tells that Adaboos is
+the equivalent additive training with exponential loss in another model, another naming for
+this, and here is the recurrence model.
+That's everything for Adaboos, and this one is for random loss.
+Let's summarize.
+What we discussed.
+The decision tree itself is prone to overfitting or underfitting.
+We don't use single decision tree.
+We try to aggregate one of the modules, that aggregation is based on that hard picture
+of lagging, which are in parallel, independent of each other, and then just taking the majority
+voting in its sequential, and each model is based on the mistakes of the previous model,
+And then the aggregation of all of the results is called boosting.

@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"center","type":"text","text":"# Week 03\n# K-means Clustering\n\nK-means 聚类算法\n\n[[Week03/notes|完整笔记]]","x":0,"y":250,"width":280,"height":200,"color":"6"},
+		{"id":"branch1","type":"text","text":"## K-means 算法步骤\n\n目标：最小化 SSE\nJ = ΣΣ||x - μ||²\n\n1. 随机初始化 K 个中心\n2. 分配点到最近中心\n3. 更新中心 = 均值\n4. 重复直到收敛\n\n收敛：中心不再变化\n\n[[Week03/notes#2) K-means 算法|详细说明]]","x":350,"y":-40,"width":300,"height":400,"color":"3"},
+		{"id":"branch2","type":"text","text":"## 初始化与选 K\n\n初始化方法：\n- 随机（有风险）\n- K-means++（推荐）\n- 均匀分布\n\n选择 K：\n- 肘部法（Elbow Method）\n- 轮廓系数（Silhouette）\n\n\"This is the method in practice\"\n\n[[Week03/notes#4) 如何选择最优 K|详细内容]]","x":350,"y":400,"width":300,"height":380,"color":"2"},
+		{"id":"branch3","type":"text","text":"## 距离度量\n\nEuclidean：\n- √Σ(xi-yi)²\n- 适用球形簇\n- 默认选择\n\nManhattan：\n- Σ|xi-yi|\n- 对异常值稳健\n- 网格数据\n\n[[Week03/notes#3) 距离度量选择|详细内容]]","x":720,"y":-40,"width":300,"height":340,"color":"5"},
+		{"id":"branch4","type":"text","text":"## K-means 局限性\n\n1. 假设球形簇\n   → 不适用环形/新月形\n2. 对初始值敏感\n   → 用 K-means++\n3. 需要预先指定 K\n   → 用肘部法\n4. 对异常值敏感\n   → 用 K-medoids\n\n[[Week03/notes#6) K-means 的局限性|详细内容]]","x":720,"y":340,"width":300,"height":380,"color":"4"},
+		{"id":"branch5","type":"text","text":"## 替代算法\n\n层次聚类：\n- 不假设形状\n- 不需要预先 K\n- 可画 Dendrogram\n\nDBSCAN：\n- 基于密度\n- 任意形状\n\n选择规则：\n\"K-means OK → 层次OK\n K-means fails → 用层次\"\n\n[[Week03/notes#7) 与其他聚类算法比较|详细内容]]","x":1090,"y":120,"width":300,"height":400,"color":"3"}
+	],
+	"edges":[
+		{"id":"c-b1","fromNode":"center","toNode":"branch1","fromSide":"right","toSide":"left"},
+		{"id":"c-b2","fromNode":"center","toNode":"branch2","fromSide":"right","toSide":"left"},
+		{"id":"b1-b3","fromNode":"branch1","toNode":"branch3","fromSide":"right","toSide":"left"},
+		{"id":"b2-b4","fromNode":"branch2","toNode":"branch4","fromSide":"right","toSide":"left"},
+		{"id":"b3-b5","fromNode":"branch3","toNode":"branch5","fromSide":"right","toSide":"left"},
+		{"id":"b4-b5","fromNode":"branch4","toNode":"branch5","fromSide":"right","toSide":"left"}
+	]
+}

@@ -1,0 +1,3449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recording_4</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { color: #333; border-bottom: 2px solid #4a9eff; padding-bottom: 0.5rem; }
+    .segment { margin: 0.5rem 0; padding: 0.5rem; border-left: 3px solid #ddd; }
+    .segment:hover { background: #f8f9fa; }
+    .timestamp { color: #666; font-size: 0.85em; font-family: monospace; }
+    .speaker { color: #4a9eff; font-weight: bold; font-size: 0.85em; }
+    .text { margin-left: 0.5rem; }
+    .meta { color: #999; font-size: 0.85em; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <h1>Recording_4</h1>
+  <p class="meta">Total segments: 857</p>
+  <div class="segment">
+    <span class="timestamp">[00:00:00.000 - 00:00:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Now it's done because it's created Spark session on the other hand.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:07.000 - 00:00:12.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So the version on Spark here is 4.01.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:12.000 - 00:00:16.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So now we have our Spark session.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:16.000 - 00:00:17.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's created.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:17.000 - 00:00:19.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We can go and work here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:19.000 - 00:00:28.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So the first thing here is that we need to know how to create our data structure, our table.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:28.000 - 00:00:31.859]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, the type of table we have here is called DataFrame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:32.280 - 00:00:37.820]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, DataFrame we have here, and also I'm not supposed to be called that for the DataFrame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:38.500 - 00:00:41.479]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">There are a couple of ways to create the DataFrame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:41.780 - 00:00:51.539]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can create DataFrame from an array, or you can create your DataFrame from Excel file,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:51.700 - 00:00:53.799]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">CSV file, which is the Excel file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:00:53.799 - 00:01:01.799]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You need to just upload that one and then load that CSV file into your data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:01.799 - 00:01:04.799]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? Or to your data structure.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:04.799 - 00:01:22.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And also maybe you can create your data frame as Pandas data frame and to make that one through Christ Okay so I mentioned three links And I going to go one by one there</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:22.002 - 00:01:26.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">a way to create this data frame. So first</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:26.002 - 00:01:30.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">thing is that how you can create data frame from a list or</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:30.002 - 00:01:34.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">let's say array. Ok, so I have it</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:34.002 - 00:01:38.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">list here. So I call</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:38.002 - 00:01:48.462]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">call that one as data. Okay, so this is defined by bracket. Okay, so, and then you have in</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:48.462 - 00:01:53.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">parentheses the first record, the second record, the third record, the fourth record,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:53.202 - 00:01:58.962]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the fifth record. And I mentioned that, like the column saying, the first one is the name,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:01:59.482 - 00:02:06.922]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the second one is age, the third one is occupation, and the last one is the salad. Okay, now I have</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:06.922 - 00:02:13.922]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">this one. But that's in the format of the list.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:13.922 - 00:02:21.922]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If I print the data off, like just the data itself,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:21.922 - 00:02:37.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">it going to show me something like this So the first record our first tuffle</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:37.005 - 00:02:39.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">second tuffle,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:39.005 - 00:02:41.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and other space.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:41.005 - 00:02:42.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:42.005 - 00:02:43.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:43.005 - 00:02:47.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the only thing you need to do is that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:47.005 - 00:02:49.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">you need to write start</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:49.005 - 00:02:51.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that creates data frames.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:02:51.005 - 00:03:06.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">auto what? auto keystay. And who are you calling me? So, and then, if you do that one, you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:06.005 - 00:03:13.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">can assign that one to a rival like here, and then you can print here. But if you print</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:13.005 - 00:03:25.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">print the df it doesn't show properly. I say that print here. Okay? So it doesn't show</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:25.005 - 00:03:33.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the data frame. It just shows the columns. So to do so, what you need to do, rather than</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:33.005 - 00:03:40.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, if you want to read it, you need to write df.show.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:40.005 - 00:03:51.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So always df shows you what you have in your data function So it shows you the data</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:51.007 - 00:03:58.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Sometimes you want to show like just some data of this data, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:03:58.007 - 00:04:01.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So for example, just two records.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:01.007 - 00:04:05.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What you need to do is inside of show, if you like to,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:05.007 - 00:04:07.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So this will be only two records.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:07.007 - 00:04:09.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Two head rows.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:09.007 - 00:04:11.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, or top record.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:11.007 - 00:04:13.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You remove that one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:13.007 - 00:04:17.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, it shows all the</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:17.007 - 00:04:19.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">you know, this file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:19.007 - 00:04:21.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, let me create one more.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:21.007 - 00:04:23.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:23.007 - 00:04:27.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">One more record.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:27.007 - 00:04:29.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm adding one more record.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:29.007 - 00:04:33.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I believe we have this file in the</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:33.007 - 00:04:36.807]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">than the campers.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:04:36.807 - 00:05:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:00.000 - 00:05:09.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, to show all the problems here, again, I added this one more.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:09.000 - 00:05:13.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm thinking of the three or whatever you want to do.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:13.000 - 00:05:21.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Anyway, okay. So, that's one way to create from the list.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:21.000 - 00:05:31.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The second way is you want to create the data frame from a pandas data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:31.000 - 00:05:38.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">To create that one, first you need to import pandas.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:38.000 - 00:05:41.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Import pandas as PD.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:41.000 - 00:05:45.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This PD is their allies name.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:45.000 - 00:05:50.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If next time you want to use a panda, you don't need to write pandas dot.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:50.000 - 00:05:52.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Just say td dot.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:52.000 - 00:05:53.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:53.000 - 00:05:57.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, and I define a dictionary.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:57.000 - 00:05:58.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:05:58.000 - 00:06:00.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is a dictionary.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:00.000 - 00:06:06.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I use this dictionary to create my data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:06.000 - 00:06:25.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So here rather than like already if you remember we had a list and then we introduced a column Here we can introduce the columns or yeah like the column name here has the key and you have one value</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:25.002 - 00:06:33.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay and the second key, the value. Head key and then value is that here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:33.002 - 00:06:40.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But you need to know that if you have this one is 3, this one is also 3 to match.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:49.002 - 00:06:58.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then after this creation of this dictionary, just say pandas.dataframe</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:06:58.002 - 00:07:06.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I know that it should be capital D and capital F, or beta B, and provide the name of the restriction</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:06.002 - 00:07:12.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">A. I call that for the Pandas data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:12.002 - 00:07:15.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I can print the Pandas here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:15.002 - 00:07:19.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, if you print Pandas here, let me show you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:19.002 - 00:07:46.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So for now suppose that we just want to create a pandas data dataframe I want to have the spark dataframe</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:46.005 - 00:07:55.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, it's easy. Just write spark dot create data frame, like the one is for the list, and inside of the parentheses, add it on this,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:55.005 - 00:07:59.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">it's the Pandas VN.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:07:59.005 - 00:08:03.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? And then you can show that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:03.005 - 00:08:13.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, interesting point here is that you can show the Pandas here just by print, but for a high spark data frame,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:13.005 - 00:08:15.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We need to write .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:15.005 - 00:08:17.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:17.005 - 00:08:19.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that's what</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:19.005 - 00:08:21.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">like this one, both of them are</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:21.005 - 00:08:23.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">in a lot of points.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:23.005 - 00:08:25.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like this one is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:25.005 - 00:08:27.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">just for some</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:27.005 - 00:08:29.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">linebackers</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:29.005 - 00:08:31.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">from the</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:31.005 - 00:08:33.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">pen.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:33.005 - 00:08:35.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Any questions?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:37.005 - 00:08:39.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yes.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:39.005 - 00:08:40.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What is this?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:40.005 - 00:08:50.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">1 part H we need to combine one part OK let see what going on If you miss this one something like this right</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:50.007 - 00:08:54.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, it's going to be different.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:54.007 - 00:08:58.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Otherwise, you need to say, for example, it's nan.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:08:58.007 - 00:09:07.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You need to get nan's word here, or maybe pv.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:09:07.007 - 00:09:36.987]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I will wake up.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:09:36.987 - 00:10:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">so you can write something</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:00.000 - 00:10:04.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But if you click like this, it will be done.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:04.000 - 00:10:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's why I mentioned that this slide should be same as this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:15.000 - 00:10:17.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We have three labels.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:17.000 - 00:10:21.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We need to have main and not be.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:21.000 - 00:10:29.799]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So let's change this one to the previous value, which was the place.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:29.799 - 00:10:30.299]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:34.299 - 00:10:38.600]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So sometimes, but this one is for what?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:38.600 - 00:10:43.600]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So manual creation of data, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:43.600 - 00:10:48.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It could be time consuming sometimes, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:48.100 - 00:10:52.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">like to create your data frame manually.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:52.100 - 00:10:56.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Sometimes we have our data in a CSV folder.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:10:56.100 - 00:11:00.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Suppose that you have a feed data, and you already saved that file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:00.100 - 00:11:04.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You generated that CSV file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:04.100 - 00:11:08.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I can feed that one</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:08.100 - 00:11:19.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">directly to our data frame What I need here is something like this So let me do this</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:19.997 - 00:11:24.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:24.997 - 00:11:27.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">we can create a data frame like a,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:27.997 - 00:11:30.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">let me go over there.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:30.997 - 00:11:34.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's see that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:34.997 - 00:11:37.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I can find the CSV file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:37.997 - 00:11:41.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For example, CSV file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:43.997 - 00:11:46.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK, CSV file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:46.997 - 00:11:50.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK, for example, this is fine.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:50.997 - 00:11:54.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh, this is not really.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:54.997 - 00:11:57.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So let's see that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:11:57.997 - 00:12:04.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Now, I just wanted to go to the next video.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:04.997 - 00:12:11.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Now, for now, before working, okay, so I save this data set.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:11.997 - 00:12:19.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What I need to do, I need to load this data to our ID, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:19.997 - 00:12:22.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because I'm in clock.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:22.997 - 00:12:39.874]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I can give the exact ad if I write c like c and then the ad It doesn know that what is it So what I need to do I need to first go and find upload</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:39.874 - 00:12:44.634]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to have something here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:46.834 - 00:12:48.134]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, all right.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:48.854 - 00:12:49.354]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:50.054 - 00:12:51.454]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then upload.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:52.874 - 00:12:54.294]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then you can go here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:54.994 - 00:12:58.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and just pull this fly</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:12:58.994 - 00:13:02.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and I have this one, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:02.994 - 00:13:06.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's called a e. So what I need to do</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:06.994 - 00:13:10.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:10.994 - 00:13:14.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">you just put it here and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:14.994 - 00:13:18.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">press button A, and creating new cell</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:18.994 - 00:13:22.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">produce. So what you need to do is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:22.994 - 00:13:27.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and copy hat.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:27.994 - 00:13:30.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then if you say that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:30.994 - 00:13:34.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">spark</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:34.994 - 00:13:49.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">spark spark and here just provide the path for data</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:49.991 - 00:13:54.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok, so the path for data is Topia.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:13:54.991 - 00:14:00.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Topia, copy the path and...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:00.991 - 00:14:07.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok, so we have to add these two as well, like header is equal to 2 and n.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:07.991 - 00:14:18.871]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I can show you that it goes, you know, like this, two parameters, and two, or set that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:18.871 - 00:14:24.211]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">what I knew was going to have one, but for now consider this one, and then I call this</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:24.211 - 00:14:37.511]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">one as, for example, I s bar T y T f 1, or whatever, like a post-par H 2.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:37.991 - 00:14:41.591]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, post-tar, let's say here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:42.531 - 00:14:42.791]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:43.431 - 00:14:44.211]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's make it true.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:45.531 - 00:14:45.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:48.671 - 00:14:50.631]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">A, and then N.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:51.511 - 00:14:51.771]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:52.171 - 00:14:54.371]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, I can show this part.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:55.751 - 00:14:56.031]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:56.431 - 00:14:56.751]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:14:59.491 - 00:14:59.931]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">okay,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:00.000 - 00:15:12.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I loaded that paper to my data frame and what I can do right now I can work with this paper.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:12.000 - 00:15:24.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I can do analysis, find the average of column age, let's see which one is the maximum, which one is the minimum, I don't know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:24.000 - 00:15:30.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So try to filter and so on and so forth that I think is going to work on.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:30.000 - 00:15:33.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you need to try to add.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:33.000 - 00:15:38.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So maybe some easy way here is that you can try to add.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:38.000 - 00:15:41.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And copy this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:41.000 - 00:15:43.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And copy that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:43.000 - 00:15:50.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then put right here as that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:50.000 - 00:15:56.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so just let me show you this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:56.000 - 00:15:58.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What if we don't have this?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:15:58.000 - 00:16:02.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me just control it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:02.000 - 00:16:34.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me show you the data but you can use the header</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:34.422 - 00:16:36.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The default value is false.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:36.422 - 00:16:38.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If I remove that one, it considers as false.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:38.422 - 00:16:42.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's why it doesn't show fully.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:42.422 - 00:16:52.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so this one is not necessary, but this one is necessary.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:52.422 - 00:16:54.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Header equals true.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:54.422 - 00:16:56.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's make it simple.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:16:56.422 - 00:17:00.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Header equals true.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:00.422 - 00:17:06.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you see that the first person is 1928.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:06.422 - 00:17:17.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If I remove this one and run it, I see that one, but it shows one extra, let's say, column.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:17.422 - 00:17:18.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:18.422 - 00:17:19.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:19.422 - 00:17:24.422]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This one should be as the column, but I see it as the value.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:24.422 - 00:17:39.325]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That why that it all please And is there any calls Any questions why like always add either equal any questions i have a question but usually we use the big data framework we will</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:39.325 - 00:17:44.845]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">use data from the hdfs right from hdfs but you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:44.845 - 00:17:49.485]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">only show us like you csv format so how can we use</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:17:49.485 - 00:17:51.485]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">data from the DFS.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:19.485 - 00:18:22.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like as I'm working on Google Code Apps,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:22.925 - 00:18:25.085]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that's where I am building the data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:25.085 - 00:18:25.885]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:25.885 - 00:18:31.105]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Otherwise, I don't need to run, for example, the pie chart.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:31.105 - 00:18:35.105]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And here, I just need to provide the path of your device.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:35.105 - 00:18:36.445]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:36.445 - 00:18:39.165]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So if I want to show that one, I better</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:18:39.165 - 00:18:43.287]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">show that one later when I talking about the data OK thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:07.287 - 00:19:09.687]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, and we have the pass.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:10.007 - 00:19:10.507]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:10.507 - 00:19:12.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The 100% is in the middle.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:12.007 - 00:19:12.507]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:12.507 - 00:19:13.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:16.907 - 00:19:18.907]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:18.907 - 00:19:22.407]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is an example that we have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:22.407 - 00:19:27.127]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK, as you see, it shows the whole, like if I want to find</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:27.127 - 00:19:28.587]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">records here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:28.587 - 00:19:33.927]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Maybe sometimes what we have, or this is very big.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:33.927 - 00:19:36.867]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like, suppose that you have millions of records,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:36.867 - 00:19:39.947]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and you want to have a quick view of the data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:39.947 - 00:19:43.107]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You don't want to load all the data shown here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:43.107 - 00:19:45.087]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You don't have enough space here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:45.087 - 00:19:48.967]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK, now I'm talking about the memory work.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:48.967 - 00:19:52.307]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's a few months to show it's going to be very big, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:52.307 - 00:19:55.387]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you can see that it's close.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:19:55.387 - 00:20:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">In that time, we limit that time to talk</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:00.000 - 00:20:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And we can say like in pandas, rather than .show, we have .h.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:07.000 - 00:20:14.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, it's doing the same. .h5 is a show me the file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:14.000 - 00:20:17.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:17.000 - 00:20:21.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So for now, I just ignore this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:21.000 - 00:20:24.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:24.000 - 00:20:31.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, here there is another example that we have California housing data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:31.000 - 00:20:40.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think we have this data always, if you check you have this data automatically in your,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:40.000 - 00:20:49.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">so we have some data sets, like California housing, and so on and so forth, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:49.000 - 00:20:59.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you can again, if you have the sample maker, automatically you have that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:20:59.000 - 00:21:09.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Again, what you need to do is to copy paste the tag here and paste it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:09.000 - 00:21:19.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay So this one is going to go hard here And okay</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:19.997 - 00:21:24.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's see how we have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:24.997 - 00:21:29.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:29.997 - 00:21:32.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to remove this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:32.997 - 00:21:37.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, maybe the easy way to load the data is that we don't need to load it manually.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:37.997 - 00:21:44.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">create a CSV file, right? Outside, create a CSV file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:48.997 - 00:21:53.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Keep the column name, value, and save that one as CSV.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:53.997 - 00:21:55.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then just load this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:21:55.997 - 00:22:00.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because in programming, we need to do, okay, what is this dictionary, what is that?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:00.997 - 00:22:02.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">rather than</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:02.997 - 00:22:07.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">to prevent those complexities</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:07.997 - 00:22:09.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">it is clear to your PSP file</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:09.997 - 00:22:11.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">outside and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:11.997 - 00:22:13.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">say that for an end-to-end</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:13.997 - 00:22:17.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">if it's Excel file</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:17.997 - 00:22:19.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I believe it's also possible to</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:19.997 - 00:22:23.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">load from Excel file</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:23.997 - 00:22:37.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">load from Excel file H0 2 I star 3 So we can go from h05 to ice bar</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:37.994 - 00:22:49.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so what we need is similar, just you need to make something like this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:22:49.994 - 00:23:00.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, save this part, create.format, provide you to accurate Excel file, and then set this</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:00.994 - 00:23:02.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">plan to .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:02.994 - 00:23:08.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so that's why I majorly, we are working with CSV.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:08.994 - 00:23:15.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But anyway, if your user is not in the CSV format, you can, or, let's see, make so,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:15.994 - 00:23:22.234]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So again, we can go through the .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:22.234 - 00:23:25.754]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK, so I have another data set here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:25.754 - 00:23:28.934]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Just reload the test.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:28.934 - 00:23:55.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And OK so this is the data set about housing right So some houses data what is the activity and longitude of that house What is the median age I think these are some information of house prices in the human post code</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:23:55.991 - 00:24:01.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's suppose that you have a post-salm code, and the central post-salm code has its own latitude and longitude, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:01.991 - 00:24:08.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You know that for each point, the one that I have here, it has its own latitude and longitude.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:08.991 - 00:24:15.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is for the central post-alcoholic.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:15.991 - 00:24:21.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For example, in downtown Vancouver, the post-alcoholic, you take one of those, and the central</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:21.991 - 00:24:25.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">post-alcoholic is here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:25.991 - 00:24:31.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The median age of housing in that post-alcoholic is 27.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:31.991 - 00:24:36.791]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">average total number of rooms is 3800</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:36.791 - 00:24:39.311]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">but it cannot be just for one house</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:39.311 - 00:24:42.811]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that's why you see like four of the houses</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:42.811 - 00:24:45.111]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">but this one is like a big yard</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:45.111 - 00:24:48.851]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and total bedrooms and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:48.851 - 00:24:52.451]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">some information</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:52.451 - 00:24:55.171]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">other information like</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:24:55.171 - 00:24:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">population</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:00.000 - 00:25:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and that will start with household, median income, and median house value.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:07.000 - 00:25:10.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, the value is equal.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:10.000 - 00:25:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I'm not sure what I did.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:15.000 - 00:25:18.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Are you going to see this one?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:18.000 - 00:25:23.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's 0.6, but anyway, that's the data that we want to load.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:23.000 - 00:25:28.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I'll just show the telecode of that one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:28.000 - 00:25:35.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I want to know that how many records do I have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:35.000 - 00:25:39.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so what is that?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:39.000 - 00:25:45.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Go to the CSV file and open that one and read how many records I have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:45.000 - 00:25:48.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, it's not a practical rate.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:48.000 - 00:25:57.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So after I load the data here to CSV file, I can read the number of rows.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:25:57.000 - 00:26:04.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">In Adults we just say dot shape. Here in dot shape it shows number of rows and number of columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:26:04.000 - 00:26:25.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But here rather than that one you have the name of data frame df This one shows the number of rows And df</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:26:25.002 - 00:26:32.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">shows the columns that you have, like the format of this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:26:32.002 - 00:26:39.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">format of this. If you say I want to let off that form, it shows the number of columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:26:39.002 - 00:26:49.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's why if you print df.columns and print let off df.columns, it's going to show you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:26:49.002 - 00:27:00.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">how many records and how many columns you have. So, I'm doing the same thing here. So,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:00.002 - 00:27:09.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I call this one a DSDSB which treats as something bigger like what we call this one is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:09.002 - 00:27:17.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, I'm going to add it for the other thing, add it for, you know, it will be a something.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:19.002 - 00:27:20.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:20.002 - 00:27:21.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:32.002 - 00:27:51.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay So I have 3000 red codes and I have 9 columns</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:51.005 - 00:27:53.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You have 9 columns in white.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:53.005 - 00:27:55.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It makes 6.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:55.005 - 00:27:57.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You have 9 columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:57.005 - 00:27:59.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And 3000.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:27:59.005 - 00:28:01.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You don't load all of them here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:01.005 - 00:28:05.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Don't show that form.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:05.005 - 00:28:09.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It shows all the top right here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:09.005 - 00:28:11.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Alright.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:11.005 - 00:28:15.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, you can see only that 3000.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:15.005 - 00:28:19.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">By this one you can get the image.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:19.005 - 00:28:26.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is where you can get the information.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:26.005 - 00:28:32.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can have both of your data, so you can have access to each of the data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:32.005 - 00:28:34.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:34.005 - 00:28:37.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, any questions?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:37.005 - 00:28:54.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So far Okay I might just run through this one rather than what it shows me like a parallel</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:28:54.007 - 00:29:03.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">number of columns, it shows a list of columns, and I say no, I don't want to list of columns,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:03.007 - 00:29:07.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to link some of this list.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:07.007 - 00:29:13.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The link of this list is just the number of columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:13.007 - 00:29:19.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If you want to see that which columns you have in your data, just write the name of data frame, dot com.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:19.007 - 00:29:21.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:21.007 - 00:29:25.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me see that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:25.007 - 00:29:32.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, maybe I can print the columns itself as we view that columns here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:32.007 - 00:29:44.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Here's the precinct to list the columns names.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:44.007 - 00:29:46.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:46.007 - 00:29:48.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:48.007 - 00:29:52.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to be a chosen precinct.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:52.007 - 00:29:58.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll put it here, but I'm going to finish it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:29:58.007 - 00:30:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, this is this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:00.000 - 00:30:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to finish this thing.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:07.000 - 00:30:12.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me see how this word here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:12.000 - 00:30:14.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I write this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:14.000 - 00:30:19.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">List here housing.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:19.000 - 00:30:29.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This doesn't show that properly.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:29.000 - 00:30:33.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This doesn't show that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:33.000 - 00:30:39.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Rather than here, it's got columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:39.000 - 00:30:43.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:43.000 - 00:30:51.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, it's cool that we still go much, you see that it's not very good at extra-coverable.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:30:51.000 - 00:30:57.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's not the general thing, it's a CFF file.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:01.000 - 00:31:03.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, any questions so far?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:03.000 - 00:31:08.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Do we have this CSV file on the campus?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:08.000 - 00:31:18.557]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Seeing your situation or when you say probably Some know what On this CSD5 Yeah on webcam Oh we have that Similarly if you go to Moodle code Similar date You have it</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:20.877 - 00:31:23.677]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, it's like you both can have this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:23.677 - 00:31:27.917]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But the other one that I loaded is the soundboard.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:27.917 - 00:31:29.917]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:29.917 - 00:31:32.877]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, this one is just a soundboard, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:32.877 - 00:31:34.557]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can load any.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:31:39.997 - 00:32:05.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, question? Okay, let's move on this again, on this data frame. I want to do what I have done. So, that's the first thing. Later, if you have a data set, the first thing is that you load that data frame, check that's how many records you have, how many columns you have, okay, to get the idea about the data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:05.997 - 00:32:10.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and then you start to working with that data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:12.997 - 00:32:15.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what we have learned is how to load the data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:17.997 - 00:32:21.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We are going to do some basic data frame operations.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:24.997 - 00:32:34.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So we know that here is the show shows the topic course we can provide here we don</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:34.994 - 00:32:41.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">provide, since this is all this way, and here's the columns, just for the, okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:41.994 - 00:32:51.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We have one more thing, I think we talked about this, or for this part, let's explain</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:51.994 - 00:32:54.374]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I'm going to explain that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:54.374 - 00:32:57.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to explain this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:32:57.994 - 00:33:00.434]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So this is the first state of the data frame</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:00.434 - 00:33:02.394]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that we have, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:02.394 - 00:33:05.394]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:12.594 - 00:33:20.894]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I have, I'm going to explain this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:20.894 - 00:33:26.894]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So if we say Df.show, it shows the data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:26.894 - 00:33:31.894]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But if we say that Df.show is defined, let's see what it says.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:31.894 - 00:33:37.894]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So it shows that each color is some statistic.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:37.894 - 00:33:51.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For example and those statistics are counts So how many names do I have How many names do I have</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:51.991 - 00:33:56.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Average of, let's focus on the H, which is the name of the screen.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:33:56.991 - 00:34:00.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I have six H here in my data.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:00.991 - 00:34:03.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I activate this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:03.991 - 00:34:08.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you see that we have six values here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:08.991 - 00:34:18.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This one is the average, this one is the standard union, okay, and this one is the minimum and maximum.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:18.991 - 00:34:27.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So we see that for A the minimum is 18 and the maximum is 52.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:27.991 - 00:34:32.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">How many records do I have?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:32.991 - 00:34:39.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And what is that range is, okay, so I can do the same thing for other teachers or other</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:39.991 - 00:34:44.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">common learnings, but the occupation of some of the teachers doesn't have, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:44.991 - 00:34:51.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So this is do not, okay, you can take a mean of occupation, that's extreme.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:51.991 - 00:34:54.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So that's why you don't have some that range.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:34:54.991 - 00:34:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But mean and max makes sense, because mean and max is sorting based on the</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:00.000 - 00:35:03.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">as people based on their character.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:03.000 - 00:35:04.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:04.000 - 00:35:08.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, what's started in the first, and the last one is then,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:08.000 - 00:35:09.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">action.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:09.000 - 00:35:13.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You know, we have a .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:13.000 - 00:35:14.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:14.000 - 00:35:20.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, this one is also a very nice function.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:20.000 - 00:35:26.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, I'm going to suggest that I remove the parts.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:26.000 - 00:35:33.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't want to show you that one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:33.000 - 00:35:38.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This one itself is a data print.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:38.000 - 00:35:45.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If you want to see that data print, you need to write .show.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:45.000 - 00:35:51.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, okay, so here . describe,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:51.000 - 00:35:59.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you can try the parentheses, like a 3-8 type of parentheses, and it does show some statistics about this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:35:59.000 - 00:36:03.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you can try for the previous one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:03.000 - 00:36:08.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like, I want to see that rather than...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:12.000 - 00:36:22.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This goes about first already so I can add PFS pulsing</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:22.002 - 00:36:32.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, for PFS pulsing, I want to describe it to see that average of the system has somewhat</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:32.002 - 00:36:37.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:37.002 - 00:36:42.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, because the idea of bringing in here are many values,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:42.002 - 00:36:46.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">which is for all of them, and which is for all of them,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:46.002 - 00:36:49.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">which is for the information.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:49.002 - 00:36:51.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, we have that book.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:36:51.002 - 00:37:03.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, for now, I think we can stop here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:03.002 - 00:37:05.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I ask you to...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:05.002 - 00:37:07.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:07.002 - 00:37:17.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Maybe we can go to the same slide.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:17.002 - 00:37:29.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let see what we have here</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:37.005 - 00:37:41.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's see if we're ready to open up this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:45.005 - 00:37:47.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, that's the wall.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:49.005 - 00:37:51.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's more.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:37:51.005 - 00:38:06.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh, we have all the new numbers, the two values, the how many, all the almonds, etc.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:06.005 - 00:38:12.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, we can use this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:12.005 - 00:38:19.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, this one is good.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:19.005 - 00:38:27.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I'm not sure how I can share, but just go to this side.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:27.005 - 00:38:32.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:32.005 - 00:38:50.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Just Google Sample CSV the first thing You see that from a tool list of information Everyone can see this name</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:50.007 - 00:38:59.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then we're going to go to here, and load ct.csp.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:38:59.007 - 00:39:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:00.007 - 00:39:01.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Which one?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:01.007 - 00:39:02.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ct.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:02.007 - 00:39:03.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ct.csp.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:03.007 - 00:39:04.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:04.007 - 00:39:33.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so when you have this data, what I'm going to do, what you need to do, so...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:33.007 - 00:39:42.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so you will have everything. Let me know that, just load this data with CSP.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:42.007 - 00:39:49.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like the data phrase. Okay, this is a vice part data phrase.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:49.007 - 00:39:55.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And let me know the name of the columns. It shows something like this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:39:55.007 - 00:40:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Number of records, number of columns, and this is the number of columns.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:00.000 - 00:40:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so load the data, show me table columns, program rows.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:07.000 - 00:40:10.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, let me write.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:10.000 - 00:40:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, the people at the back, so it's not easy to see.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:15.000 - 00:40:18.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, first step.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:18.000 - 00:40:25.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Load, it is dot CSV.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:25.000 - 00:40:53.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">CSV, it is dot CSV and show first n record this</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:40:53.000 - 00:41:21.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">columns print show number of rows number of columns and at the end describe stats</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:21.997 - 00:41:25.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:25.997 - 00:41:29.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">One practice.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:29.997 - 00:41:33.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Is there both a team of two people?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:33.997 - 00:41:37.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Or just both individuals?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:37.997 - 00:41:51.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I just want to find the first one</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:51.997 - 00:41:58.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is the sample of CSB file</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:41:58.997 - 00:42:02.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And the second is Florida State University</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:42:02.997 - 00:42:05.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And the city of CSB</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:42:05.997 - 00:42:54.974]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK So this is just writing Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:42:54.994 - 00:43:24.974]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:43:24.994 - 00:44:09.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay it clear for everyone Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:44:09.991 - 00:44:39.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:44:39.991 - 00:44:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:45:00.000 - 00:45:29.980]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:45:30.000 - 00:45:57.039]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">下面</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:45:57.039 - 00:46:39.982]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don know Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:40.002 - 00:46:43.582]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">There is noilded</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:43.582 - 00:46:45.122]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And it's opening it up</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:45.122 - 00:46:48.602]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, don't work too bad</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:50.362 - 00:46:51.802]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You know?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:53.022 - 00:46:54.682]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, super망</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:46:54.682 - 00:46:58.102]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Um</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:04.102 - 00:47:05.902]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What are you doing?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:05.902 - 00:47:08.862]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You're here to bring me that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:08.862 - 00:47:15.242]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Jed camera</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:15.242 - 00:47:16.842]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">YSS</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:19.242 - 00:47:20.642]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">人</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:33.302 - 00:47:36.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Practice</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:36.005 - 00:47:40.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:40.005 - 00:47:42.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:42.005 - 00:47:52.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:47:52.005 - 00:47:56.065]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You speed up Novakop and tell them, so quick is it?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:48:22.005 - 00:49:09.987]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:49:10.007 - 00:49:39.987]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:49:40.007 - 00:49:44.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Just</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:49:44.007 - 00:50:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Just</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:00.000 - 00:50:03.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Do you have any emails?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:03.000 - 00:50:05.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:05.000 - 00:50:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Hold up.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:07.000 - 00:50:09.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And then,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:09.000 - 00:50:11.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and sign in.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:11.000 - 00:50:13.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, let's do it now.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:13.000 - 00:50:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, yes?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:15.000 - 00:50:17.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:17.000 - 00:50:19.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:19.000 - 00:50:21.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:21.000 - 00:50:23.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:23.000 - 00:50:25.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:25.000 - 00:50:27.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:27.000 - 00:50:29.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, yes.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:29.000 - 00:50:56.940]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">athead</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:50:59.000 - 00:51:09.460]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">oh i think you should insert the</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:51:09.460 - 00:51:38.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is the part that LTE will break I don idea anything It is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:51:38.717 - 00:51:52.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">do</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:51:56.317 - 00:52:06.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">you know</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:08.717 - 00:52:36.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That the one that actually</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:36.994 - 00:52:40.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:40.994 - 00:52:42.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:42.994 - 00:52:44.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:44.994 - 00:52:46.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:46.994 - 00:52:48.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:48.994 - 00:52:50.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:50.994 - 00:52:52.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:52.994 - 00:52:57.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Are you guys getting error for loading that CSV file?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:57.994 - 00:52:58.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:58.994 - 00:52:59.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:52:59.994 - 00:53:02.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Who's getting the error?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:02.994 - 00:53:07.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">When you are loading from...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:07.994 - 00:53:17.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Did you load that file?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:17.994 - 00:53:21.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't want to try it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:21.994 - 00:53:23.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:23.994 - 00:53:27.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh, just here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:27.994 - 00:53:29.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Go here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:29.994 - 00:53:31.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Go here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:31.994 - 00:53:33.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Go here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:33.994 - 00:53:35.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:53:37.994 - 00:54:09.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah do that one Who was given it Has your Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:09.991 - 00:54:20.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This one, you have this thing, I don't need to take this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:20.991 - 00:54:21.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:21.991 - 00:54:23.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You don't need to go.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:23.991 - 00:54:24.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:24.991 - 00:54:28.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can't take the pass.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:28.991 - 00:54:30.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No, no, this is a copycat.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:30.991 - 00:54:32.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Copycat.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:32.991 - 00:54:34.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Copycat.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:34.991 - 00:54:49.791]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">RPEASH</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:54:58.691 - 00:54:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok, now let me check there's a ghost</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:00.000 - 00:55:29.980]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">P Snow</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:30.000 - 00:55:31.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I can't.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:31.000 - 00:55:32.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Otherwise, it can.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:32.000 - 00:55:35.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because now you have a big thing here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:35.000 - 00:55:36.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:36.000 - 00:55:37.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:37.000 - 00:55:38.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:38.000 - 00:55:41.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think you are not sure.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:41.000 - 00:55:43.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You are getting a camera thing.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:43.000 - 00:55:45.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:45.000 - 00:55:49.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, you can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:49.000 - 00:55:51.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:51.000 - 00:55:52.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:52.000 - 00:55:55.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:55.000 - 00:55:57.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:57.000 - 00:55:59.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can focus on this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:55:59.000 - 00:56:39.982]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:56:40.002 - 00:57:09.982]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:57:10.002 - 00:57:54.985]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to do it Thank you</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:57:55.005 - 00:57:57.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know how to go.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:57:57.005 - 00:58:02.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Why are you talking about the same thing?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:02.005 - 00:58:12.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to go to the same place.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:12.005 - 00:58:14.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to go to the same place.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:14.005 - 00:58:16.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to go to the same place.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:16.005 - 00:58:21.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to go to the same place.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:21.005 - 00:58:24.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can buy a new song.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:24.005 - 00:58:26.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you can do a bunch of things.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:26.005 - 00:58:28.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's a bunch of things that you can do.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:28.005 - 00:58:30.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What do you think?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:30.005 - 00:58:32.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">How do you do it?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:32.005 - 00:58:34.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You have to do it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:34.005 - 00:58:36.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can do it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:36.005 - 00:58:38.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Do you know what you do?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:38.005 - 00:58:40.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Do you know what you do?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:40.005 - 00:58:50.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Is there a lot of things in the world I don know I don know I don know I don know the North I don know the North</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:54.007 - 00:58:56.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Why?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:56.007 - 00:58:58.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Why?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:58:58.007 - 00:59:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm still here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:00.007 - 00:59:02.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm still here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:02.007 - 00:59:04.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm in a post.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:04.007 - 00:59:06.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Wow.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:06.007 - 00:59:08.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Wow.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:08.007 - 00:59:10.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh, yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:10.007 - 00:59:12.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:12.007 - 00:59:14.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:14.007 - 00:59:20.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh, oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:20.007 - 00:59:22.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:22.007 - 00:59:24.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:24.007 - 00:59:26.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:26.007 - 00:59:28.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:28.007 - 00:59:30.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:30.007 - 00:59:32.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:32.007 - 00:59:34.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:34.007 - 00:59:36.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:36.007 - 00:59:38.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Oh.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[00:59:38.007 - 00:59:59.887]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:00.000 - 01:00:01.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:01.000 - 01:00:02.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:02.000 - 01:00:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The people who did that, when they work together, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:15.000 - 01:00:19.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If you have a question, just ask your friends.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:19.000 - 01:00:22.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I can't, I can't just go over.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:22.000 - 01:00:23.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I haven't got my two.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:23.000 - 01:00:24.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:24.000 - 01:00:25.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:25.000 - 01:00:26.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's go.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:55.000 - 01:00:58.059]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">10 columns and this test.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:00:58.059 - 01:01:02.059]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What's the average for column?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:06.059 - 01:01:08.059]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What's the average for column?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:13.940 - 01:01:21.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Less 10 35 25 35 uh</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:24.957 - 01:01:33.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">30. almost 30 okay 31 okay all right so for this guy it should show the average missing</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:33.997 - 01:01:48.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so this data set as an example, alright, so let's continue, and we can get them to</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:48.997 - 01:01:50.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the same data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:01:50.997 - 01:02:00.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And for now just keep your work, I mean just hold that work, hold on, and continue to see</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:00.997 - 01:02:02.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what else do we have?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:02.997 - 01:02:10.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I'm working on the data frame that we have here closing.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:10.997 - 01:02:18.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I think I'm working on the .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:18.997 - 01:02:37.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But it is necessary that sometimes I see that some of you guys work is that if you created a session you didn run that If you don create a session for this part you can run the other code The same is the creation of this session</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:37.994 - 01:02:39.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? Here. It's necessary.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:39.994 - 01:02:43.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Otherwise, loading is not possible.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:43.994 - 01:02:46.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:46.994 - 01:02:53.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The other thing that is important and we use a lot that one is the...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:53.994 - 01:02:57.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think it's going to be much better.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:02:57.994 - 01:03:02.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, I can't do this here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:02.994 - 01:03:07.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll say...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:07.994 - 01:03:09.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll say...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:09.994 - 01:03:13.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll say...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:13.994 - 01:03:27.194]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so the information that we want.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:27.194 - 01:03:30.194]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Now I want to...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:30.194 - 01:03:51.691]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I going to do most of the time there a a question like that You want to do some get some query on top of our data frame</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:52.451 - 01:03:52.811]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:53.271 - 01:03:55.431]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We call that one as integer.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:55.911 - 01:03:56.271]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:03:56.991 - 01:04:02.491]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, for example, I don't know how many records do we have on this data frame?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:05.171 - 01:04:07.251]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">100, no, 3,000.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:07.811 - 01:04:08.791]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">3,000 records.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:08.791 - 01:04:10.891]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But I don't need all of this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:11.491 - 01:04:21.591]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Somebody asked me that, okay, can you show me only the houses, which are new ones, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:22.171 - 01:04:24.491]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The ones which are under pennies.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:25.691 - 01:04:26.131]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:26.611 - 01:04:33.551]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because I see here, average age is 27, 43, and so on.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:33.651 - 01:04:35.111]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't want to see all of this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:36.051 - 01:04:36.431]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:36.431 - 01:04:37.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What I can do.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:37.231 - 01:04:41.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to filter my data frame.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:41.231 - 01:04:45.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">To what? To the ones that is less than</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:45.231 - 01:04:49.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the ages, less than, for example, 10, or equal 10.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:49.231 - 01:04:53.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? So it's called filtering.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:53.231 - 01:04:57.231]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, for now, can you press that button to move that?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:04:57.231 - 01:04:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah. Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:00.000 - 01:05:17.239]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I mean is like this. I have a data frame like here, okay, so our DF underlying</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:17.239 - 01:05:28.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">CSV, and it has some problems. Somebody asked me that, okay, can you show me only the records</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:28.300 - 01:05:35.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">for which this feature is less than 5 or greater than 5 or equal something.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:35.300 - 01:05:42.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? So the question can be, like the equation we can use between any of this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:42.300 - 01:05:51.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For equal, we use double equal. Okay? For not equal, we use not equal. Right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:51.300 - 01:05:55.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Or maybe we can add this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:55.300 - 01:05:59.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">These are the comparison operator we have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:05:59.300 - 01:06:07.300]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? It could be, depends on the request, we can use the draw.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:06:07.300 - 01:06:26.042]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So the question here is that can you show me those under the age of under the 10 So what I can do here just I need to simply write the name of the data frame and inside</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:06:26.042 - 01:06:37.682]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">of the bracket, okay, so let's start from here, df underline csv, and then again, df</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:06:37.682 - 01:06:52.002]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">underline C, Sv dot, Csv dot, let me see that it's dot, or you can bring it to the game like it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:06:53.382 - 01:06:54.762]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:06:54.762 - 01:07:05.082]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so dot, let's say this column is just H.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:05.082 - 01:07:12.082]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so dot h, okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:12.082 - 01:07:19.082]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So this h is less than or equal 10.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:19.082 - 01:07:22.082]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:22.082 - 01:07:41.145]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I can assign this one So what I mean here is that from here from here CSV I want the record for each column</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:41.145 - 01:07:47.245]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">A, here we have dot, is less than that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:47.245 - 01:07:49.245]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:49.245 - 01:07:51.645]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I can't show this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:07:51.645 - 01:08:14.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I have two ways. .show, or assign that one as new df or whatever, like just a df, as well as df1, and then df1.show.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:14.185 - 01:08:19.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, that's it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:19.185 - 01:08:22.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, this is very practical.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:22.185 - 01:08:24.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Very practical.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:24.185 - 01:08:29.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And depends on the question, request we can change this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:29.185 - 01:08:34.185]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Sometimes, this condition is a combined condition.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:34.185 - 01:08:50.027]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For example I asked that all the houses under 10 years and the total rooms is the greater than I don know greater than 1 Okay</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:50.687 - 01:08:51.447]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, two-one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:08:52.667 - 01:09:03.307]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Or, 80 less than 10, and total bedroom is, I don't know, like an equal 100.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:04.587 - 01:09:06.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Depends on the question, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:06.327 - 01:09:11.587]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So here we have AND, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:11.967 - 01:09:12.907]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">True, true condition.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:14.047 - 01:09:19.207]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's the next step that I'm going to show, but let's see how we can run this code.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:20.327 - 01:09:33.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I'm talking about is loading this, okay, and...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:36.327 - 01:09:38.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:46.327 - 01:09:48.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So that's when selecting what you're carrying</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:48.327 - 01:09:50.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and then you want to</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:50.327 - 01:09:52.327]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">find the dfcse dot</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:09:56.327 - 01:10:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">like this, again dfcse</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:00.000 - 01:10:06.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">dot age is withstand change.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:06.000 - 01:10:10.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok, and then I call that one as here one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:10.000 - 01:10:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I want to see that, first I want to see that,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:15.000 - 01:10:18.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">let's show that one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:18.000 - 01:10:21.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Plus the error.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:21.000 - 01:10:28.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So attribute age is not, so the name of the column is not age.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:28.000 - 01:10:38.279]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">hal Mohr</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:42.579 - 01:10:43.819]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">hal</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:43.819 - 01:10:47.100]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">hal</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:47.100 - 01:10:50.380]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">hal</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:50.380 - 01:10:54.739]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">hal</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:55.960 - 01:10:57.880]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">e</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:10:58.000 - 01:11:19.557]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">What better the value of is this thing or something That why it over Okay</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:20.657 - 01:11:22.037]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's see that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:23.037 - 01:11:24.337]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, the example.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:25.197 - 01:11:25.297]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:25.677 - 01:11:29.817]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And this one, let me see that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:37.197 - 01:11:37.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:37.717 - 01:11:41.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Probably the c type is something that we can't.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:41.717 - 01:11:45.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so let's move on the population.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:45.717 - 01:11:49.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I have a population.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:49.717 - 01:11:53.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So rather than this, I'm using the population of</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:53.717 - 01:11:57.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">... rather than this, I use the population.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:11:57.717 - 01:11:59.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">population</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:05.717 - 01:12:09.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the name of population is population</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:09.717 - 01:12:13.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">population less than 1000</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:13.717 - 01:12:15.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">ok</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:15.717 - 01:12:19.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I got the same name</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:19.717 - 01:12:23.717]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">maybe arrow comes from</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:23.717 - 01:12:34.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think it the name We have similar CPUs The cool But let name is not right The name is not right</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:34.994 - 01:12:40.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">The value of 5 to scene cannot be cast to be here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:40.994 - 01:12:42.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">That's right.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:42.994 - 01:12:44.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:44.994 - 01:12:46.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">No.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:46.994 - 01:12:53.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Um, it's not to be used to this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:53.994 - 01:12:58.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's not to be used to be used to be used to be used to be used to.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:12:58.994 - 01:13:00.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, I know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:00.994 - 01:13:03.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It's okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:03.994 - 01:13:05.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so, let me start the A.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:05.994 - 01:13:15.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because this value for A is the same, that's why I need to raise A.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:15.994 - 01:13:22.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, what's the name for the name?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:22.994 - 01:13:25.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll say the median.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:25.994 - 01:13:26.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, done.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:26.994 - 01:13:29.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'll say median.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:29.994 - 01:13:38.994]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so the reason is that, like, if I want to show this, this is inside of the penny flux.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:38.994 - 01:13:54.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay here we are This one shows all the ones for which it less than any Yeah like this one is in the format of a screen that what</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:54.991 - 01:13:59.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Maybe it didn't show all of them, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:13:59.991 - 01:14:03.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We might have some.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:03.991 - 01:14:07.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's add something like V.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:11.991 - 01:14:13.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, I think it shows all of them.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:14.991 - 01:14:15.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:22.991 - 01:14:28.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so what I did, that's the same thing because our data is a screen.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:28.991 - 01:14:37.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">In this condition, I need to put my value to any or whatever inside of it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:37.991 - 01:14:40.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If it's integer, I don't need one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:40.991 - 01:14:45.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If our data types are integer, we don't need to do that wrong.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:45.991 - 01:14:51.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me see if I can show the data types.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:51.991 - 01:14:55.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, D drives, yeah, here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:55.991 - 01:14:57.551]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">this side</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:14:57.551 - 01:14:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">you see now all of them are string</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:00.000 - 01:15:07.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so if you write the name of data for any types, it shows that all of them are string.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:07.000 - 01:15:12.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">If that was integer, you don't need to put things inside of the question.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:12.000 - 01:15:15.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, that's what we were getting here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:15.000 - 01:15:19.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But for now, it's better to check the d type first.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:19.000 - 01:15:22.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And I got that one, it's string.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:22.000 - 01:15:25.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I put my condition inside of there.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:25.000 - 01:15:29.000]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so now I want to see that how many records do I have.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:29.000 - 01:15:41.039]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It just shows that you prints that what?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:41.039 - 01:15:54.520]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I need to print, right?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:15:54.520 - 01:16:26.902]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay I have 654 Okay So and then I can say if one does only five of those</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:16:26.902 - 01:16:38.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">For example, and all of them ages under 20.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:16:38.202 - 01:16:45.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I have a little bit.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:16:45.202 - 01:16:53.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So you go.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:16:53.202 - 01:17:00.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We call this one as .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:00.202 - 01:17:01.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:01.202 - 01:17:06.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:06.202 - 01:17:10.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I'm going to move on.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:18.202 - 01:17:22.202]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so there is another example here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:22.202 - 01:17:44.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">It shows that population gradients is 3000 Again here I going to take quotations Okay so for all of this for example population is</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:44.005 - 01:17:51.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, population is greater than 3,000, but this one is...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:51.005 - 01:17:58.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think the reason here is that because of these seals, it doesn't show well.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:17:58.005 - 01:18:16.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You know why? Because here, if I want to make it clear, I should add something like this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:16.005 - 01:18:23.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Or otherwise, I need to first come right to integer, not to have decisions.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:23.005 - 01:18:26.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">See, right here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:26.005 - 01:18:31.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, we have this much shape.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:31.005 - 01:18:37.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, let's back to this example.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:37.005 - 01:18:38.005]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:38.005 - 01:18:50.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK here we don get the error because yeah if you want this number you just</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:18:50.007 - 01:19:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, this is one way and the other way is using the filter.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:00.007 - 01:19:04.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This method.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:08.007 - 01:19:19.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So rather than this, I'm using this similar thing but using the filter.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:19.007 - 01:19:20.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">if you can.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:25.007 - 01:19:26.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:26.007 - 01:19:37.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So let's do it here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:37.007 - 01:19:37.507]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:37.507 - 01:19:41.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I'm going to mention how I can use the .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:19:49.007 - 01:20:00.007]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so I have the same code, but I'll be basing.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:00.000 - 01:20:26.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I have dfcse, df underline cse, and then I can say enter,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:26.560 - 01:20:37.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And inside of the parentheses, as you see, like we just mentioned, similar things, power</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:37.560 - 01:20:38.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">condition.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:38.560 - 01:20:39.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:39.560 - 01:20:44.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So that's exactly the same as this one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:44.560 - 01:20:47.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I call this one as GF2.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:47.560 - 01:20:48.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:48.560 - 01:20:53.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But what's the difference here?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:20:53.560 - 01:21:01.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Here I have inside of the bracket, but here rather than having inside of the bracket, I use</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:01.560 - 01:21:02.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Pinch it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:02.560 - 01:21:03.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Ok?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:03.560 - 01:21:04.560]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So similar.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:04.560 - 01:21:21.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So then I can say that pinch pinch and just throw the polygons And that the same Ok So both of the way is possible This is the right there</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:21.997 - 01:21:23.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Approach 1, way 1.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:23.997 - 01:21:27.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, way 1.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:27.997 - 01:21:33.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And this is way 2.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:33.997 - 01:21:37.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, we'll take that one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:39.997 - 01:21:46.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So here we have filter keyboard and everything should be inside of the parentheses.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:46.997 - 01:21:50.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But this one is inside of the bracket.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:50.997 - 01:21:53.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Like majorly this is the standard, okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:53.997 - 01:21:57.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We have exactly the same thing in Pandas.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:21:57.997 - 01:22:03.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so in Pandas if you want to filter, we don't use a dot filter.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:03.997 - 01:22:05.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We use just one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:09.997 - 01:22:11.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Um?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:11.997 - 01:22:13.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:13.997 - 01:22:15.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:15.997 - 01:22:17.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:17.997 - 01:22:19.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:19.997 - 01:22:21.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah, this is a good question.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:21.997 - 01:22:23.997]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don't know.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:23.997 - 01:22:36.494]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I don know But I don know Oh I sorry I know there Oh</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:43.494 - 01:22:45.414]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:45.414 - 01:22:48.454]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK so is there one saying</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:48.454 - 01:22:50.334]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">all right you need to make that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:50.334 - 01:22:52.314]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Even I believe this one</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:52.314 - 01:22:54.954]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">let's have to create a thousand</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:22:54.954 - 01:22:55.954]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Yeah.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:24.954 - 01:23:49.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This one is green So this is Okay Yeah We gonna make it</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:49.991 - 01:23:51.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:51.991 - 01:23:53.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:53.991 - 01:23:55.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I think</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:55.991 - 01:23:57.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">about</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:57.991 - 01:23:59.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">for example...</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:23:59.991 - 01:24:01.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:01.991 - 01:24:03.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So, the other</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:03.991 - 01:24:05.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">question here is that, what if</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:05.991 - 01:24:07.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I want to</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:07.991 - 01:24:09.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">male's white conditions.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:09.991 - 01:24:11.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:11.991 - 01:24:13.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I want to have</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:13.991 - 01:24:15.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">the one house</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:15.991 - 01:24:17.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">median age is less than 20</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:17.991 - 01:24:19.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:19.991 - 01:24:21.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">other conditions.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:21.991 - 01:24:23.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? So in that case</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:23.991 - 01:24:25.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">so these are the operators</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:25.991 - 01:24:27.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">that we're going to use</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:27.991 - 01:24:29.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">it's and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:29.991 - 01:24:31.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">this is or</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:31.991 - 01:24:33.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">okay and</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:33.991 - 01:24:35.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">like ampersine</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:35.991 - 01:24:38.851]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and this one is 4</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:38.851 - 01:24:42.871]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">so this one is 10</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:42.871 - 01:24:45.611]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">and this one is 4</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:45.611 - 01:24:48.191]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">so what I need to do</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:48.191 - 01:24:51.731]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I just print</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:51.731 - 01:24:52.831]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">like 5</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:52.831 - 01:24:56.991]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I need to add</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:24:56.991 - 01:24:59.971]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">something like</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:00.000 - 01:25:11.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Suppose that I want to see the records will reach the age of less than 20 and the total</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:11.199 - 01:25:14.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">loss is greater than something.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:14.199 - 01:25:15.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:15.199 - 01:25:16.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:16.199 - 01:25:25.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So I'm going to have the same thing, but here I have this one and the second dimension.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:25.199 - 01:25:26.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:26.199 - 01:25:29.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let me see that I have examples like that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:31.199 - 01:25:33.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I mean is like this.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:33.199 - 01:25:35.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's go here.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:40.199 - 01:25:42.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:50.199 - 01:25:51.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:52.199 - 01:25:53.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:56.199 - 01:25:58.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is the first condition.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:25:58.199 - 01:26:03.199]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I have to put this side of the campuses and then say, and.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:03.199 - 01:26:15.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">And this is the second condition So the format is like this And then I want to have second condition like futile room is less than something</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:15.925 - 01:26:36.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So what I need to do is write the list if cst.totalTones is greater than 1000.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:36.925 - 01:26:43.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, and I'll run the .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:43.925 - 01:26:49.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Because our data otherwise is better to .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:49.925 - 01:26:57.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so this is the first condition, and this is the second condition.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:57.925 - 01:26:59.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Now I can run it.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:26:59.925 - 01:27:09.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Call this one as df3 and df3 and df3.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:09.925 - 01:27:11.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's see that.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:11.925 - 01:27:13.925]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:13.925 - 01:27:25.630]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">I will have the number part Let see that as 2000 Okay I changed to 2000</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:25.930 - 01:27:31.470]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">We see that the number decreased from 654 to 501.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:32.950 - 01:27:36.650]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">This is how we can combine our conditions.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:37.650 - 01:27:41.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay, so exactly the same as before,</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:41.310 - 01:27:45.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">but we can add more conditions.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:45.310 - 01:27:55.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Let's put inside of the practices, this one, and this one, and then add second one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:55.310 - 01:27:59.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay? Or you can say four.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:27:59.310 - 01:28:03.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">So four. Second one.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:03.310 - 01:28:05.310]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Okay?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:05.310 - 01:28:12.930]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">But if you have only one condition, this parenthesis is not</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:12.930 - 01:28:14.190]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:14.190 - 01:28:18.090]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">You can have or it's not .</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:18.090 - 01:28:18.590]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">OK?</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:22.590 - 01:28:31.495]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Question OK Let take a break and then we can take a break at work after that</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:28:54.775 - 01:29:24.755]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+  <div class="segment">
+    <span class="timestamp">[01:29:24.775 - 01:29:39.675]</span> <span class="speaker">[UNKNOWN]</span>
+    <span class="text">Thank you.</span>
+  </div>
+</body>
+</html>

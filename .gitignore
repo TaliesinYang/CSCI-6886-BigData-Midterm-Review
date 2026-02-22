@@ -1,0 +1,47 @@
+# Audio recordings (too large for git)
+materials/recordings/
+*.m4a
+*.wav
+*.mp3
+*.rttm
+
+# Python virtual environment
+.venv/
+venv/
+assignment/.venv/
+assignment/venv/
+
+# Obsidian local config
+.obsidian/
+
+# Claude Code local config
+.claude/
+
+# macOS
+.DS_Store
+._*
+
+# Logs
+logs/
+
+# Transcript JSON (large, derived from audio)
+generated/Week01/Recording/
+generated/Week01/Recording_2/
+generated/Week01/Recording_3/
+**/transcript.json
+**/merged_transcript.json
+
+# Java compiled output
+MRTest/target/
+MRTest/output/
+
+# VS Code
+.vscode/
+
+# Temp files
+*.pid
+__pycache__/
+*.pyc
+
+# Zip archives
+*.zip

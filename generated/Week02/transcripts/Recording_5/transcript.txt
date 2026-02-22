@@ -1,0 +1,239 @@
+So, who's CPD is miniteg.
+Okay.
+So, I will check that what's the data type.
+What is the D types for this data?
+It should be, for this one of course it should be...
+String, string.
+How about the others? Are they integer or they are string?
+Write the name of the frame dot p types.
+Form string.
+These are string.
+That works.
+Okay.
+Okay, the others are string.
+Okay, so let's see that
+the query is like this.
+Select the
+record
+in which the city
+So this is B and A And the last T is greater than 4T OK so I talking about this 2 figure
+So,
+ck
+equal
+like ck is
+maybe pay?
+and
+And let me know how many records like this to be done Thank you
+So note that cp is the string, but lat p I believe is .
+Let's check the d5 source.
+Thank you See you
+Yeah, John Cena's just getting a...
+Yeah, did you see that?
+Thank you.
+This is to Er weave aof.
+This will happen.
+Thank you.
+Here are the cards that we have here.
+So, this is why we have some extra cards.
+So what you can do, you can get back to the suggestion card.
+The one that you have probably just remove the extra cards quotes And then you know Because I believe you see that they have extra quotes
+Then you can do extra quotes.
+And then, load in blank.
+I need to remove this.
+I need to remove this.
+I need to remove this.
+Okay, now I'm going to replace here.
+So, let's see.
+Yeah, let's see if I can.
+Okay, I'm still going to be on a string, makes sense.
+And this is the name of columns So here our x plus space So let see this one is x plus space this one is x plus space
+So we're going to fix those in case,
+we'll slide those.
+And for that, we can save
+all the game here.
+it is
+from year 26 years old Thank you I got this C to C because I added some information Any of those C to C to C
+Okay.
+We don't do a lot of them.
+Thank you.
+so
+Thank you.
+Thank you.
+Okay just look at here Thank you
+So, look at this state log. I did some cleaning on the native, but I see that, for example,
+CPS takes strong quotations. Right? So, first of all, let's see that one is b-type. When
+when I check the d-type, all of them are straight.
+But I want to compare these guys
+right, to
+float. Okay, so
+this float, this one,
+lag e lag n lag s lag m lag s m y s So this one long D long S and EW we don really know for C to know and for the state
+Okay, so, what I'm going to do, I just want to prevent this to float, to make it easier, like the kind of way to make.
+So, and I say that for all the elements in this list, okay, this is the list, you can call them columns or whatever, and then you can say that it's column, means that each of this column, take that column to order, and then to make that one to close.
+OK, to make that one work.
+When I run that one, then I run this one.
+In the ocean guide, they're blue.
+Which was already the same, now they are blue.
+OK and then I can easily do that query here So see here underline VF
+I want to see that, like, which one?
+So, it's going to show me the ones for which that...
+Okay, let's assign that work as a new DF, like C-T-SOP, okay, and then we get 5-O-T.
+Okay, all those things have cooled down their feet.
+If you want to see their legs, just on here.
+So we have 54.
+And I just want to see you for example, 5 of those.
+This is the first request, but for the other one, like CDK,
+This is the first request, but for the other one, like a mini-peg, you see we have extra information.
+So, when I get it right to the JSON or mini-peg, I can get one of those here.
+I can do, okay, stay there, stay there, and, see this here,
+Thank you So we get dots We have c C
+Now c-peam.
+This is quog.
+Okay.
+So this is the quotation that I require for the screen, and the value that I have there is like this.
+So it's all it's all I'm saying. Okay? It doesn't show any space.
+Okay.
+So we don't have any greater.
+Let's change it.
+And then...
+Okay.
+Okay.
+Oh, it's greater.
+49.
+It's 49?
+Greater.
+You write it less than
+to state. Okay. So otherwise I need to go over the data and see how I can clean that.
+So, change to state and see that we can load and the value for state is NB. Okay. NB.
+okay
+okay Thank you Maybe but copy paste I going to go Maybe you can try and identify the DF you can ignore the space
+When you define the DF, you can ignore the space.
+I mean, when you, the Python code.
+When you define the DF cities, you can ignore the space.
+Can you find the data place? What to do?
+In all the space and writing the quotas.
+Can you do the spaces? You can try it, yeah.
+Because I tried it, it's successful.
+I mean, not only in the data, in the code, in Python.
+In Python code, you will do the spaces? No, you can write
+in the Python, in...
+Can I?
+Thank you.
+like we are doing social combat training.
+So for some three.
+Majorly, it's a good point here to understand only
+our training is not clean. That's why the first step
+of before applying this condition,
+we need to clean our data.
+This one says that, okay,
+If you see something like this, I believe, and you have the white, ignore meeting, white space.
+If you add this one it a kind of a temporary situation But always we have a cleaning set to get the data make it clean at first and then apply the solution
+Okay?
+So, I think if we apply just more to the solution,
+also it should work.
+But, yeah, okay.
+Let's see.
+Okay, so...
+Why in here?
+It doesn't have any mark value.
+Okay?
+Yeah.
+So let's focus rather than...
+Stake.
+Let's take another...
+The Lord is very strange.
+Okay.
+So, they have a brain that we have.
+Yeah.
+Yeah.
+You can't get to 40 on this cause.
+I believe we have developed a month into there Oh okay We not having issues So like 40 and the last page this one
+Not equals.
+Okay, I'm adding more more things.
+Or not equal.
+Oh, I'm still using it.
+Because we're still using it.
+Okay, that's this one you know, for you.
+Let's see that.
+He's using it.
+This one must be used for us.
+Okay, we have a couple of items.
+So, at the end, I want to see that which one.
+So, we're not down.
+That's what you're back here.
+That's not the only one.
+That's S.
+Not E cos.
+Okay Just for sample Okay Okay So increase that one right So we can say that greater than 44 not equal to 15
+Just a little sample, right?
+Maybe it doesn't have any logical meaning, but I just want to show that sometimes we can
+use a 4 operation here.
+Okay.
+Okay, everyone loaded the data.
+Okay, I'll give you a video on this.
+I now go to...
+Convert to data frame.
+So this is good.
+You check the data and that's the screen.
+You can select which column you want to convert to...
+...
+...
+...
+...
+...
+...
+...
+...
+.
+Okay, so there's another thing that's maybe this one is the last one.
+So again, like, suppose that we have this takeoff frame.
+Let's go to the data, here we have show.
+This one is the original data frame that I have.
+And I want to change the name of column.
+Like occupation, I want to change the job.
+I want to change the salary to income.
+Sometimes it's like this.
+You loaded your data frame, you loaded your data,
+the column frame is not something meaningful.
+And you want to change that one,
+depending on your contents.
+So what we can do we can say that we need column so we call data frame dot column rename with capital and then we provide here the current column name and the new name for that
+Okay? And you can do that for example to add. Now I'm going to show, this is a key patient,
+I'm going to change the location, change the job, and salary change the work-up.
+Or you can use this one. Rather than this two, this one is also the same.
+So, rather than this two, we can provide them inside of the picture.
+So you don't have occupations and we change the job, salary, income.
+The difference here is that, here is the column, and here is the column itself.
+Right It means that you can be capable So both of them are the same Okay We have everything
+Okay.
+So, we have everything.
+Okay, so, we covered everything.
+Okay, so, it's all within the same extension we can continue with this one, but as the assignment,
+you need some activity in the class, but as the assignment for next time, you can load the data and new data.
+that's why if you want that you are you can google and find one maker csp5
+load that one and apply all the request that you do like
+i think you can follow probably this
+uh you can follow we have activities right apply all of them but you know the type of queries can be different Do some queries on that one You can define your queries Okay So it means that show the first five rows
+of the new data. Okay? Paint the column names. Describe the data set. And define some new
+define some new queries. Okay, these are just for a given problem, but for your data set,
+define three, four queries, okay, for filtering, which is single condition or combined condition.
+Okay? Clear? So, a request is like this. Upload a new data frame and follow the systems. But these three steps are done, you can define depends on your data sets.
+Okay? I don't know which shape of it, given I used to upload.
+So, we find some requests there.
+And like this one, probably two of those are single condition, and the last one is
+can be combined in time.
+OK.
+Yeah, and load your code.
+Maybe we can change that at the start of the class.
+OK, any questions?
+Thank you.
+Thank you Carrie Fortune Just a mer intend to record myself
+Mmm...
+You WHO Are notov Shoot okay if you just got Ga S apples하면
+Rosé Pete N direction
+Yes?
+zwei
+After a few days in this press
+After a few minutes I will check
+Okay, so, this is a week, right?
+Okay, let me take that 10 minutes.

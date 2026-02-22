@@ -1,0 +1,1118 @@
+[00:00:01.520] [UNKNOWN] We don't have class next week.
+[00:00:03.520] [UNKNOWN] Yeah.
+[00:00:39.009] [UNKNOWN] Also, we don't have any class at this time.
+[00:00:42.009] [UNKNOWN] No.
+[00:00:43.009] [UNKNOWN] Are you sure?
+[00:00:44.009] [UNKNOWN] Yes.
+[00:00:45.009] [UNKNOWN] Did you get any information about the class?
+[00:00:48.009] [UNKNOWN] Yeah.
+[00:00:49.009] [UNKNOWN] Yeah?
+[00:00:50.009] [UNKNOWN] Okay.
+[00:00:51.009] [UNKNOWN] No class.
+[00:00:52.009] [UNKNOWN] No class, right?
+[00:00:53.009] [UNKNOWN] No class.
+[00:00:54.780] [UNKNOWN] Because it's confusing.
+[00:00:55.780] [UNKNOWN] Yeah.
+[00:00:56.780] [UNKNOWN] And it seems optionally operational for parents to be open.
+[00:00:57.780] [UNKNOWN] Yeah, I can.
+[00:00:58.780] [UNKNOWN] I can.
+[00:00:59.780] [UNKNOWN] I can.
+[00:01:01.000] [UNKNOWN] I can.
+[00:01:02.000] [UNKNOWN] I can.
+[00:01:03.000] [UNKNOWN] I can.
+[00:01:04.000] [UNKNOWN] I can.
+[00:01:05.859] [UNKNOWN] I can.
+[00:01:06.859] [UNKNOWN] I can.
+[00:01:07.859] [UNKNOWN] I can.
+[00:01:08.859] [UNKNOWN] I can.
+[00:01:09.859] [UNKNOWN] I can.
+[00:01:10.859] [UNKNOWN] I can.
+[00:01:11.859] [UNKNOWN] I can.
+[00:01:16.700] [UNKNOWN] All right.
+[00:01:17.700] [UNKNOWN] So, in that case, I will say that their promotion is in, but most of them will not
+[00:01:24.700] [UNKNOWN] be in class next week, right?
+[00:01:26.540] [UNKNOWN] So, at 21st, I will say it that way.
+[00:01:31.890] [UNKNOWN] I will say that our class will be in two, right?
+[00:01:38.400] [UNKNOWN] Yes.
+[00:01:39.400] [UNKNOWN] So, it's going to be, yeah.
+[00:01:42.689] [UNKNOWN] Okay.
+[00:01:43.689] [UNKNOWN] All right.
+[00:01:44.689] [UNKNOWN] Okay.
+[00:01:47.060] [UNKNOWN] Thank you.
+[00:01:48.700] [UNKNOWN] But I didn't send any mail to you, okay?
+[00:01:51.239] [UNKNOWN] I mean, this one, this one, I need to take it to the register as well, and then, okay.
+[00:02:00.200] [UNKNOWN] So, when you return, and over here, if I go here, you're returning to the, to the, to the, okay.
+[00:02:24.680] [UNKNOWN] Yeah, pretty fun.
+[00:02:25.659] [UNKNOWN] All right, I think all is good.
+[00:03:08.909] [UNKNOWN] Okay, the same thing that you know, I need to report to the company.
+[00:03:23.620] [UNKNOWN] You don't have any other questions at this time?
+[00:03:29.430] [UNKNOWN] I mean, I'm just going to ask.
+[00:03:32.770] [UNKNOWN] Any other questions?
+[00:03:34.270] [UNKNOWN] Yeah, I'm just going to ask you for one question.
+[00:03:37.849] [UNKNOWN] Friday, okay, and Friday is again on this day and hour, right?
+[00:03:47.439] [UNKNOWN] And who's that for?
+[00:03:49.060] [UNKNOWN] Okay, did you get any, um, any other questions?
+[00:03:56.180] [UNKNOWN] Okay, this, um, okay.
+[00:04:07.650] [UNKNOWN] Okay, this, all right, I will send you, um, um, so, let's focus on our, uh, topic today,
+[00:04:18.600] [UNKNOWN] because I remember last.
+[00:04:21.139] [UNKNOWN] Wait.
+[00:04:22.180] [UNKNOWN] We'll discuss about the decision.
+[00:04:25.000] [UNKNOWN] Okay.
+[00:04:26.139] [UNKNOWN] I'm doing one of the, uh, two, uh, four regression problems, and classification problems.
+[00:04:40.459] [UNKNOWN] So, and that is nothing more than some of the tools, like this one.
+[00:04:46.959] [UNKNOWN] Suppose that we have some data here.
+[00:04:49.279] [UNKNOWN] So, what those are?
+[00:04:51.019] [UNKNOWN] Elan's plus A are the people.
+[00:04:53.660] [UNKNOWN] other belongs to plus b, which is negative, and then we want to know that using some of the rules,
+[00:05:04.490] [UNKNOWN] can we separate this into some segments, and each of these segments represent positive or negative.
+[00:05:17.819] [UNKNOWN] Okay? Because it is not linearly separable,
+[00:05:21.819] [UNKNOWN] we can't just say, okay, let's take one line like this, and everything above this is going to be positive, others negative.
+[00:05:31.819] [UNKNOWN] We need to have more boundaries. Because we have more boundaries, that means that we need more branches.
+[00:05:41.649] [UNKNOWN] If there was only one line, that was only two branches.
+[00:05:46.649] [UNKNOWN] If it's greater than, for example, b1, all is positive, others negative.
+[00:05:51.649] [UNKNOWN] So that we solve two branches.
+[00:05:53.649] [UNKNOWN] But right now, we see that it's more complicated.
+[00:05:57.649] [UNKNOWN] That means that it's going to have more branches.
+[00:06:01.800] [UNKNOWN] And if we continue each of these branches, again, it leads to plus or minus, as if it were 0.
+[00:06:09.250] [UNKNOWN] So because we have six rows here, that means that we have six, let's say, divisions.
+[00:06:18.079] [UNKNOWN] Divisions of the columns.
+[00:06:22.740] [UNKNOWN] So this is an example of the classification problem.
+[00:06:25.740] [UNKNOWN] So regression problems also.
+[00:06:27.740] [UNKNOWN] You can...
+[00:06:28.740] [UNKNOWN] You can apply similar, let's say, idea.
+[00:06:34.740] [UNKNOWN] Okay?
+[00:06:38.300] [UNKNOWN] And so the question here is that how we can construct a decision tree.
+[00:06:55.220] [UNKNOWN] Okay?
+[00:06:56.220] [UNKNOWN] So the prediction in decision tree is easy.
+[00:07:00.220] [UNKNOWN] If you have, for example, one of these points, we just need to pass it through this tree.
+[00:07:05.220] [UNKNOWN] And it leads to one of these paths.
+[00:07:08.220] [UNKNOWN] All right?
+[00:07:09.220] [UNKNOWN] So we probably won't need it.
+[00:07:10.220] [UNKNOWN] But all of these have created this decision tree.
+[00:07:13.220] [UNKNOWN] So that's the major question we want to answer here.
+[00:07:18.449] [UNKNOWN] Okay?
+[00:07:19.449] [UNKNOWN] So to answer that one, I seem to discuss about this one last week.
+[00:07:26.449] [UNKNOWN] I can get back to this if you like it.
+[00:07:30.449] [UNKNOWN] It's a good question.
+[00:07:32.449] [UNKNOWN] But for now, let's focus on the classification problems.
+[00:07:36.449] [UNKNOWN] There.
+[00:07:37.540] [UNKNOWN] Okay?
+[00:07:38.990] [UNKNOWN] So we have a concept.
+[00:07:41.990] [UNKNOWN] So the question here is that how you can construct this decision tree.
+[00:07:48.660] [UNKNOWN] In other words, which condition in each branch in a class one.
+[00:07:54.660] [UNKNOWN] Why, for example?
+[00:07:56.660] [UNKNOWN] Any questions?
+[00:07:59.019] [UNKNOWN] Any questions?
+[00:08:03.990] [UNKNOWN] Okay.
+[00:08:07.420] [UNKNOWN] So in other words, if there's any questions, just ask about me.
+[00:08:12.519] [UNKNOWN] So you want to know that one.
+[00:08:20.220] [UNKNOWN] You want to know that why, for example, we have conditions like x1 less than b1 here.
+[00:08:26.410] [UNKNOWN] Why it's not x2 less than b2?
+[00:08:29.699] [UNKNOWN] Okay?
+[00:08:30.699] [UNKNOWN] You want to answer that.
+[00:08:31.699] [UNKNOWN] To answer that, if you're in the classification problem, you need to understand two concepts.
+[00:08:41.690] [UNKNOWN] One is called entropy.
+[00:08:47.250] [UNKNOWN] And the other one is called information gain.
+[00:09:05.970] [UNKNOWN] So we have entropy.
+[00:09:08.220] [UNKNOWN] And we have information gain.
+[00:09:12.669] [UNKNOWN] Okay?
+[00:09:13.669] [UNKNOWN] So what is that?
+[00:09:16.120] [UNKNOWN] So entropy is a part of information gain.
+[00:09:20.309] [UNKNOWN] You just need to understand what is entropy.
+[00:09:23.309] [UNKNOWN] Okay?
+[00:09:24.889] [UNKNOWN] So entropy is a metric for let's say, yeah, it's a metric like variance.
+[00:09:36.519] [UNKNOWN] Okay?
+[00:09:38.159] [UNKNOWN] So we know that in variance, what does that mean?
+[00:09:42.090] [UNKNOWN] It shows that how much our data is scripted.
+[00:09:46.090] [UNKNOWN] The data over on, like you told each other, the variance is like a small number.
+[00:09:54.379] [UNKNOWN] The data propagates.
+[00:09:56.759] [UNKNOWN] It's over here.
+[00:09:57.759] [UNKNOWN] It's over here.
+[00:09:58.759] [UNKNOWN] Right?
+[00:09:59.759] [UNKNOWN] The variance of our data is finite.
+[00:10:01.759] [UNKNOWN] For example, suppose that we have a distance.
+[00:10:04.759] [UNKNOWN] Like if it's corner around the point.
+[00:10:09.019] [UNKNOWN] Like a, I don't know.
+[00:10:11.019] [UNKNOWN] Let's say something.
+[00:10:12.019] [UNKNOWN] Around one point.
+[00:10:13.019] [UNKNOWN] That means that variance is lower.
+[00:10:14.179] [UNKNOWN] But suppose that it out propagated.
+[00:10:15.179] [UNKNOWN] We have some here, some here, some here.
+[00:10:16.529] [UNKNOWN] Right?
+[00:10:17.529] [UNKNOWN] So that means variance is higher.
+[00:10:18.529] [UNKNOWN] So we have similar concept, which is called entropy.
+[00:10:19.529] [UNKNOWN] And the higher entropy, like if you look at this figure, which is in the bottom of the
+[00:10:39.549] [UNKNOWN] slide.
+[00:10:40.549] [UNKNOWN] Okay?
+[00:10:41.549] [UNKNOWN] So when the points are propagated, the one which I'm talking on the right-hand side,
+[00:10:47.549] [UNKNOWN] you see the points are propagated, distributed all around, right?
+[00:10:52.549] [UNKNOWN] All around the new space.
+[00:10:54.679] [UNKNOWN] So that means that our entropy here is higher.
+[00:10:58.870] [UNKNOWN] But if the points are close to each other, the one which is on the left side, that means
+[00:11:03.870] [UNKNOWN] that entropy is lower.
+[00:11:06.870] [UNKNOWN] In other words, the points are close to each other, similar to each other.
+[00:11:11.870] [UNKNOWN] Okay?
+[00:11:12.870] [UNKNOWN] And the one which is in the middle is that, like, something, let's say, the middle of
+[00:11:22.899] [UNKNOWN] entropy.
+[00:11:23.899] [UNKNOWN] Okay?
+[00:11:24.899] [UNKNOWN] So having this idea, first thing we need to know that what is the formula for entropy.
+[00:11:36.159] [UNKNOWN] This is the formula for entropy.
+[00:11:39.190] [UNKNOWN] Okay?
+[00:11:40.190] [UNKNOWN] To explain that one, I want to go with one example.
+[00:11:45.830] [UNKNOWN] But, like, suppose that you have two classes.
+[00:11:53.470] [UNKNOWN] One class is plus, one is minus.
+[00:11:56.659] [UNKNOWN] Okay?
+[00:11:57.659] [UNKNOWN] So once you need to calculate the entropy there, you need to know that what is the probability
+[00:12:06.860] [UNKNOWN] of positives.
+[00:12:07.860] [UNKNOWN] It is called P of positive.
+[00:12:11.019] [UNKNOWN] And you multiply that number by the log of that number.
+[00:12:14.019] [UNKNOWN] For example, if you have the data set.
+[00:12:17.659] [UNKNOWN] 50% is positive, 50% is negative.
+[00:12:20.659] [UNKNOWN] So its P is going to be 0.5.
+[00:12:28.740] [UNKNOWN] 0.5 times log of 0.5 for positive.
+[00:12:35.279] [UNKNOWN] Plus, for negative, again, it's going to be 0.5 log of 0.5.
+[00:12:42.600] [UNKNOWN] Then you sum up this thing.
+[00:12:45.820] [UNKNOWN] Okay?
+[00:12:46.820] [UNKNOWN] So we treat it as a value of one here.
+[00:12:50.049] [UNKNOWN] Okay?
+[00:12:51.049] [UNKNOWN] So when the value is one, an entropy value could be between 0 and 1.
+[00:12:58.480] [UNKNOWN] So when the value is one, what does it show?
+[00:13:01.899] [UNKNOWN] The data are not close to each other.
+[00:13:07.649] [UNKNOWN] It's a 50-50.
+[00:13:08.649] [UNKNOWN] We have some points here, we have some points here.
+[00:13:11.779] [UNKNOWN] They are not similar to each other.
+[00:13:13.779] [UNKNOWN] In other words, it's the real thing.
+[00:13:15.779] [UNKNOWN] Whenever the entropy is closer, I mean, the points are closer, this formula would be something
+[00:13:25.860] [UNKNOWN] like 0.
+[00:13:26.860] [UNKNOWN] Suppose that you have, again, two classes.
+[00:13:31.860] [UNKNOWN] You have 100 data points.
+[00:13:34.899] [UNKNOWN] All of them are positive.
+[00:13:36.899] [UNKNOWN] You don't have any negative.
+[00:13:39.340] [UNKNOWN] Then what is the probability of positives?
+[00:13:42.860] [UNKNOWN] What is the probability of the points being positive?
+[00:13:46.860] [UNKNOWN] All the points are positive.
+[00:13:50.620] [UNKNOWN] Right?
+[00:13:51.620] [UNKNOWN] What is the probability of positives?
+[00:13:53.620] [UNKNOWN] One.
+[00:13:54.710] [UNKNOWN] What is the probability of negative?
+[00:13:58.580] [UNKNOWN] Zero.
+[00:13:59.580] [UNKNOWN] Zero.
+[00:14:00.580] [UNKNOWN] We don't have any points.
+[00:14:01.580] [UNKNOWN] I know that.
+[00:14:02.580] [UNKNOWN] Okay.
+[00:14:03.799] [UNKNOWN] So then, if you apply that formula, it's going to be T of positive, which is 1, and
+[00:14:09.799] [UNKNOWN] our log of 1.
+[00:14:12.860] [UNKNOWN] Log of 1 is, what is the log of 1 in this two?
+[00:14:18.700] [UNKNOWN] Zero.
+[00:14:19.700] [UNKNOWN] So this one times this one is going to be zero.
+[00:14:23.700] [UNKNOWN] For negative, we know that probability is zero.
+[00:14:27.789] [UNKNOWN] Zero times log of 2.
+[00:14:29.789] [UNKNOWN] Zero.
+[00:14:30.789] [UNKNOWN] It's sum of 2.
+[00:14:31.789] [UNKNOWN] Zero.
+[00:14:33.269] [UNKNOWN] All right?
+[00:14:34.460] [UNKNOWN] What I want to mention is that entropy, lower entropy shows that new data is pure.
+[00:14:43.669] [UNKNOWN] Okay?
+[00:14:45.379] [UNKNOWN] It shows that our new data from the same class.
+[00:14:49.379] [UNKNOWN] They are pure.
+[00:14:50.379] [UNKNOWN] They are same time.
+[00:14:51.379] [UNKNOWN] If it's like going to 1, it shows that it's a 50-50.
+[00:14:55.950] [UNKNOWN] Your data is not pure.
+[00:14:57.950] [UNKNOWN] Let's say, for example, you have 80 points here in class positive.
+[00:15:06.600] [UNKNOWN] 20 points here in the negative.
+[00:15:09.600] [UNKNOWN] What's your expectation about the entropy?
+[00:15:13.340] [UNKNOWN] Do you expect something close to 1 or something close to 0?
+[00:15:17.750] [UNKNOWN] You say 80 percent, 20 percent.
+[00:15:24.690] [UNKNOWN] What's your expectation?
+[00:15:26.690] [UNKNOWN] It is like, let's say this one, 90, 10.
+[00:15:33.950] [UNKNOWN] It's close to 0.
+[00:15:37.779] [UNKNOWN] Why?
+[00:15:38.779] [UNKNOWN] Because almost your points are as pure.
+[00:15:42.779] [UNKNOWN] Right?
+[00:15:43.779] [UNKNOWN] 90 here.
+[00:15:44.779] [UNKNOWN] All this cannot.
+[00:15:45.970] [UNKNOWN] Even 80 and 20 is okay.
+[00:15:49.100] [UNKNOWN] Right?
+[00:15:50.100] [UNKNOWN] But when you say like 45, 50 points, 40, 50, 50, that means that is something half-assed.
+[00:15:58.799] [UNKNOWN] Okay?
+[00:16:00.220] [UNKNOWN] So your data is not pure.
+[00:16:02.220] [UNKNOWN] Does it make sense?
+[00:16:05.019] [UNKNOWN] So entropy and entropy shows that if you have some samples, how much is pure?
+[00:16:11.019] [UNKNOWN] Pure.
+[00:16:12.019] [UNKNOWN] Are they from the same time?
+[00:16:14.019] [UNKNOWN] Or take a look to, for example, .
+[00:16:17.019] [UNKNOWN] Okay?
+[00:16:18.019] [UNKNOWN] But for example, here, all of the data points are from the same time.
+[00:16:26.330] [UNKNOWN] That's why the entropy is going to be low.
+[00:16:36.730] [UNKNOWN] Okay, simply, entropy means purity.
+[00:16:41.980] [UNKNOWN] Low entropy means more purity in your data.
+[00:16:46.559] [UNKNOWN] Higher entropy means that your data is less pure.
+[00:16:53.029] [UNKNOWN] Okay?
+[00:16:54.129] [UNKNOWN] So.
+[00:16:55.129] [UNKNOWN] example here. I just want to show you this example. Suppose that we have two variables
+[00:17:01.419] [UNKNOWN] here. X is the major, is college major, like math, history, CS, and so forth. And Y is
+[00:17:14.269] [UNKNOWN] life because of long column. The people, for example, who study math, they like moving
+[00:17:24.660] [UNKNOWN] because of long column. So, the history guys don't move. And CS people, yes. So, major
+[00:17:35.460] [UNKNOWN] means math and CS connected to each other. So, that's why, like, okay, suppose we have
+[00:17:41.460] [UNKNOWN] a data set like this. I have one variable as X and then one variable as Y. So, I want
+[00:17:51.380] [UNKNOWN] to find entropy on Y, variable Y.
+[00:17:59.140] [UNKNOWN] How many classes do I have in variable Y or common Y or column Y? Two classes. Yes?
+[00:18:08.140] [UNKNOWN] No. Okay. Then, how many of those are yes? One, two, three, four. Automate? Yeah, automate.
+[00:18:23.150] [UNKNOWN] Okay. So, that's why. Here, Y getting yes is 0.5. Okay?
+[00:18:34.039] [UNKNOWN] So, T of Y getting yes is 0.5. T of Y getting no is 0.
+[00:18:43.900] [UNKNOWN] Is that probability of? Probability of a question, like, has a long column, is 50%.
+[00:18:56.380] [UNKNOWN] Doesn't like it, 50%. Okay? Then, entropy is going to be 1. It is possible, right? Because
+[00:19:05.950] [UNKNOWN] it's going to be 0.5, log of 0.5.
+[00:19:12.200] [UNKNOWN] Okay? And note that we have one minus here. The summation and add in multiplied by minus
+[00:19:20.940] [UNKNOWN] one. Because of that minus one, we have minus minus. Okay? So, here is getting to be 0.5
+[00:19:31.450] [UNKNOWN] because 0.5 is here and then it's going to be minus one. We multiply that one with minus
+[00:19:42.430] [UNKNOWN] one. 0.5.
+[00:19:43.430] [UNKNOWN] 0.5.
+[00:19:44.589] [UNKNOWN] 0.5.
+[00:19:45.589] [UNKNOWN] 0.5.
+[00:19:46.589] [UNKNOWN] 0.5 plus one that gets 13, right? That's infinite.
+[00:19:49.220] [UNKNOWN] So, that's straight.
+[00:19:50.220] [UNKNOWN] Right? But, 남자, on is equal to 10.
+[00:19:51.220] [UNKNOWN] 12 hours from here?
+[00:19:52.220] [UNKNOWN] What number is 30?
+[00:19:54.019] [UNKNOWN] Yes.
+[00:19:55.019] [UNKNOWN] Let's just try to get them.
+[00:19:56.019] [UNKNOWN] Okay.
+[00:19:57.019] [UNKNOWN] So, lines are ingrained here.
+[00:19:58.019] [UNKNOWN] Um yeah.
+[00:20:04.849] [UNKNOWN] What does this mean?
+[00:20:05.849] [UNKNOWN] The term that we want to use here is how much mass you spoon.
+[00:20:06.849] [UNKNOWN] He-he.
+[00:20:07.940] [UNKNOWN] Size.
+[00:20:08.940] [UNKNOWN] ize.
+[00:20:09.940] [UNKNOWN] Hmm.
+[00:20:10.940] [UNKNOWN] It means scale.
+[00:20:11.940] [UNKNOWN] Amounts.
+[00:20:12.940] [UNKNOWN] How many classes do we have?
+[00:20:13.940] [UNKNOWN] How many classes do you see here?
+[00:20:15.039] [UNKNOWN] Strategy?
+[00:20:16.039] [UNKNOWN] Three slip value, right? different values.
+[00:20:17.039] [UNKNOWN] Last.
+[00:20:18.039] [UNKNOWN] First 40 and this.
+[00:20:20.289] [UNKNOWN] Okay? So, what is the chance of storing?
+[00:20:21.289] [UNKNOWN] One, two.
+[00:20:22.509] [UNKNOWN] Right?
+[00:20:23.509] [UNKNOWN] Two out of eight.
+[00:20:24.509] [UNKNOWN] which is 25 percent for mass that is 0.5 because half of those are mass right one two three four
+[00:20:35.460] [UNKNOWN] and for cs it is again 0.25 okay so if you put all of them together i mean multiply them by
+[00:20:47.420] [UNKNOWN] their log it's going to be 1.5 i mentioned that entropy of entropy is between zero and one
+[00:20:59.730] [UNKNOWN] okay so it can be higher than what else when we have more classes it can be more than
+[00:21:08.000] [UNKNOWN] one if you have two classes it's going to be only between zero and
+[00:21:13.039] [UNKNOWN] one because here we have three classes that's why it's going above above okay
+[00:21:22.000] [UNKNOWN] so again like something higher means that your data is uh not here so what does it mean
+[00:21:31.740] [UNKNOWN] it's 1.5 it shows that in x the values are distributed between cs is for your mass it's
+[00:21:42.500] [UNKNOWN] not all of them are max or all of them are distorted right any question so what i did
+[00:22:04.240] [UNKNOWN] i considered two varieties x and y and for x and y calculated entries it gives me one for
+[00:22:19.140] [UNKNOWN] y gives me
+[00:22:20.500] [UNKNOWN] 1.5 okay so sometimes we want to we have another thing which is called conditional
+[00:22:34.029] [UNKNOWN] so what is a conditional entropy the conditional entropy means that for example we know that our x
+[00:22:43.259] [UNKNOWN] is max okay so for all the mass i want to find the entropy of y just for their mass samples okay
+[00:22:56.900] [UNKNOWN] so what does it mean it means that okay this is one mass sample this is the second one third one
+[00:23:04.339] [UNKNOWN] and fourth one okay so half of the for half of those y is yes right because you see for mass yes
+[00:23:14.849] [UNKNOWN] no no yes the entropy is entropy of y is what is one okay however note that if x is history
+[00:23:34.190] [UNKNOWN] just for history we want to calculate entropy so one two what is the entropy on y for this sample
+[00:23:47.460] [UNKNOWN] both of them is no because both of them is no then entropy is going to be zero
+[00:23:55.470] [UNKNOWN] all right so that means that it's completely pure if your if your major is 40 then all the people
+[00:24:06.539] [UNKNOWN] don't like me
+[00:24:08.299] [UNKNOWN] because of long okay for cs guys also same thing all of them uh like these because of long guys
+[00:24:20.420] [UNKNOWN] you see csps both of them is yes okay then that's why here is uh view is that completely pure
+[00:24:30.589] [UNKNOWN] okay so sometimes we use this and it is uh called traditional entropy specific means that finding
+[00:24:41.660] [UNKNOWN] entropy basis
+[00:24:43.019] [UNKNOWN] one condition. And our condition here is condition 2 power x is max. What is the entropy of that?
+[00:24:51.019] [UNKNOWN] Shows that how much is y's are pure just for mass speed. I'm talking about this, right,
+[00:25:09.019] [UNKNOWN] because I mentioned that, I mentioned that information gain, okay? So, information gain
+[00:25:19.690] [UNKNOWN] depends on the entropy. Entropy of y and condition of entropy of x. Okay? So, let me
+[00:25:28.059] [UNKNOWN] explain what does this mean. Okay. Let's decode that one. I'll explain one example.
+[00:25:35.059] [UNKNOWN] Okay. Again, entropy of y given x is that I want to predict y and I know that my input
+[00:25:58.769] [UNKNOWN] is x. Okay. Let's see that's how we can calculate entropy.
+[00:26:09.079] [UNKNOWN] Yeah. How we can calculate the entropy here. So, that's the same example, right? So, entropy
+[00:26:25.990] [UNKNOWN] of y given x, we want to calculate this one. And can you go over there? And that's, yes.
+[00:26:52.900] [UNKNOWN] Okay. So, I'm focusing on this one. This is exactly same as, like it's similar to this,
+[00:27:25.599] [UNKNOWN] but this one is the same as this one. This one is the same as this one. This one is the
+[00:27:28.390] [UNKNOWN] same as this one. Okay. So, here we know that x is one specific value. That's why
+[00:27:32.390] [UNKNOWN] it's called specific. In this example, we don't know what is the value of x. That's
+[00:27:41.099] [UNKNOWN] why for each x, like for mass, you need to find the entropy for the story. You need to
+[00:27:48.509] [UNKNOWN] find this entropy and then take the average. That's why we say entropy of y given x is
+[00:27:55.799] [UNKNOWN] the average condition of entropy. Yeah.
+[00:27:58.799] [UNKNOWN] So what does it mean? That means that, like, suppose that this X is mass. If that X is mass, then how many percent of, what is the probability of X equal mass?
+[00:28:25.500] [UNKNOWN] Yeah, 0.5, right? How come those are mass? Okay. And then, we multiply that one by entropy of Y given X equal mass. Okay?
+[00:28:47.789] [UNKNOWN] So, for all the mass guys, what is the entropy of Y? About them is no, right? Oh, sorry. Yes, no, no, yes, right back.
+[00:29:03.710] [UNKNOWN] That's what entropy is getting from. Now, suppose that rather than mass, we have the story. What is the probability of the story?
+[00:29:13.740] [UNKNOWN] Because 2 out of 8. That's why 25 percent. And then, all of this story, guys, Y is no. That means that entropy is 0.
+[00:29:32.039] [UNKNOWN] And same thing for Cs. And again, what we do, we multiply this to 0.
+[00:29:38.099] [UNKNOWN] We multiply this by this, this by this, and this one by this, and it gives you 0.5.
+[00:29:47.309] [UNKNOWN] And what this 0.5 shows, it shows that on average, because we are taking the average, right? Somehow, we are taking the average.
+[00:29:58.700] [UNKNOWN] And so, this here is 1, here is 0, here is 0. And we multiply that one by its probability, that means that we are taking the weighted average.
+[00:30:08.730] [UNKNOWN] Okay?
+[00:30:09.890] [UNKNOWN] So, that's why it's going to be 0.5 for entropy of Y given X.
+[00:30:19.619] [UNKNOWN] So far, we have discussed just about the entropy.
+[00:30:32.269] [UNKNOWN] I'm getting back to this formula.
+[00:30:35.259] [UNKNOWN] Now, we know how to calculate entropy and condition of entropy.
+[00:30:41.130] [UNKNOWN] Okay?
+[00:30:43.660] [UNKNOWN] And just, if you have these two values and do the minus, it's going to be information.
+[00:30:48.660] [UNKNOWN] So, here.
+[00:30:53.259] [UNKNOWN] You want to find the information gain of Y given X.
+[00:31:03.059] [UNKNOWN] So, that means that, what is the information gain of Y?
+[00:31:07.059] [UNKNOWN] If we calculate it here, information gain of Y, okay.
+[00:31:19.680] [UNKNOWN] This information gain of Y is 1.
+[00:31:24.349] [UNKNOWN] 1, right?
+[00:31:25.349] [UNKNOWN] Because half of 2 is 1.
+[00:31:26.349] [UNKNOWN] 0 half of 2 is 1.
+[00:31:28.349] [UNKNOWN] Okay?
+[00:31:29.380] [UNKNOWN] So, we have 1.
+[00:31:30.380] [UNKNOWN] So, an information gain of Y given X is 0.5.
+[00:31:35.700] [UNKNOWN] So, then, when you say 1 minus 0.5, it's getting back 0.5.
+[00:31:51.700] [UNKNOWN] Okay.
+[00:31:53.059] [UNKNOWN] What does it show?
+[00:31:54.059] [UNKNOWN] That shows that how much variable X is important for prediction of Y.
+[00:32:08.809] [UNKNOWN] Okay?
+[00:32:10.319] [UNKNOWN] So, if information gain is higher value, it shows that X is a predictive variable for Y.
+[00:32:19.579] [UNKNOWN] Okay?
+[00:32:20.579] [UNKNOWN] So, for example, here, take this example.
+[00:32:28.079] [UNKNOWN] This one makes the story understandable.
+[00:32:33.549] [UNKNOWN] Suppose that you want to try to predict whether someone is going to leave long.
+[00:32:40.549] [UNKNOWN] Okay?
+[00:32:41.869] [UNKNOWN] So, and then we have some features here.
+[00:32:49.200] [UNKNOWN] One of the features is hair color.
+[00:32:51.200] [UNKNOWN] Is there the leave long?
+[00:32:53.420] [UNKNOWN] It depends on hair color.
+[00:32:55.420] [UNKNOWN] Or what?
+[00:32:57.130] [UNKNOWN] Or if a person is a smoker, it's going to be an important feature for long life.
+[00:33:06.190] [UNKNOWN] Okay?
+[00:33:07.319] [UNKNOWN] Or gender is important for last digit of social insurance.
+[00:33:16.420] [UNKNOWN] So, suppose that for each of these variables, what I mean is that, like, suppose that this
+[00:33:26.109] [UNKNOWN] long life is Y, and rather than 1X, we have 1, 2, 3, 4X.
+[00:33:31.269] [UNKNOWN] Okay?
+[00:33:32.269] [UNKNOWN] And then we want to know that each of these Xs are important to predict their Y.
+[00:33:42.940] [UNKNOWN] So, in other words, which one of these features, color of hair, being a smoker or not, gender,
+[00:33:52.200] [UNKNOWN] and last digit of social insurance number, right, is important here?
+[00:33:58.200] [UNKNOWN] So, what we can do?
+[00:34:02.480] [UNKNOWN] In our data set, we have a data set.
+[00:34:05.480] [UNKNOWN] And in that data set, we calculate information given.
+[00:34:09.480] [UNKNOWN] Of course, each variable, each X, is provided this much.
+[00:34:14.800] [UNKNOWN] So, then we have 0.4 here.
+[00:34:22.039] [UNKNOWN] And this one is 0.001.
+[00:34:26.099] [UNKNOWN] What does it show?
+[00:34:28.619] [UNKNOWN] It shows that influence of this variable on the long life is more than 0.001.
+[00:34:37.300] [UNKNOWN] Okay?
+[00:34:38.300] [UNKNOWN] So, in our data set, it shows that influence of this variable on the long life is more
+[00:34:41.300] [UNKNOWN] important, more, like, is higher than the importance of this feature to predict the
+[00:34:46.550] [UNKNOWN] long life.
+[00:34:47.550] [UNKNOWN] All right?
+[00:34:49.639] [UNKNOWN] That's the point we wanted to mention.
+[00:34:53.670] [UNKNOWN] So, simply, the information here tells us how much information about Y can be contained
+[00:35:06.590] [UNKNOWN] in our variables, input variables.
+[00:35:10.679] [UNKNOWN] Okay?
+[00:35:11.679] [UNKNOWN] So, now, let's understand that why we need information gain.
+[00:35:27.579] [UNKNOWN] What is the relationship between information gain and decision tree?
+[00:35:32.579] [UNKNOWN] We can explain.
+[00:35:34.579] [UNKNOWN] Suppose that we have a data set.
+[00:35:45.440] [UNKNOWN] And you want to create some branches.
+[00:35:48.659] [UNKNOWN] In the first step, you have your data.
+[00:35:53.400] [UNKNOWN] And then you want to assign one condition.
+[00:35:56.659] [UNKNOWN] You want to decide that, okay, which condition should I consider?
+[00:35:59.690] [UNKNOWN] Is it a condition based on the care-comer, smoker, gender, or mass-physical, social,
+[00:36:05.690] [UNKNOWN] insurance?
+[00:36:06.690] [UNKNOWN] Okay?
+[00:36:07.690] [UNKNOWN] What you can do, you can calculate the information gain and check which one gives you higher
+[00:36:14.690] [UNKNOWN] information gain.
+[00:36:16.619] [UNKNOWN] In other words, the higher information gain shows that if you go based on this condition,
+[00:36:23.869] [UNKNOWN] smoker, you can calculate the information gain.
+[00:36:28.869] [UNKNOWN] Okay?
+[00:36:29.869] [UNKNOWN] So, the last step, if you go based on this condition, smoker, your data is going to
+[00:36:36.869] [UNKNOWN] be in two parts, left and right, and side.
+[00:36:40.869] [UNKNOWN] And most likely that one of this is bigger than the other one.
+[00:36:46.130] [UNKNOWN] The numbers that you're going to have here, the points that you're going to have here,
+[00:36:50.130] [UNKNOWN] are going to be bigger than this.
+[00:36:53.130] [UNKNOWN] Somehow, it's not like 50-50.
+[00:36:55.130] [UNKNOWN] It's going to be like, I don't know, like 70, probably 50, or 80, 20.
+[00:36:58.130] [UNKNOWN] So, it shows that.
+[00:36:59.130] [UNKNOWN] It shows that, yes, if you go based on this rival, your data, it's a good splitter.
+[00:37:07.349] [UNKNOWN] Let's focus on the rival smoker.
+[00:37:10.349] [UNKNOWN] Maybe in the next step, you'd better to rather than smoker give you the haircut or let's say gender, okay?
+[00:37:21.469] [UNKNOWN] But that depends.
+[00:37:22.469] [UNKNOWN] After split, your data is different from your original data because some of those are right,
+[00:37:29.570] [UNKNOWN] some of those are left.
+[00:37:33.909] [UNKNOWN] Okay.
+[00:37:52.099] [UNKNOWN] Okay.
+[00:37:53.099] [UNKNOWN] Let's get back to this again.
+[00:37:56.289] [UNKNOWN] Intuitively, we understood that why we need information gain.
+[00:38:03.739] [UNKNOWN] I want to focus on this formula as well to connect them to my point.
+[00:38:15.559] [UNKNOWN] So suppose that you have initial data set.
+[00:38:21.059] [UNKNOWN] Some of those are positive, some of those are negative, okay?
+[00:38:25.639] [UNKNOWN] And you have initial data set.
+[00:38:26.639] [UNKNOWN] You have one variance or let's say one variability inside of that data, okay?
+[00:38:36.889] [UNKNOWN] So rather than variability, we have entropy.
+[00:38:43.780] [UNKNOWN] If your initial data has higher entropy, that means that it's variable, okay?
+[00:38:55.760] [UNKNOWN] So then you want to understand.
+[00:38:59.789] [UNKNOWN] If I have that data set.
+[00:39:01.920] [UNKNOWN] And then I put one condition, how much that condition can reduce entropy, initial entropy.
+[00:39:09.920] [UNKNOWN] So if it can reduce too much information gain of Y given that variable, that condition
+[00:39:19.489] [UNKNOWN] is going to be bigger.
+[00:39:21.489] [UNKNOWN] That means that the entropy of Y minus S1 is going to be bigger.
+[00:39:30.090] [UNKNOWN] I think that I can bring an example here.
+[00:40:04.230] [UNKNOWN] I think we have an example here.
+[00:40:12.539] [UNKNOWN] So suppose that we have a data set like this, okay?
+[00:40:22.469] [UNKNOWN] So we have six emails, one to six.
+[00:40:26.469] [UNKNOWN] And for each email, we have some features like X1, X2, and X3.
+[00:40:38.630] [UNKNOWN] And there is one label.
+[00:40:40.630] [UNKNOWN] That email is .
+[00:40:42.630] [UNKNOWN] X1 means that if you see any word like 3.
+[00:40:47.760] [UNKNOWN] In the email, most likely it's going to be .
+[00:40:52.880] [UNKNOWN] Does it have any attachment or sender is from your contacts or not?
+[00:41:02.920] [UNKNOWN] Okay?
+[00:41:03.920] [UNKNOWN] So we have different permutations here or different, let's say, combinations.
+[00:41:08.920] [UNKNOWN] And you see that, okay, if there is a word of 3, this path.
+[00:41:18.170] [UNKNOWN] If it's not a word of 3, that depends.
+[00:41:22.260] [UNKNOWN] Okay.
+[00:41:23.260] [UNKNOWN] If you have attachment and you know that person, it is not spam.
+[00:41:29.809] [UNKNOWN] Okay?
+[00:41:30.809] [UNKNOWN] So I want to see that.
+[00:41:34.099] [UNKNOWN] Can I create a decision tree or some rules based on this data set?
+[00:41:41.179] [UNKNOWN] Okay.
+[00:41:42.179] [UNKNOWN] So we know that each variable here has two values.
+[00:41:49.500] [UNKNOWN] Is it free or not?
+[00:41:53.199] [UNKNOWN] Is it attachment or not?
+[00:41:56.260] [UNKNOWN] And that's fine.
+[00:41:57.539] [UNKNOWN] And that's fine in the contact form.
+[00:42:00.539] [UNKNOWN] Okay?
+[00:42:01.539] [UNKNOWN] So then I want to know that which one is most important for spam.
+[00:42:08.900] [UNKNOWN] Okay?
+[00:42:12.179] [UNKNOWN] So what I'm going to do, I'm going to exactly go and calculate information gain for target
+[00:42:27.119] [UNKNOWN] driver given X.
+[00:42:29.119] [UNKNOWN] Given each of these X.
+[00:42:31.280] [UNKNOWN] And which one is higher?
+[00:42:33.280] [UNKNOWN] I use that control by speed.
+[00:42:35.280] [UNKNOWN] Because I know that if I go based on that speed, it makes more field data on the left
+[00:42:41.280] [UNKNOWN] hand side.
+[00:42:42.570] [UNKNOWN] Okay?
+[00:42:43.570] [UNKNOWN] So that's why.
+[00:42:44.699] [UNKNOWN] Like, the first thing is that because of this, I need to calculate the information gain of
+[00:42:53.949] [UNKNOWN] Y first.
+[00:42:54.949] [UNKNOWN] And then calculate information gain of Y given one of these variables.
+[00:43:01.340] [UNKNOWN] Okay?
+[00:43:02.590] [UNKNOWN] So any questions so far?
+[00:43:03.590] [UNKNOWN] Anyone following me?
+[00:43:07.920] [UNKNOWN] Yeah?
+[00:43:08.920] [UNKNOWN] Okay.
+[00:43:15.230] [UNKNOWN] So the first thing is that for target driver based on this, first I need to calculate
+[00:43:24.780] [UNKNOWN] the entry.
+[00:43:25.780] [UNKNOWN] So what is the entry for target driver?
+[00:43:26.869] [UNKNOWN] FF, right?
+[00:43:28.380] [UNKNOWN] F yes?
+[00:43:29.380] [UNKNOWN] F no?
+[00:43:30.380] [UNKNOWN] And what is entry?
+[00:43:32.789] [UNKNOWN] One.
+[00:43:33.789] [UNKNOWN] One.
+[00:43:34.789] [UNKNOWN] Okay.
+[00:43:36.239] [UNKNOWN] That's what I'm going to do.
+[00:43:37.239] [UNKNOWN] And then I'm going to calculate the entry for target driver based on this.
+[00:43:38.239] [UNKNOWN] So what is the entry for target driver based on this?
+[00:43:41.639] [UNKNOWN] One.
+[00:43:42.639] [UNKNOWN] One.
+[00:43:43.769] [UNKNOWN] One.
+[00:43:44.769] [UNKNOWN] One.
+[00:43:45.769] [UNKNOWN] One.
+[00:43:46.960] [UNKNOWN] One.
+[00:43:47.960] [UNKNOWN] One.
+[00:43:48.989] [UNKNOWN] One.
+[00:43:49.989] [UNKNOWN] One.
+[00:43:50.989] [UNKNOWN] One.
+[00:43:51.989] [UNKNOWN] One.
+[00:43:54.079] [UNKNOWN] F.
+[00:43:55.079] [UNKNOWN] F.
+[00:43:56.500] [UNKNOWN] N.
+[00:43:58.650] [UNKNOWN] F.
+[00:43:59.650] [UNKNOWN] F.
+[00:44:01.289] [UNKNOWN] N.
+[00:44:02.449] [UNKNOWN] F.
+[00:44:04.440] [UNKNOWN] F.
+[00:44:05.440] [UNKNOWN] N.
+[00:44:06.440] [UNKNOWN] F.
+[00:44:07.440] [UNKNOWN] F.
+[00:44:08.440] [UNKNOWN] K.
+[00:44:09.440] [UNKNOWN] N.
+[00:44:10.440] [UNKNOWN] F.
+[00:44:11.630] [UNKNOWN] F.
+[00:44:12.630] [UNKNOWN] N.
+[00:44:13.630] [UNKNOWN] N.
+[00:44:14.630] [UNKNOWN] N.
+[00:44:15.630] [UNKNOWN] F.
+[00:44:17.369] [UNKNOWN] So what is the entry?
+[00:44:18.369] [UNKNOWN] Oh.
+[00:44:19.369] [UNKNOWN] So this one is the entry for target driver based on this.
+[00:44:22.389] [UNKNOWN] F F.
+[00:44:23.389] [UNKNOWN] N.
+[00:44:24.389] [UNKNOWN] N.
+[00:44:26.610] [UNKNOWN] what is the importance of each of these features, for what, okay?
+[00:44:32.610] [UNKNOWN] So that's why we need to calculate entropy, entropy of each variable,
+[00:44:41.760] [UNKNOWN] entropy of y having each of these variables, right?
+[00:44:46.059] [UNKNOWN] Like something like this, information gain of y given x.
+[00:44:52.559] [UNKNOWN] And for that one, I need entropy of y given x.
+[00:44:56.960] [UNKNOWN] I already calculated this.
+[00:44:59.059] [UNKNOWN] I don't need to recalculate.
+[00:45:01.460] [UNKNOWN] But for each of the columns, x, variables, these variables, I need this, okay?
+[00:45:09.139] [UNKNOWN] So let's calculate based on the, first, based on the three columns, okay?
+[00:45:24.300] [UNKNOWN] The name contains three columns, okay?
+[00:45:27.400] [UNKNOWN] So for that one, what I need,
+[00:45:34.840] [UNKNOWN] I need to know what is the entropy.
+[00:45:36.139] [UNKNOWN] Okay? So for that one, what I need, I need to know what is the entropy.
+[00:45:36.239] [UNKNOWN] So for that one, what I need, I need to know what is the entropy of y given x, okay?
+[00:45:40.920] [UNKNOWN] So, and y given x, nothing more than this, okay?
+[00:45:51.760] [UNKNOWN] So x1 is this one.
+[00:45:54.760] [UNKNOWN] So entropy of y given x1 is going to be zero.
+[00:46:03.869] [UNKNOWN] The reason is that, because the reason is that this calculation is that log of each of entropy's definition.
+[00:46:28.659] [UNKNOWN] Let's get back to it.
+[00:46:29.659] [UNKNOWN] The reason is that this calculation is that log of each of entropy's definition.
+[00:46:32.500] [UNKNOWN] So entropy's definition is, yeah, probability times log of probability, okay?
+[00:46:48.570] [UNKNOWN] So then we have 0.5 here, and log of 0.5 is zero, okay?
+[00:47:03.440] [UNKNOWN] And then we have 0.5 here, log of 0.5 is here.
+[00:47:11.050] [UNKNOWN] So that's why it's clear.
+[00:47:14.469] [UNKNOWN] It's getting to be zero.
+[00:47:17.679] [UNKNOWN] So if you calculate the information gain based on x1,
+[00:47:22.429] [UNKNOWN] it's going to be information, sorry, entropy of y, which is 1, minus this one.
+[00:47:35.250] [UNKNOWN] And if we take it, okay?
+[00:47:38.280] [UNKNOWN] So what does it show?
+[00:47:40.679] [UNKNOWN] It shows that if you go based on this, the entropy, the information gain is 1.
+[00:47:54.000] [UNKNOWN] Let's calculate for this one.
+[00:47:55.800] [UNKNOWN] Now, if you do the same calculation, it's going to give you information gain of zero.
+[00:48:02.940] [UNKNOWN] Because I see that, like, all the yes leads to yes.
+[00:48:08.460] [UNKNOWN] All the no leads to no.
+[00:48:11.090] [UNKNOWN] But here, no, yes, yes, yes, no, yes, right?
+[00:48:15.889] [UNKNOWN] It's not clear.
+[00:48:17.389] [UNKNOWN] This one is completely uncertain, okay?
+[00:48:22.780] [UNKNOWN] So I don't know that what is the impact of this on this.
+[00:48:25.679] [UNKNOWN] So I don't know that.
+[00:48:25.780] [UNKNOWN] So I don't know that what is the impact of this on this.
+[00:48:26.280] [UNKNOWN] So I don't know that what is the impact of this on this.
+[00:48:26.780] [UNKNOWN] This one. That's why here, after calculation, you're going to see that information is 0.
+[00:48:35.130] [UNKNOWN] The second column is 0.
+[00:48:37.130] [UNKNOWN] For the third column, what I see is that, again, no yes, no yes, no yes, yes, no yes, no yes, no.
+[00:48:46.289] [UNKNOWN] So, whenever this one is no, this one is yes.
+[00:48:50.320] [UNKNOWN] Okay? That means that this one is also should have higher information gain.
+[00:48:55.320] [UNKNOWN] Because it is, it's, there is a federated relationship between x3 and 1.
+[00:49:01.699] [UNKNOWN] And so if you calculate for x3, its information gain is 0.
+[00:49:07.699] [UNKNOWN] Okay? Then, now, for the first part of decision tree,
+[00:49:15.949] [UNKNOWN] I can use x1, or I can use x3.
+[00:49:23.010] [UNKNOWN] Which one is better? It's the tie.
+[00:49:28.019] [UNKNOWN] So you can go based on the first column or third column.
+[00:49:36.300] [UNKNOWN] They have both in fact. Okay?
+[00:49:39.429] [UNKNOWN] So, you see that both of them have the highest information gain.
+[00:49:46.739] [UNKNOWN] So, and it's tie.
+[00:49:49.739] [UNKNOWN] Let's, okay. We decided to go based on the contents tree.
+[00:50:01.730] [UNKNOWN] Okay?
+[00:50:06.309] [UNKNOWN] One time in.
+[00:50:07.309] [UNKNOWN] In this case, what I mean is this.
+[00:50:30.579] [UNKNOWN] You are in the first condition.
+[00:50:33.829] [UNKNOWN] Okay? And the first condition is this one.
+[00:50:39.300] [UNKNOWN] Is x1, x1 is, is yes or no?
+[00:50:55.760] [UNKNOWN] Okay? If it's yes or no, I mean that, suppose that we have x1, x2, and x3
+[00:51:09.829] [UNKNOWN] in the root of this decision tree.
+[00:51:11.829] [UNKNOWN] Which one is more important based on the calculation?
+[00:51:16.150] [UNKNOWN] Just think that we found this feature as gives us more information gain.
+[00:51:26.489] [UNKNOWN] x1, x2, and x3.
+[00:51:29.550] [UNKNOWN] There is a, there is a tie between x1 and x3.
+[00:51:33.550] [UNKNOWN] So I can take x1, 4.
+[00:51:35.550] [UNKNOWN] I can take x2.
+[00:51:38.739] [UNKNOWN] I don't need this one in the system.
+[00:51:42.380] [UNKNOWN] So, let's take x2.
+[00:51:45.920] [UNKNOWN] So, I have two branch here.
+[00:51:51.960] [UNKNOWN] One branch is yes.
+[00:51:55.719] [UNKNOWN] And the other one is no.
+[00:52:02.619] [UNKNOWN] Okay?
+[00:52:03.820] [UNKNOWN] So, if I go based on this branch, I'm going to have some samples here and some samples here.
+[00:52:16.780] [UNKNOWN] Okay?
+[00:52:18.780] [UNKNOWN] So, for x1 equals yes, I have emails 1, 2, 3.
+[00:52:34.300] [UNKNOWN] And for the second one, I have emails 4 to 5.
+[00:52:38.300] [UNKNOWN] Okay?
+[00:52:40.389] [UNKNOWN] So, I'm going to have three samples here and then three samples here.
+[00:52:55.900] [UNKNOWN] Okay?
+[00:52:59.300] [UNKNOWN] So, here is sample 1, 2, 3.
+[00:53:05.300] [UNKNOWN] And this one is 4, 2.
+[00:53:08.420] [UNKNOWN] Okay.
+[00:53:11.860] [UNKNOWN] What do I need to do?
+[00:53:14.110] [UNKNOWN] In the next step, I need to take either of these ones.
+[00:53:20.300] [UNKNOWN] And try to split that one as well.
+[00:53:23.329] [UNKNOWN] So, I can...
+[00:53:24.329] [UNKNOWN] What I mean here is that...
+[00:53:26.329] [UNKNOWN] So, for the sample 1 to 3, I want to know that which condition is important.
+[00:53:33.650] [UNKNOWN] Is it x1, x2, or x3?
+[00:53:38.650] [UNKNOWN] Note that rather than six samples, right now I have three samples.
+[00:53:45.579] [UNKNOWN] What I need to know...
+[00:53:46.579] [UNKNOWN] I need to know that what is the importance of...
+[00:53:50.829] [UNKNOWN] x1.
+[00:53:52.090] [UNKNOWN] Because we have already used x1, we don't need that one.
+[00:53:57.409] [UNKNOWN] Let's focus on x2 and x3.
+[00:54:01.500] [UNKNOWN] Sometimes we can consider x1 as well.
+[00:54:04.500] [UNKNOWN] But let's say I'm just focusing on x2 and x3.
+[00:54:08.630] [UNKNOWN] So, here I want to know that which one is important.
+[00:54:12.630] [UNKNOWN] x2 or x3 to predict the y.
+[00:54:16.630] [UNKNOWN] Okay?
+[00:54:17.860] [UNKNOWN] So, 1 to 3, our y is...
+[00:54:20.860] [UNKNOWN] 1 to 3 is always a stamp.
+[00:54:25.809] [UNKNOWN] Okay?
+[00:54:26.809] [UNKNOWN] So, because this one is always a stamp and this guy is always not a stamp,
+[00:54:40.929] [UNKNOWN] we don't need to continue with it.
+[00:54:43.929] [UNKNOWN] Because now it's completely clear.
+[00:54:47.059] [UNKNOWN] If x1 is yes, those are stamps.
+[00:54:51.119] [UNKNOWN] Not, those are not stamps.
+[00:54:54.599] [UNKNOWN] Right?
+[00:54:55.599] [UNKNOWN] Not sure.
+[00:54:56.599] [UNKNOWN] But if we didn't have...
+[00:54:57.599] [UNKNOWN] If we have some variable in this side here, we need to continue.
+[00:55:00.599] [UNKNOWN] That is for this subset.
+[00:55:02.599] [UNKNOWN] I need to see that which feature is important.
+[00:55:06.599] [UNKNOWN] The same thing here.
+[00:55:10.789] [UNKNOWN] So, I have in my right software
+[00:55:14.789] [UNKNOWN] I have some data from the same time.
+[00:55:18.789] [UNKNOWN] So, that's why we can
+[00:55:31.019] [UNKNOWN] finish here. Otherwise, we can recursively
+[00:55:35.750] [UNKNOWN] continue. Suppose I write the next one, I
+[00:55:42.340] [UNKNOWN] go with x3, which is 5, right? So,
+[00:55:46.340] [UNKNOWN] if we do like that one, again,
+[00:56:00.840] [UNKNOWN] 4, 5, 6 is going to be on the left, and 1, 2, 3
+[00:56:04.840] [UNKNOWN] is going to be on the right. So,
+[00:56:08.940] [UNKNOWN] again, I don't need to repeat. So,
+[00:56:16.650] [UNKNOWN] what does it show? It shows that if you have your data
+[00:56:20.650] [UNKNOWN] splitting on x1 and x3 is the
+[00:56:26.659] [UNKNOWN] best one, because it's written with few classes.
+[00:56:30.659] [UNKNOWN] So, positive or negative. If you go based on x2,
+[00:56:34.949] [UNKNOWN] it doesn't reduce the uncertainty. Because if you go
+[00:56:39.780] [UNKNOWN] based on the x2, maybe on the
+[00:56:44.010] [UNKNOWN] left side and the right side, you might have mixed all
+[00:56:48.010] [UNKNOWN] positive and negative. Then, we need to
+[00:56:52.300] [UNKNOWN] put that top sample in that
+[00:56:56.300] [UNKNOWN] input condition gives you
+[00:57:00.739] [UNKNOWN] better information.
+[00:57:12.230] [UNKNOWN] Okay. So, let's assume that rather than x1,
+[00:57:22.309] [UNKNOWN] we select the x2 here. Okay?
+[00:57:28.360] [UNKNOWN] Rather than x1, we select the x2. What's going to happen?
+[00:57:33.099] [UNKNOWN] So, if x2 is a yes,
+[00:57:46.309] [UNKNOWN] yes, I have two samples here, which is
+[00:57:53.960] [UNKNOWN] the original, and
+[00:57:58.980] [UNKNOWN] 2 and 4. 2 and 4. Otherwise,
+[00:58:04.840] [UNKNOWN] it's no. I'm going to have four samples here,
+[00:58:09.030] [UNKNOWN] and that's 1, 2,
+[00:58:13.699] [UNKNOWN] sorry, 1, 3, and 6. Okay.
+[00:58:21.289] [UNKNOWN] While we locate, we check this top sample.
+[00:58:26.019] [UNKNOWN] Okay. So, 2 and 4. When it's 2
+[00:58:32.489] [UNKNOWN] and 4, one of those is a yes, one of those
+[00:58:38.789] [UNKNOWN] is not a yes. I need to, for this one,
+[00:58:43.110] [UNKNOWN] I need to again split.
+[00:58:48.389] [UNKNOWN] Okay? It is not a yes. For these four samples,
+[00:58:53.260] [UNKNOWN] no. 1 is a yes, 3 is
+[00:58:57.699] [UNKNOWN] a yes, 5 is no, 6 is no.
+[00:59:01.900] [UNKNOWN] It may happen. I need to split these samples.
+[00:59:07.269] [UNKNOWN] Okay? What does it show? You see that
+[00:59:14.219] [UNKNOWN] if I, if I use the x, why I use
+[00:59:18.309] [UNKNOWN] the x3 here, rather than x2? Because if I use
+[00:59:28.420] [UNKNOWN] x2, still these are uncertain. I need to
+[00:59:32.420] [UNKNOWN] do further screens. So, and my decision
+[00:59:36.900] [UNKNOWN] is going to be legal. So, but the best choice was going based on
+[00:59:42.059] [UNKNOWN] x1, 4. Okay? So, we then based on
+[00:59:56.010] [UNKNOWN] x2, for any reason.
+[00:59:58.010] [UNKNOWN] I have two samples here, four samples here. So, what I need to do
+[01:00:02.199] [UNKNOWN] is just check that.
+[01:00:06.199] [UNKNOWN] And it says it will continue. Until all
+[01:00:10.199] [UNKNOWN] the, all the, let's say, leaves from the
+[01:00:15.739] [UNKNOWN] same type. Then you don't need to continue. Make sense?
+[01:00:20.920] [UNKNOWN] This is how you construct decision tree. Okay?
+[01:00:33.750] [UNKNOWN] So, you take over initial data set. And check that
+[01:00:42.650] [UNKNOWN] what is the importance of each feature on
+[01:00:46.650] [UNKNOWN] target value. Using the information here.
+[01:00:52.659] [UNKNOWN] Which one gives you higher value? We use that one as
+[01:00:56.920] [UNKNOWN] the statement. Because we know that if we go based on that one, our
+[01:01:01.210] [UNKNOWN] right and left subtrees is going to be
+[01:01:05.210] [UNKNOWN] 40. Right? Yeah. It's going to be
+[01:01:11.929] [UNKNOWN] 30. Here. And then, for left and right,
+[01:01:18.809] [UNKNOWN] we continue. This is stopping condition. Okay?
+[01:01:26.010] [UNKNOWN] Here. So, this is stopping condition of constructing
+[01:01:31.480] [UNKNOWN] decision tree. You don't have, you don't have
+[01:01:43.380] [UNKNOWN] any point, or data point
+[01:01:48.280] [UNKNOWN] in your subtrees. All of them are from the
+[01:01:52.280] [UNKNOWN] same type. This one is pure, this one is pure. Then you don't
+[01:01:58.650] [UNKNOWN] need to continue. What if I have too much data? And
+[01:02:05.079] [UNKNOWN] too much variables? If I have, say,
+[01:02:09.400] [UNKNOWN] 1000 records, and I
+[01:02:13.400] [UNKNOWN] have, for example, 20 features. What's going to happen?
+[01:02:18.900] [UNKNOWN] What is the challenge here? Rather than x1,
+[01:02:25.500] [UNKNOWN] x2, x3, I have 20 features.
+[01:02:29.849] [UNKNOWN] What is the first challenge? The first challenge is that rather than 3
+[01:02:40.309] [UNKNOWN] calculation, information gain, in each step
+[01:02:44.309] [UNKNOWN] I need 20. And then I need to select one object.
+[01:02:48.730] [UNKNOWN] Then, go to the next step.
+[01:02:53.559] [UNKNOWN] And in the next step, again, for subtrees left,
+[01:02:57.820] [UNKNOWN] subtrees right, I need to check the information gain
+[01:03:01.820] [UNKNOWN] of each variable. So, more variables means that
+[01:03:06.329] [UNKNOWN] decision tree will be longer. Right?
+[01:03:10.550] [UNKNOWN] Even more data.
+[01:03:16.380] [UNKNOWN] If you have more data, what's going to happen? The chance of
+[01:03:21.079] [UNKNOWN] distribution
+[01:03:26.260] [UNKNOWN] is getting higher. Right? The chance
+[01:03:30.650] [UNKNOWN] of variance is getting higher. Right? So then, when your data
+[01:03:34.650] [UNKNOWN] is varied, then your decision tree is going to be
+[01:03:38.650] [UNKNOWN] steep. That's the takeaway learning here.
+[01:03:48.409] [UNKNOWN] Whenever a number of points is higher,
+[01:03:55.059] [UNKNOWN] the number of variables is higher, most likely
+[01:03:59.059] [UNKNOWN] to get a good decision tree, you need to
+[01:04:03.190] [UNKNOWN] continue. But how much I need to continue? That's the question.
+[01:04:08.019] [UNKNOWN] The first answer is that. The stopping condition is that
+[01:04:13.429] [UNKNOWN] continue as far as all the subtrees
+[01:04:17.429] [UNKNOWN] from the same time. You don't need to speed. This is one way.
+[01:04:22.710] [UNKNOWN] The second way. The second way is that, because
+[01:04:27.480] [UNKNOWN] this one probably sometimes takes too much time, and your
+[01:04:31.480] [UNKNOWN] decision tree is getting very bigger, you say, okay,
+[01:04:35.699] [UNKNOWN] go to depth of 10. Depth of 8.
+[01:04:39.989] [UNKNOWN] Okay? That's the stopping condition. I'm cool with that. Okay.
+[01:04:44.280] [UNKNOWN] Continue up to level 10. That's it.
+[01:04:49.179] [UNKNOWN] I know that at the end, maybe it's not a perfect
+[01:04:53.239] [UNKNOWN] decision tree, but it's still good. It can split
+[01:04:57.750] [UNKNOWN] with some error. It can split
+[01:05:01.750] [UNKNOWN] our data points. Okay? That's it.
+[01:05:25.210] [UNKNOWN] Now, let's get back to the example we made
+[01:05:29.210] [UNKNOWN] last week. I just want to quickly
+[01:05:33.210] [UNKNOWN] go to what if our data is not
+[01:05:39.670] [UNKNOWN] the classification. What if our problem is
+[01:05:45.179] [UNKNOWN] a regression problem? Okay. If your problem is
+[01:05:55.800] [UNKNOWN] a regression problem,
+[01:05:57.929] [UNKNOWN] you don't need information gain. Okay? Why you don't need
+[01:06:02.630] [UNKNOWN] information gain? That's the definition of information gain.
+[01:06:08.420] [UNKNOWN] So, x. Okay? So,
+[01:06:19.980] [UNKNOWN] let's say that you want to understand what is the entropy of
+[01:06:23.980] [UNKNOWN] our target. Our target is two values. Positive
+[01:06:28.260] [UNKNOWN] and negative. How many sentences do I have here
+[01:06:34.659] [UNKNOWN] of positive and negative classes? Two, right?
+[01:06:43.980] [UNKNOWN] First class and then second class. Suppose that rather
+[01:06:49.219] [UNKNOWN] than your target is binary, right, two classes,
+[01:06:54.599] [UNKNOWN] it's a regression problem. What could be the limitation
+[01:06:58.760] [UNKNOWN] there? Your target could be any value. It's a continuous.
+[01:07:04.579] [UNKNOWN] Continuous, right? It's supposed to be a prediction of, I don't know,
+[01:07:10.760] [UNKNOWN] prices. Also prices, right? So, it's
+[01:07:14.980] [UNKNOWN] can be any number. Then
+[01:07:19.369] [UNKNOWN] x or y is unlimited.
+[01:07:23.400] [UNKNOWN] It's not binary. It's not a class. So, this formula cannot
+[01:07:27.400] [UNKNOWN] be applied. Because you need to put each of those type of
+[01:07:31.400] [UNKNOWN] outputs. You need to calculate and then solve. So, it is just useful for
+[01:07:35.940] [UNKNOWN] classification. For regression,
+[01:07:46.250] [UNKNOWN] for regression problems, for regression problems,
+[01:07:53.739] [UNKNOWN] this is the idea. Rather than entropy,
+[01:07:58.699] [UNKNOWN] we can focus on
+[01:08:00.699] [UNKNOWN] variance. So, I have some points
+[01:08:08.469] [UNKNOWN] at first. I need to check the variance of this. Rather
+[01:08:12.820] [UNKNOWN] than entropy. Just rather than
+[01:08:19.380] [UNKNOWN] entropy. So, and then
+[01:08:26.939] [UNKNOWN] what we calculate is, we calculate that each feature
+[01:08:30.939] [UNKNOWN] gives me this value of the hidden number. The variance of
+[01:08:37.850] [UNKNOWN] initial points minus variance of
+[01:08:42.069] [UNKNOWN] sub-tree and
+[01:08:47.100] [UNKNOWN] exactly similar to the definition of information gain.
+[01:08:51.159] [UNKNOWN] Information gain, we have entropy here minus
+[01:08:55.930] [UNKNOWN] entropy of y given x. And here, rather
+[01:09:00.539] [UNKNOWN] than that one, we have variance and minus variance
+[01:09:04.539] [UNKNOWN] of y given x. Okay? So, this is an example
+[01:09:09.050] [UNKNOWN] I think this one we last time discussed. But there is one example
+[01:09:20.310] [UNKNOWN] here if you want to
+[01:09:22.310] [UNKNOWN] take. In general, for regression
+[01:09:31.180] [UNKNOWN] problems, what do you need to check? You need to check, okay,
+[01:09:35.590] [UNKNOWN] I have a decision tree here. I want to select which
+[01:09:40.420] [UNKNOWN] feature I need to use. For prediction
+[01:09:44.970] [UNKNOWN] of the price house, should I go with size? Should I, number of
+[01:09:49.289] [UNKNOWN] bedrooms, number of bathrooms, or area or
+[01:09:53.289] [UNKNOWN] location? Which one? You need to calculate
+[01:09:58.119] [UNKNOWN] the impact of each x
+[01:10:00.119] [UNKNOWN] on your prediction. Which one gives you higher value
+[01:10:04.500] [UNKNOWN] for this? Which set? Take that one.
+[01:10:09.560] [UNKNOWN] In other words, if I go, for example, based on bedroom,
+[01:10:13.560] [UNKNOWN] I can split better. Majority are
+[01:10:17.939] [UNKNOWN] my, for example, my properties
+[01:10:21.939] [UNKNOWN] as bedroom, for example,
+[01:10:26.649] [UNKNOWN] greater than 3, for example.
+[01:10:32.659] [UNKNOWN] Right? Or
+[01:10:34.659] [UNKNOWN] greater than 2. So, then you can make a better
+[01:10:39.239] [UNKNOWN] split here. So, if you go based on the number of bedrooms,
+[01:10:44.140] [UNKNOWN] or maybe you can go based on the size or
+[01:10:48.140] [UNKNOWN] area or whatever. So, I think that's like, the idea is
+[01:10:52.170] [UNKNOWN] similar. Similar to what you did, but rather than
+[01:10:56.170] [UNKNOWN] information gain, you need to consider this. I see that how much
+[01:11:00.170] [UNKNOWN] reduction happens if you go based on one of these input
+[01:11:04.170] [UNKNOWN] values. If you see too much reduction in the
+[01:11:08.170] [UNKNOWN] variance, take that one. Because we are looking for that one.
+[01:11:12.260] [UNKNOWN] If the less variance means that your data cores are
+[01:11:16.779] [UNKNOWN] pure, close to each other. Okay? Same as
+[01:11:21.739] [UNKNOWN] less entropy means that
+[01:11:26.310] [UNKNOWN] your data cores are close to each other.
+[01:11:30.310] [UNKNOWN] Any questions? This is the example of the
+[01:11:45.260] [UNKNOWN] example. So, constructing this decision tree means the training of
+[01:11:57.319] [UNKNOWN] you. After you constructed this decision tree and made
+[01:12:02.760] [UNKNOWN] something like this, then you can predict for any
+[01:12:07.270] [UNKNOWN] alternative data. Maybe I have one data point, which is here.
+[01:12:11.850] [UNKNOWN] Which is here. This is not one of these data points. What I can do
+[01:12:16.619] [UNKNOWN] after training this decision tree, pass it to this,
+[01:12:20.619] [UNKNOWN] and see that which one of this acts.
+[01:12:25.189] [UNKNOWN] And it leads to positive or negative. So, training of this
+[01:12:31.750] [UNKNOWN] model means simply constructing the best
+[01:12:35.750] [UNKNOWN] decision tree. So, focus on this decision tree.
+[01:12:57.350] [UNKNOWN] I have couple of questions. Suppose that I have one data point here.
+[01:13:02.380] [UNKNOWN] Which is not positive. It is negative. I have one data point here.
+[01:13:08.739] [UNKNOWN] Or maybe one here or one here. Two data points.
+[01:13:13.800] [UNKNOWN] Okay? The others is like this one, but
+[01:13:19.819] [UNKNOWN] I have one negative here and one negative here. If I go based on this,
+[01:13:25.060] [UNKNOWN] those two negatives is going to be predicted as
+[01:13:29.189] [UNKNOWN] positive by the model. Right? So, what
+[01:13:35.180] [UNKNOWN] if I want to get those negative as correct?
+[01:13:39.369] [UNKNOWN] What I can do? I need to do more spin.
+[01:13:48.140] [UNKNOWN] Or more rules. Right? For example, I have one negative
+[01:13:52.199] [UNKNOWN] here. I need to say, okay, x1 is greater than something.
+[01:13:56.199] [UNKNOWN] x2 greater than that is negative.
+[01:14:00.260] [UNKNOWN] More rules. I need more rules. In other words, this decision tree
+[01:14:04.260] [UNKNOWN] is going to be complicated. Okay? So,
+[01:14:13.060] [UNKNOWN] the distribution of data means us that how much our decision tree
+[01:14:17.510] [UNKNOWN] is going to be complicated. But we know
+[01:14:27.210] [UNKNOWN] that those are some noises. I shouldn't see a point here.
+[01:14:32.680] [UNKNOWN] I see something here and something here.
+[01:14:36.680] [UNKNOWN] Those are noises. I can skip. I don't need to
+[01:14:41.420] [UNKNOWN] continue too much, right? Okay? Because if I continue
+[01:14:48.010] [UNKNOWN] though, I'm learning these noises as well.
+[01:14:53.159] [UNKNOWN] And this leads to overfitting. Okay?
+[01:14:58.819] [UNKNOWN] Overfitting means that I want to learn every single
+[01:15:02.819] [UNKNOWN] point. But maybe some of those points are
+[01:15:06.920] [UNKNOWN] kind of like noises here. So, I don't need to continue
+[01:15:10.920] [UNKNOWN] that. So, there are some limitations.
+[01:15:14.649] [UNKNOWN] Here. This decision tree is prone to
+[01:15:20.119] [UNKNOWN] overfitting. Okay? It can be overfitting
+[01:15:24.279] [UNKNOWN] in some cases. First of all,
+[01:15:32.500] [UNKNOWN] you have less data. You don't have too much data.
+[01:15:36.500] [UNKNOWN] Okay? You have more features.
+[01:15:42.420] [UNKNOWN] You have more features. That's one of the conditions.
+[01:15:46.970] [UNKNOWN] If you continue too much, your decision tree. Because if you have more
+[01:15:50.970] [UNKNOWN] variables, you want to see that what is the best
+[01:15:54.970] [UNKNOWN] of each case of each variable. You need to continue. And this makes your
+[01:15:58.970] [UNKNOWN] decision tree more deep. Okay?
+[01:16:04.090] [UNKNOWN] So, that's why your decision tree, your model is going to do
+[01:16:08.760] [UNKNOWN] overfitting. So, overfitting means that you are making it
+[01:16:13.689] [UNKNOWN] very, very complicated. And you don't need that much.
+[01:16:23.989] [UNKNOWN] That's why, like, first thing is that. Can I skip some of
+[01:16:27.989] [UNKNOWN] these variables? If you can do some feature reduction.
+[01:16:32.279] [UNKNOWN] For example, if you have 100 features as input
+[01:16:36.279] [UNKNOWN] and 1 as the target. If you have more features,
+[01:16:40.279] [UNKNOWN] your decision tree is going to be a long decision tree. So, what you can do
+[01:16:45.850] [UNKNOWN] at first, you reduce some of these features.
+[01:16:49.979] [UNKNOWN] From 100, reduce that 1 to 20. Okay?
+[01:16:54.460] [UNKNOWN] Then your input features is just 20.
+[01:16:58.489] [UNKNOWN] So, it helps you to reduce the size of the decision tree.
+[01:17:02.520] [UNKNOWN] And then you can train the decision tree based on
+[01:17:06.520] [UNKNOWN] just those 20 features. That's one step that you can do
+[01:17:10.649] [UNKNOWN] on the feature reduction. So, if you have more features,
+[01:17:15.539] [UNKNOWN] maybe your decision tree is
+[01:17:19.539] [UNKNOWN] going to overfit it. That's why we don't prefer
+[01:17:25.619] [UNKNOWN] to go later in the decision tree.
+[01:17:40.409] [UNKNOWN] So, this size of decision tree is called one hyperparameter here.
+[01:17:44.409] [UNKNOWN] It is something that we provide
+[01:17:48.949] [UNKNOWN] and ask the model to continue, for example,
+[01:17:52.949] [UNKNOWN] just 10 steps. Okay? It is called hyperparameter.
+[01:17:57.659] [UNKNOWN] Which hyperparameter is the optimum? You need to check.
+[01:18:02.039] [UNKNOWN] You need to check. For example, depth of 10, 11, 12.
+[01:18:06.039] [UNKNOWN] You need to check and find that. How I can check and find?
+[01:18:10.039] [UNKNOWN] I can click
+[01:18:12.779] [UNKNOWN] the decision tree of depth of n, and then apply that one on both
+[01:18:16.779] [UNKNOWN] brain and test. If they are okay, both of them are okay,
+[01:18:21.960] [UNKNOWN] I don't need to continue. Otherwise, I increase
+[01:18:25.960] [UNKNOWN] that one from 10 to 11, and then 2 and so on.
+[01:18:30.220] [UNKNOWN] It is called hyperparameter tuning.
+[01:18:36.229] [UNKNOWN] We want to know what is the best hyperparameter.
+[01:18:40.840] [UNKNOWN] Like what we had in, for example, 2 plus a
+[01:18:46.539] [UNKNOWN] number of other numbers.
+[01:18:50.539] [UNKNOWN] Let's see what it shows.
+[01:18:57.260] [UNKNOWN] If we go based on this, it is nothing more than
+[01:19:01.260] [UNKNOWN] like we have a function field sub 3.
+[01:19:05.420] [UNKNOWN] And we have a data set, which is b.
+[01:19:09.800] [UNKNOWN] What we can do, we can find this
+[01:19:13.800] [UNKNOWN] data here. If it is filling pure data, like
+[01:19:20.649] [UNKNOWN] this feature. This function returns x.
+[01:19:24.869] [UNKNOWN] Inside of that, we will calculate the information here.
+[01:19:28.970] [UNKNOWN] And which one is higher, we will base on that one.
+[01:19:33.189] [UNKNOWN] And then, it returns, let's see, sub 3
+[01:19:40.680] [UNKNOWN] and right sub 3. Okay. So, then
+[01:19:44.899] [UNKNOWN] we can apply, say,
+[01:19:51.979] [UNKNOWN] in sub 3 on that, and
+[01:19:56.300] [UNKNOWN] each time you need to check that, okay,
+[01:20:06.819] [UNKNOWN] is copying condition for left sub 3 is
+[01:20:10.819] [UNKNOWN] is met or not. Okay. If it is met,
+[01:20:16.069] [UNKNOWN] you don't need to continue. So, you see that.
+[01:20:38.090] [UNKNOWN] We have built sub 3 on all data.
+[01:20:42.119] [UNKNOWN] Sub 3 on left, data set, and
+[01:20:48.140] [UNKNOWN] we get the copying condition.
+[01:20:52.300] [UNKNOWN] And this is the copy.
+[01:20:55.060] [UNKNOWN] I think we covered
+[01:21:02.729] [UNKNOWN] pretty much everything we required here.
+[01:21:12.869] [UNKNOWN] There is something that I want to
+[01:21:14.869] [UNKNOWN] talk, and that's about the
+[01:21:16.869] [UNKNOWN] ensemble methods.
+[01:21:18.869] [UNKNOWN] Before that, let me see that.
+[01:21:24.329] [UNKNOWN] Okay. Let's focus
+[01:21:26.329] [UNKNOWN] a little bit on the features of decision tree.
+[01:21:28.329] [UNKNOWN] Why we
+[01:21:30.329] [UNKNOWN] like the decision tree?
+[01:21:32.329] [UNKNOWN] First of all, it's understandable.
+[01:21:34.329] [UNKNOWN] It's not like a black box.
+[01:21:36.329] [UNKNOWN] You see the rules.
+[01:21:38.329] [UNKNOWN] If you explain that to the business,
+[01:21:40.329] [UNKNOWN] for example, you can explain
+[01:21:42.329] [UNKNOWN] easily. If you have a case
+[01:21:44.579] [UNKNOWN] like this, this condition is greater
+[01:21:46.579] [UNKNOWN] than this. So, and
+[01:21:48.579] [UNKNOWN] the second condition is
+[01:21:50.579] [UNKNOWN] this.
+[01:21:52.579] [UNKNOWN] It's more
+[01:21:54.579] [UNKNOWN] understandable. It's interpretable.
+[01:21:56.579] [UNKNOWN] It's important.
+[01:21:58.579] [UNKNOWN] That's why the financial
+[01:22:00.579] [UNKNOWN] in these cases,
+[01:22:02.579] [UNKNOWN] decision tree is used a lot.
+[01:22:04.810] [UNKNOWN] So, it's easy to implement.
+[01:22:06.810] [UNKNOWN] If you use
+[01:22:09.319] [UNKNOWN] computational, it's not too much
+[01:22:11.319] [UNKNOWN] expensive,
+[01:22:13.319] [UNKNOWN] like, for example,
+[01:22:15.319] [UNKNOWN] black box method,
+[01:22:17.319] [UNKNOWN] like neural network.
+[01:22:21.619] [UNKNOWN] So, we know that
+[01:22:25.029] [UNKNOWN] if you continue too much,
+[01:22:27.029] [UNKNOWN] so, you're going to have the issue of
+[01:22:29.699] [UNKNOWN] overfitting. There is some
+[01:22:31.699] [UNKNOWN] ways to fill in this
+[01:22:33.699] [UNKNOWN] overfitting that
+[01:22:35.699] [UNKNOWN] I have to bring. I'm going to talk about
+[01:22:37.699] [UNKNOWN] test one and the solutions and symbol
+[01:22:39.699] [UNKNOWN] candidates. So, and
+[01:22:41.770] [UNKNOWN] you can use decision tree for both
+[01:22:43.770] [UNKNOWN] classifications.
+[01:22:46.149] [UNKNOWN] So,
+[01:22:53.720] [UNKNOWN] yeah.
+[01:23:01.479] [UNKNOWN] Okay. So, again,
+[01:23:05.720] [UNKNOWN] other characteristics. So, both
+[01:23:07.720] [UNKNOWN] classification and regression.
+[01:23:09.720] [UNKNOWN] If your feature is real value
+[01:23:11.720] [UNKNOWN] code, category code,
+[01:23:13.720] [UNKNOWN] you can use.
+[01:23:15.720] [UNKNOWN] But, if
+[01:23:17.720] [UNKNOWN] the model
+[01:23:20.069] [UNKNOWN] your features are a lot,
+[01:23:22.420] [UNKNOWN] we better not use it.
+[01:23:24.420] [UNKNOWN] Okay. So,
+[01:23:26.420] [UNKNOWN] first you need to do the
+[01:23:29.220] [UNKNOWN] feature reduction.
+[01:23:31.739] [UNKNOWN] That's why, like, for example,
+[01:23:33.739] [UNKNOWN] you have, I don't know, 1,000 features.
+[01:23:35.739] [UNKNOWN] Okay.
+[01:23:37.739] [UNKNOWN] You need to do first feature reduction.
+[01:23:39.739] [UNKNOWN] You might mistake few hundreds of
+[01:23:41.739] [UNKNOWN] features.
+[01:23:43.739] [UNKNOWN] Few hundreds of features is also
+[01:23:45.739] [UNKNOWN] not easy to find
+[01:23:47.739] [UNKNOWN] very good decision tree. Maybe
+[01:23:49.739] [UNKNOWN] 20, 30
+[01:23:51.739] [UNKNOWN] features is clear, but
+[01:23:53.739] [UNKNOWN] yeah, less than 50
+[01:23:55.739] [UNKNOWN] features. Okay.
+[01:24:01.579] [UNKNOWN] So, you have some concept
+[01:24:05.500] [UNKNOWN] which is called stopping condition
+[01:24:07.500] [UNKNOWN] and this one also helps
+[01:24:09.500] [UNKNOWN] avoid overfitting. Stopping condition
+[01:24:11.500] [UNKNOWN] means that before you get
+[01:24:13.500] [UNKNOWN] to the pure
+[01:24:15.560] [UNKNOWN] levels,
+[01:24:17.560] [UNKNOWN] stop it. You know that
+[01:24:19.979] [UNKNOWN] after, for example,
+[01:24:21.979] [UNKNOWN] 100 features are going to get
+[01:24:23.979] [UNKNOWN] your data. If you go
+[01:24:25.979] [UNKNOWN] based on that one,
+[01:24:27.979] [UNKNOWN] your model is going to be overfitting.
+[01:24:29.979] [UNKNOWN] So, stop it and keep it.
+[01:24:31.979] [UNKNOWN] Right? Your model
+[01:24:34.069] [UNKNOWN] could be a little bit
+[01:24:36.069] [UNKNOWN] simpler
+[01:24:38.460] [UNKNOWN] than before, but
+[01:24:40.460] [UNKNOWN] you will not have any
+[01:24:42.460] [UNKNOWN] problem. All right.
+[01:24:48.420] [UNKNOWN] So,
+[01:24:52.699] [UNKNOWN] I think we can go with this
+[01:24:54.699] [UNKNOWN] here.
+[01:24:58.550] [UNKNOWN] All right.
+[01:25:00.579] [UNKNOWN] Any question?
+[01:25:05.369] [UNKNOWN] Any question about decision tree?
+[01:25:18.659] [UNKNOWN] All right. Okay.
+[01:25:20.819] [UNKNOWN] So, let's take a break and then
+[01:25:22.819] [UNKNOWN] after break we can focus on assembly.
+[01:25:37.369] [UNKNOWN] Wait.
+[01:25:41.510] [UNKNOWN] .
+[01:25:50.409] [UNKNOWN] .
+[01:25:52.729] [UNKNOWN] .
+[01:25:54.949] [UNKNOWN] .
+[01:26:05.689] [UNKNOWN] .
+[01:26:10.760] [UNKNOWN] .
+[01:26:12.760] [UNKNOWN] .
+[01:26:15.590] [UNKNOWN] .
+[01:26:17.590] [UNKNOWN] .
+[01:26:19.590] [UNKNOWN] .
+[01:26:21.590] [UNKNOWN] .
+[01:26:24.170] [UNKNOWN] .
+[01:26:26.170] [UNKNOWN] .
+[01:26:28.579] [UNKNOWN] .
+[01:26:30.579] [UNKNOWN] .
+[01:26:34.579] [UNKNOWN] .
+[01:26:36.579] [UNKNOWN] .
+[01:26:38.579] [UNKNOWN] .
+[01:26:40.579] [UNKNOWN] .
+[01:26:43.260] [UNKNOWN] .
+[01:26:46.729] [UNKNOWN] .
+[01:26:49.689] [UNKNOWN] .
+[01:26:51.689] [UNKNOWN] .
+[01:26:53.850] [UNKNOWN] .
+[01:26:55.880] [UNKNOWN] .
+[01:26:58.970] [UNKNOWN] .
+[01:27:02.439] [UNKNOWN] .
+[01:27:06.300] [UNKNOWN] .
+[01:27:08.300] [UNKNOWN] .
+[01:27:12.819] [UNKNOWN] .
+[01:27:23.270] [UNKNOWN] .
+[01:27:25.270] [UNKNOWN] .
+[01:27:27.270] [UNKNOWN] .
+[01:27:29.560] [UNKNOWN] .
+[01:27:31.560] [UNKNOWN] .
+[01:27:39.100] [UNKNOWN] .
+[01:27:58.060] [UNKNOWN] .
+[01:28:00.060] [UNKNOWN] .
+[01:28:03.529] [UNKNOWN] .
+[01:28:05.529] [UNKNOWN] .
+[01:28:10.470] [UNKNOWN] .
+[01:28:13.529] [UNKNOWN] .
+[01:28:15.529] [UNKNOWN] .
+[01:28:19.529] [UNKNOWN] .
+[01:28:25.819] [UNKNOWN] .
+[01:28:32.840] [UNKNOWN] .
+[01:28:38.039] [UNKNOWN] .
+[01:28:41.829] [UNKNOWN] .
+[01:29:01.510] [UNKNOWN] .
+[01:29:03.510] [UNKNOWN] .
+[01:29:05.640] [UNKNOWN] Still, you brought so many people.
+[01:29:07.640] [UNKNOWN] You brought so many people.
+[01:29:13.060] [UNKNOWN] His wife.
+[01:29:14.060] [UNKNOWN] His wife. There are five of them.
+[01:29:16.640] [UNKNOWN] You didn't bring them.
+[01:29:19.979] [UNKNOWN] There are five of them.
+[01:29:21.979] [UNKNOWN] You brought them to the next corner.
+[01:29:23.979] [UNKNOWN] The next corner is the most dangerous.
+[01:29:25.979] [UNKNOWN] It's not easy to bring them here.
+[01:29:31.060] [UNKNOWN] I have been busy today.
+[01:29:37.539] [UNKNOWN] I don't know what I'm going to do.
+[01:29:41.039] [UNKNOWN] I don't know what I'm going to do.
+[01:29:43.039] [UNKNOWN] I want to take a shower.
+[01:29:45.039] [UNKNOWN] I'm afraid that I will feel a bit sleepy.
+[01:29:47.039] [UNKNOWN] I'm afraid that I will feel a bit sleepy.
+[01:30:39.470] [UNKNOWN] Thank you.

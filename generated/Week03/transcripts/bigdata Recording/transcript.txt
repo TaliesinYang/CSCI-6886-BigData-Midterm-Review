@@ -1,0 +1,2046 @@
+Okay.
+Are you here?
+Do we have anyone lying?
+Okay.
+You are here, right?
+Okay.
+Are you ready?
+One more.
+Let's say that you are here.
+One more.
+You are here.
+Okay.
+Do we have any?
+One more.
+What's the name?
+One more.
+One more.
+One more.
+What's the name?
+One more.
+One more.
+One more.
+One more.
+Okay.
+Keep going.
+Keep going.
+One more.
+Okay.
+Oh
+Which yeah, but I don't bring my laptops
+I
+I
+I'm quickly want to go to the next topic
+So there is one more
+computer notebook about the Pi Spark
+Okay, maybe we're gonna get back to that one later
+So for now, I'm going to the other slides
+There's a topic which is
+called plastic
+Okay, so there are a couple of initial slides
+about the machine learning
+And it's
+Frank's what we have here. I'm going to give this introduction first, maybe four or five
+slides and then I'm going to go
+focus on the
+cluster
+In general, machine learning is under the
+branch of AI
+Okay
+We have some big data and we want to see that what kind of pattern we can find inside of this data
+Okay, so
+Sometimes our data is labeled means that we have our target
+Sometimes it's not labeled. Okay, so if it's labeled data, we call that one supervised
+supervised data and the algorithm which is applied on top of that one is called supervised learning algorithm
+If our data is not labeled, we have to use unsupervised algorithm
+And one of those unsupervised algorithm is in the cluster
+For supervised algorithm, if our target is classes, there is going to be classification
+It's a float number or something like integer numbers, but unlimited numbers
+It's going to be a deviation problem
+So the majority of you would know about that one, but it's just a recall
+We have AI as a big
+set and we have machine learning and a subset of this
+Inside of machine learning we have neural network
+or deep learning. So as I mentioned, type of learning is supervised, majorly unsupervised
+Sometimes part of our data is labeled, part of that one is not labeled. It's called semi-supervised
+Another type of learning is called
+important learning
+But generally we focus on supervised and unsupervised
+We have this category. This one is not very common
+Which common is this two?
+And sometimes we focus on learning
+Okay
+In supervised learning, for example, we have some data, the blue ones
+We have here and this is the level of ice
+Okay, sea ice
+So what we see here is that whenever the years are increasing, the level of sea ice is decreasing
+This is natural
+So we have some blue points here
+So the problem here is that can you keep the function?
+To have all of this data, to cover all of this data, you might have different function
+One of those could be the screen one
+Or it could be a linear function like the red one
+Because here we want to predict the level of the sea ice
+So it's the float number, so it's regression problem
+Sometimes we want to just classify
+We have some points here
+And we want to see that can we split them into groups?
+And we are red and blue
+So we are looking for a line like this
+Which can separate our data
+This line, in other words, is a function
+We want to learn that function
+Okay
+So we have a couple of slides
+I'm not going to
+Like you can read them
+Probably in other courses
+In general
+Our focus is on the label data
+On supervised
+And we are going to focus on that one
+Yeah, let's focus here
+So what is that unsupervised learning?
+Unsupervised learning is something like this
+Suppose that we have a couple of data points
+Like this one
+Okay
+And we don't have any target here
+We don't have any label data
+Okay
+And just an example
+We have interest one on X
+And it says two people online, right?
+So for example
+This one shows that
+What kind of sport the person is interested
+And this one shows that what type of movie, for example
+The person is interested
+Okay
+And then based on that one
+We have some points here
+Okay, for example
+This one is soccer
+And the type of movie, for example
+Is a comic movie
+Or this one is
+I don't know
+Ice hockey
+And this one is
+Science fiction
+Okay, science fiction
+So suppose that we have
+This couple of data
+What is the idea here?
+The idea here is that
+We want to see that can we
+Put our fiction data
+Into some groups
+So based on the similarity
+Of the people
+Of course
+We can consider
+Something like this
+Or let's say criterion like this
+That if your points are
+Close to each other
+They should be in the same group
+Let me say
+They are close to each other
+Means that the interest
+For soccer
+And your interest for the
+Movie are close
+To each other
+Okay, so if I look at
+On this table for example
+I see that the
+Points can be one partition
+This part can be another partition
+And this part can be
+The other partition, right?
+So we call each of those as
+A cluster
+Okay, but
+In 2D it's easy
+We usually can see that
+Okay, let's take this one and one
+The other one is like this
+The other one is
+As a ten group
+But our data is not always 2D
+Right? It could be 3D
+It could be any
+Okay?
+I mean that's
+It's not always two columns
+Two features for each data
+Data point
+Maybe we have more data
+But that's why we cannot visualize
+We can visualize
+Just 2D and 3D
+More than that's what we can visualize
+We need to think about
+Automatic
+Detecting those points
+Which are close to each other
+Make sense?
+Good
+And that is called cluster algorithms
+Okay?
+So there are a couple
+Algorithms
+We have here
+The most common one is
+We have two algorithms
+Which is very common
+One of them is hierarchical
+Or sometimes we call it agglomerative
+Okay?
+And the other one is called
+What is that?
+K-means
+K-means, okay?
+So we are focusing on
+K-means today
+What is that?
+Okay
+So if I want to show
+What I mean
+Suppose that we have
+So we have some points here
+Okay?
+This is x1
+This is x2
+Here is 1
+2, 3, 4
+5, 6
+7 and so on
+And here same
+1, 2, 4
+And we have couple of points here
+Okay?
+How I can prove them
+I need to know about the distance
+Between the points
+Right?
+So if I want to know that for example
+These are in the same group or not
+I need to know that
+What is the distance between the points
+Are they close to each other or not?
+In other words
+When we say they are close to each other
+We call it they are similar to each other
+Okay?
+If they are dissimilar
+It means that they are distant
+They are far from each other
+Okay?
+So that's why like for finding
+The distance
+Distance is something electric that we need to use here
+So for example
+I want to know the distance
+Between these two
+So it is 1
+And this is 1, this is 2
+Here is 4.5
+And here is
+5.5
+How can I find the
+Distance between A and B?
+I can use the
+Uplian distance, right?
+Uplian distance means that
+We have a triangle here
+So this one is going to be
+This one squared
+Plus this one squared
+Right?
+So if I call this one as B
+I'm not sure it's B
+So B
+Is going to be
+The distance between X
+X1
+X11
+Or X1A
+Or let's say XA1
+Minus
+XB1
+Squared
+Plus YB1
+YA1
+XA2
+Minus
+And then
+We take the square root of this
+Which means
+The distance between these two is going to be
+Here is
+2 minus 1
+2 minus 1 squared
+Plus
+Again
+The distance between their Ys is also
+1
+Okay?
+5.5
+Minus 4.5
+Squared
+Means
+Square root of 2
+It is 1, it is 1
+So it's going to be
+Because of the triangle
+In equality, right?
+It's going to be square root of 2
+So
+We call this one as
+Uplian distance
+Okay?
+Uplian distance
+We have more than
+2D
+It's 3D, it's going to be the same thing
+But we're going to add
+The third sentence
+Okay? The distance of
+Third dimension
+Fourth dimension
+That's one answer
+This ND
+Is going to have N sentence
+Make sense?
+It's clear, right?
+Any question?
+If you want to group
+You just check the Uplian distance
+And if you see that
+See that which points
+For which point
+The Uplian distance is a small number
+That you're going to group together
+How about for others?
+How about for others?
+The general idea
+The general idea that
+You want to consider
+What kind of issues you can consider
+Suppose that
+We have 100 dimension
+200 dimension
+What kind of potential
+Issue you can consider
+For this high dimensional
+Data cluster
+If you want to apply
+Clustering of high dimensional data
+Like 200D
+What kind of potential issue
+You can consider?
+You can imagine
+Overlapping?
+The points will overlap?
+Overlap
+Overlap of what?
+The points
+Okay
+What did you explain before?
+Like when you see
+The clustering diagram
+You'll see more overlapping points
+Okay
+Yes, somehow
+Okay
+What else?
+One dimension
+Okay
+Okay
+Dominated by one of those?
+Yeah
+Okay, because we have N dimension
+At the end
+The total of
+Suppose that we have 200
+200 dimension
+You want to find the distance
+Between these two points
+Which is like this one in 3D
+But suppose it's in 200
+Okay
+So the distance between these two points
+Is going to be
+X difference
+Y difference and Z difference
+Plus the other
+Dimensions
+Okay
+But if I have
+Both of them
+At the end
+Close to each other
+Because what we are doing
+We are summing up
+Some numbers together
+It's getting bigger
+Like something at the end
+It's going to be
+For example, 1000
+And the difference between these two is going to be
+1001
+Okay, because both of them are getting
+A big number
+You know what I mean?
+Both of them are getting a big number
+So you can't
+Differentiate
+The distances
+And then
+Any point you consider
+These two points
+For these two points
+Because you are going to sum up
+Too much
+Too many differences
+Right?
+And then both of these are going to be
+A big number
+Like it's going to be something like infinity
+Infinity number
+Right?
+So then you can say that
+This distance was
+Bigger than this distance
+Because both of them are getting a very big number
+Okay?
+So that's why we have such an issue
+If our
+Dimensionality is higher
+Applying clustering
+Algorithm
+Would be problematic
+Would be challenge
+Would have the challenge
+The reason is that
+You can't define
+A very good
+Distance matrix
+2D, for 2D, for even 10D
+It's okay
+For 200D, 1000D
+And sometimes our data has the
+1000 colors, right?
+So it's not something that we can
+We can skip
+We need to know
+But that's the
+That's the issue, okay?
+So, okay
+So
+Take one of these
+The new one
+What do you call this?
+Where is the color?
+Or maybe
+Ask the technician
+Why don't you ask the
+Technician
+Okay
+So, this is what I discussed
+Euclidean distance
+Right?
+But the distance
+Is not always Euclidean
+That depends on the product
+That depends on the data
+Sometimes we have cosine distance
+We have jocard distance
+We have edit distance
+From the algorithm course
+From this person
+Any other
+I mean
+So, we have
+Okay
+So, let's talk about the jocard distance
+So, our data points
+Is not always linear
+Okay?
+Sometimes our points
+Are coming from the categories
+Okay? For example
+Suppose that I have
+Point here
+Okay?
+And the values I have here
+Is
+Jocard
+Okay?
+Fighting and then
+He's out for rescue
+Okay?
+This is one point
+There is someone there or not?
+In the security
+That is good
+This one is good
+This one is good
+This one is good
+This one is good
+This one is good
+Great
+Both of them is good
+Thank you
+Okay, so what I'm telling is
+Suppose this is point A
+Okay?
+And this is point B
+Okay? For point B
+The person
+Interested to
+Fighting
+And
+Interested to
+To
+Okay?
+And
+Other thing is
+For example
+Here
+Okay? I want to know what is the
+Distance between these two points
+Okay?
+So, this is A
+And this is B
+Note that
+A and B is not the numeric value
+It's not something like
+Two and five
+And this one is
+Five and six
+It's not something like this to get them
+To do the power data set
+In this format
+Which is
+Each point is kind of like sets
+But they are not numeric
+There are some categories or whatever
+How we can find it is
+What's your suggestion?
+You want to find the similarity
+Okay
+So what kind of similarity?
+Intersection
+Right?
+If they have more intersection
+Like
+If their intersection is
+Like
+Intersection is higher
+It shows that they are close to each other
+You don't have any
+Intersection, it means that they are really far from each other
+Okay?
+This is the general idea
+But
+What we call it
+What I'm explaining is that
+If I know that
+What is the intersection of
+A and B
+A intersection B
+Is cardinality
+Or number of elements there
+And divide that
+By
+A union
+Okay?
+How many elements do I have
+In the intersection of A and B?
+I have only one
+Right?
+So how many distinct value I have
+In the union of these two?
+I remember I keep
+I keep
+Okay?
+So like this
+Which is
+The similarity
+Okay?
+So this is the similarity
+If I want to find
+The distance
+Okay? Distance is going to be
+1 minus
+Exactly opposite of each other
+Okay?
+It will be
+4.4 over
+1 minus
+Okay? So we call this one a
+Jokhar distance
+Okay?
+So if you have some extreme
+You have some categories, some numeric
+Go with Jokhar
+It shows that all of these two people
+Are close to each other
+Not too much
+Right? Because the distance is
+0.8
+The distance can be in this
+For you the distance can be between
+What?
+0 and 1
+Okay?
+Okay?
+So closer to 1
+Means that they are far from each other
+Okay? Any question?
+Yes?
+A and B
+A and B is one data point
+And our data point
+Are set here
+Yeah
+It's something like this
+Suppose that our data points
+Are the individual's
+Interest
+You have a data set
+In that data set you have Ali
+Ali is interested to this
+The third person is
+Interested to the other
+Okay? So each point is one
+Set up
+It's not just exactly the way
+We can use one-hunting code
+One-hunting code is one way
+But
+The issue here is that
+I suppose that
+One-hunting code is good
+If your
+Categories are coming from
+Limited
+For example you have
+One thousand category
+One point
+You need to define one thousand
+Extra points
+Right? That's why
+It's not good to
+One-hunting code
+You can't find
+When you are doing like that
+Yes, you can work it to number
+Maybe you can go
+You can understand
+The number of categories is
+A lot so it's not
+This one is easy
+Right? I'll show that how much they are
+They have over that
+Okay
+So this is
+And
+The other thing that's like
+You know about the cosine
+Okay, so we got
+This distance
+But it's not a linear distance necessarily
+It's not nice
+Another distance function that
+We can use
+Is called cosine distance
+Okay? So cosine
+Distance
+Okay? So suppose that you have a point
+Here
+Something like this
+You have one point here
+And you have one point here
+You want to know
+The distance between these two
+Okay?
+Both of the points overlap each other
+The angle
+Between these two
+Suppose that's right now
+This is A
+And this is B
+And this is the angle between them, right?
+Yes?
+If these two points
+Overlap each other
+What would be the value for theta?
+Zero, right?
+Zero
+But exactly
+Like this
+That means that they are completely different from each other
+For some maybe it's like this
+Right? So one point here
+One point here
+So
+The easy way here is that
+Finding the cosine distance
+Find the cosine for this
+So
+I can find it
+Cosine of theta
+And multiply that by
+Size of A
+It's called cosine
+Overlap
+We know that
+Cosine of
+Cosine of zero is?
+One
+Cosine of 90 degrees
+Zero
+So
+If I have one like this
+Other one is like this
+This is A
+This is B
+They are completely different from each other
+Their similarity is zero
+And this one has the same thing
+Because it has 90 degrees
+And cosine of 90 degrees is zero
+Right?
+So that's why these two points are completely different
+Right?
+But when these two points
+One is here
+The other one is here
+That means that they are going to be
+Very similar to each other
+This one is going to be
+A, one
+And these are
+Depending on how much they are
+Close to each other
+Make sense?
+It's simple
+If you want to know how much two points are close to each other
+Let's see that
+If they are in the same
+Axis
+Or
+They are in two different axes
+Or maybe like this
+What is important is this angle
+If this angle is bigger
+It means that they are far from each other
+If this angle is
+Like something zero or smaller
+It means that two points are close to each other
+Right?
+Which you three understand
+Okay
+We call that one as cosine of 90 degrees
+Any questions?
+It depends on the context
+We use
+Either of them
+Okay?
+When any distance is used
+Maybe we want to see that how much
+Are similar
+Remember we had this one
+We wanted to convert that one into two
+With how many
+Let's say addition
+Prevents
+We could convert A to B
+And that was called the
+Edit Distance
+Anyway
+So what is the takeaway here?
+What is the learning here?
+First of all, distance function
+Is our
+Our metric
+To group it
+Okay?
+If two points are close to each other
+It means that the distance function
+Is a smaller number
+Okay, they are similar
+That's first
+The second is that
+The distance function is not
+Necessarily
+It depends
+On type of our data set
+It could be
+Cosine and so on and so forth
+Okay, for example
+If we have set
+We can move based on the intersection
+Nuclear doesn't work
+The other thing we
+Learned that is that
+Our latest
+High dimensional
+Is going to have an issue here
+Because we can't find very good
+Distance metric
+For distance function
+Because again, for every
+Two points, these two points
+Or these two points
+The function
+The distance is going to be
+Almost similar
+Anyway, so you can't say that
+These are close to each other
+Or these are close to each other
+Grouping these two
+Or grouping these two
+Okay
+So, suppose this is the example
+Right?
+And we want to
+See how we can do
+I see that these are okay
+These are one group
+These points belong to
+One group
+This belongs to another group
+And this belongs to the third group
+Right?
+It's going to be something like this
+Master one
+Master two
+Master three
+There are some points that
+Doesn't belong to either of these groups
+And we call those as
+Abnormal groups
+Or outlier
+Those are abnormal
+Right? Those are not normal groups
+Those are something from
+Far from either of these groups
+Like isolated groups
+Okay?
+So it's possible
+Some of the points are isolated
+They don't belong to any group
+We call those as outlier
+Okay?
+What would be the application of our flyer
+For example?
+Finding out how many points
+Yeah, like crowd, right?
+So, for example, you have
+Set of data, you have some transactions
+And you see that all the transactions
+Are on some
+Range
+But there's one transaction
+Which is far from
+Like this group or this group or that group
+Right? Like say that
+For example, we have more great
+People's transactions
+And then try to get worse
+Like a
+Group transactions
+Right?
+And then
+Not too much
+Very
+Cool
+And there's one point
+That's very original
+It's called
+It's a kind of
+Outlier
+And that's intentional
+That one is for
+Based on the collection
+It's a very nice application
+For fraud
+It's used a lot
+It's used a lot in financial
+Kind of institutes
+Like banks or insurance
+It's important
+To
+Understand what the outlier is
+Okay?
+So you know that like for example
+Bank system
+There's a department for fraud
+We have a couple of data scientists
+Machine learning working there
+And they are working on this
+Social project
+Because it's very important for them
+To detect that
+Like is there any fraud here
+Especially in the insurance
+Like the person is claiming
+Right? Is it a right claim
+Or it's not
+Okay? Or for example
+If I want to make example from the insurance
+Like suppose that you are
+Getting more policy
+You know what is the policy
+Like if you want to drive a car
+You need to get the insurance right?
+It is called policy
+So you got the policy for your auto
+And you have
+Property as well
+If you get another property for that one
+Under the same company
+You can get the discount
+Sometimes what happens
+I get
+Auto policy
+And then I go
+And get the property
+Policy
+I have both of them
+After six months
+I go and cancel one of those
+Right?
+But I get the discount for those
+For one year they calculate
+You are going to pay this much
+Per month
+And they consider
+What?
+They consider that okay
+I had auto and property
+But they cancel one of those
+Right? For example I sold my house
+I don't have anything
+But I am getting the discount
+Right?
+So and they consider that
+One year later
+Suppose that
+I don't know what they are
+Thousands of people like this
+Or a lot of people like this
+Multiply by how much
+Discount
+We have given to you
+It's going to be very big
+Million dollars
+That's why
+I mean that
+Clustering
+Is very important
+You get the grouping
+And sometimes
+You have some clusters
+Some customers
+Okay?
+On Amazon
+And then you want to group them
+Based on their interest
+You can group them
+And then you can apply some
+Marketing
+Strategy for each group
+Right?
+I think that this group are from one segment
+The other group is from another segment
+Right?
+So
+Then you can do marketing
+Do advertising
+There is some advertisement
+Or campaign for this guy
+Some campaign for this guy
+Right?
+It could be different
+For example someone is in this group
+Maybe it doesn't make sense
+To send the same advertisement
+To this group
+Right?
+So that's why the clustering is very important
+Very important
+To grouping
+And also for finding their group
+Isolated from recall
+Any questions?
+Okay
+Okay
+So you mean that the features we are going to use for
+Clustering
+I think you asked this question
+So there are some couple of algorithms
+For this
+For feature solution
+Like PCA
+Yeah
+Same answer
+There are many different questions but
+Okay
+So clustering is not an easy problem
+Okay?
+Because sometimes you see that
+The points are very
+Like overlap to each other
+It's not easy to differentiate between the groups
+Right?
+So
+Like this
+You might
+Consider this one to this group
+Or consider that one as the
+Independent group
+Right? Okay
+So as I mentioned clustering in two dimensions
+Looks easy
+But
+If you go to high dimension
+Like
+You have
+10,000 dimensions
+Not easy
+You're going to have the issue
+Almost all the pair of points
+Are about the same
+That's what I talked about
+You call this issue as a
+Cursive dimensionality
+Okay? You're going to hear
+This concept a lot
+Cursive dimensionality
+Cursive dimensionality means
+That if the dimensionality is
+Getting bigger
+The distance function will not be
+That much accurate
+Okay? They're explaining
+Cursive dimensionality here
+With some numbers
+Okay?
+So there's some
+Cases here that okay
+For galaxies sometimes we want to know that
+Cluster is
+A similar object
+For example
+Galaxy blue, white stars
+Et cetera
+So it's one application
+Okay?
+So
+It's a different application
+You have different objects on the sky
+The guys who are similar to each other
+Are going to be different
+Okay, so this example
+Is for music CDs
+I don't think it's for
+Music CDs, right?
+This is a music CD
+I don't know
+Maybe later
+Yeah
+Maybe some way
+So, okay
+So, like the other
+The other
+In this case is for
+Documents
+You have two documents and then you want to know that
+How the two documents are
+Similar or not
+How you can find
+You have two documents, right?
+File one, file two
+Both of them are fixed
+How you can find the similarity
+Jakar distance
+Right? See that how much they have over
+How many of the worlds are
+Like shared
+In both of them
+But the intersection over the union
+That's it
+Jakar distance is the best
+Okay, so I just want to mention
+That at each point
+Each document can be represented by
+By a base system
+Like suppose that you have one whole world
+Each of those worlds are
+Available in that case
+It's going to be one, otherwise it's going to be zero
+If you talk something like that
+You can even apply
+The
+Wikileon distance
+But if you don't show like that one
+The Jakar distance you don't show
+This one is talking about the Jakar distance
+Cosine distance
+And Wikileon distance
+That we discussed already
+Maybe the same thing
+So I'm going to get back to this
+Slide
+So first I'm going to explain what is a hierarchical
+By the way
+In general
+You have two male classes
+One is called
+Hierarchical
+The other one is called
+Point assignment
+In mindset
+The idea behind this
+Is different, right?
+But both of them are useful classes
+Example of hierarchical
+Is the agglomerative
+Algorithm
+Example of point assignment is
+Aids
+So that's why
+First I have explained
+One hierarchical
+Or agglomerative
+And then point assignment
+Or
+Tents
+Point assignment is a big category
+Tent is one of them
+Again hierarchical is a big category
+Agglomerative is
+Only one of them
+So I can explain
+Here all the hierarchical methods
+But we can focus on
+Agglomerative
+And for here we can focus on the
+Tents
+But they are similar
+The ideas are going to be
+For example we have payments here
+We have payments plus plus
+We have other family of the
+Point assignment
+Okay let's go
+And get familiar with 12 rules
+I can get back to this slide
+I explained somehow
+What's again like
+For this one I'm going to get back
+Okay
+The first one that I'm going to
+Explain here is
+Hierarchical or agglomerative
+Okay
+So
+Let me see how I can
+Explain
+Supposing we have some data for
+Us like this
+How many data for us do I have
+And then I want to see
+How I can apply
+Hierarchical plus plus
+So
+So
+So
+Can someone
+Just on
+And then
+Okay
+Okay
+Okay
+Okay
+Okay
+Okay
+Okay
+Okay
+Some points like this
+And then
+You want to get the idea behind the
+Hierarchical
+Okay
+So what I have here
+I have six points right
+And these are the six points
+One of them is red
+The green and so on
+Okay
+At first
+We consider each of these points
+As one cluster
+It means that I have
+How many clusters at first
+Okay
+And then what I'm going to do here is that
+Step by step
+You want to reduce the number of clusters
+Okay at first is six
+Means that all the points are separate
+And I want to
+Reduce the number of clusters
+That means that if there are two
+Clusters I can check
+To see if I can measure together
+Or not
+Okay
+Kind of like
+Bottom up
+Okay
+To do so like I check that
+Which points are closest here
+Which two points are the closest
+Like among all possibilities
+You have here
+Right
+So like for example
+I see that this point and this point
+Are not the closest
+For example the closest
+This might be
+This
+Which is square root of two
+Or this should be this
+Because for both of them
+They have a similar distance
+For this one
+It's either
+That's why like
+At first what you can do
+You can measure these two points
+You can measure this two points
+Or you can measure this two points
+Right
+At the same time
+So
+Let's measure together
+What I did, I measured this together
+It means that these two points are measured together
+Right
+This one is called dendrogram
+Dendrogram shows that those
+And then
+Like when I measure two points
+I need to find
+A meter
+Or we call that one
+Representative
+Or sometimes we call that prototype
+All of them are there
+Same
+We need to find a representative for
+That cluster
+Okay
+If I have only one point
+In the cluster
+The representative is going to be
+That point
+If I have two points
+The easy way is
+Like for example
+You can see the average
+Something like this
+So the average of these points
+Two is going to be
+In that
+Two plus one divided by two
+Two plus one divided by two
+Now I have
+How many clusters? Five
+That was six, now it's five
+So
+Again what I'm doing here
+Is a repetitive algorithm
+Like check what is the next two points
+Which are closest to each other
+I have this one, I know that
+This is square root of two, but let's see that
+What is the distance between these two
+It's going to be bigger, bigger than this
+Right?
+Because it's going to be 1.5 square
+Plus 1.5 square
+But this one is square root of two
+Right?
+So I can measure these two now
+And find the average
+As the prototype
+Now I have
+Here you see that
+I have four clusters
+The radius number of clusters
+From six to four
+Still I continue
+Okay, so I have four points
+One, two, three, four
+The two points are closest
+Not this two
+Not this two
+Not this two, but this two
+Right? This one is the one that
+Is going to match
+In this system
+Okay?
+And then taking the average
+Of all the points
+So we get
+Now
+The average of all the points
+Is this one
+Okay
+So we have two points
+Maybe you can ask them
+How many should I follow
+That depends
+That depends
+Sometimes the problem is that
+You have to cluster into three groups
+Cluster into four groups
+Cluster into two groups
+Ask
+Input
+Okay?
+So let's continue
+Again, one is the closest
+Two points
+Going to this group
+That's why I measure them
+And the average is going to this group
+And now I have to cluster
+If I do one more
+Clustering is going to be useless, right?
+Because I'm putting all of them
+In the same group
+Right? So I can stop here
+The
+I mean
+The maximum thing I can
+I can do is
+To cluster
+Because more than that one means all the points in the same
+We didn't need
+Any
+Cost for that cluster
+We pushed all of them to one group
+That was easier
+So that's what I did
+You can stop here
+So what I did
+That's two groups
+If I wanted to stop here for this
+That was also possible
+Easy? Very easy, right?
+Check on the points
+If two points are closest to each other
+Measure them together
+Get their average at the same point
+Okay?
+Again, you have
+We have four points
+Now there are three points
+Take like a
+Pairwise check
+We are doing pairwise, right?
+Why do you call this one hierarchical?
+Because there's a hierarchy, right?
+Start from the bottom
+And then go to
+Up
+And you see that
+I'm showing the hierarchy
+Okay? And also like
+It's agglomerative, right?
+Agglomerative means that
+It's increasing
+Step by step it's increasing, right?
+That's why we
+So now that we
+Get the idea
+I get back to the algorithm
+And
+Explain a bit more
+About the detail
+So the idea
+Is easy, repetitively
+But we combine two nearest clusters
+Okay?
+There are some questions here
+How we can represent the cluster
+More than one point?
+How we did?
+How we did?
+It's the average, right?
+It's the average
+We have more than
+One point
+In the cluster
+The center is going to be
+Average, okay?
+How we can define the nearness
+Of clusters
+According to the distance between the centers
+Right? We're using
+According to the distance between
+The centers
+Yes? No
+What I did
+Here
+And I want you to check the
+Distance of the point
+Because we are checking the
+According to the distance
+Right?
+And when we stop combining
+The clusters
+When we have two clusters
+We can stop beforehand as well
+Like if someone asked us
+Okay, stop
+When you have three clusters
+We can
+But if nobody tells us
+We continue off to do
+Two clusters
+How we choose the first two points?
+How we choose the first two points?
+How we choose the first two points?
+The first two points?
+Two points which are the closest
+All the pair voices
+Yeah, like
+Like if you have
+N points
+Or it's going to be
+Combination of N
+Over 2, right?
+So
+If you have N points
+It's going to be N times N minus 1
+Divided by 2
+For example, 10
+It's going to be 45
+Half of it
+Okay, 45
+Then it's decreasing to
+That was 10
+It's going to be 9, 9 times 8
+Divided by 56
+Okay?
+It's kind of like
+It's kind of like
+Because each time we are looking for
+What is the
+Closest
+It's exactly the same
+Actually
+Every time we check
+The amount of the one point
+Yeah, yeah
+Five and then four
+Yes
+In each step
+In each step, the number of points is
+Like
+Every step again
+So
+I think we've explained everything
+Here, we repeatedly combine
+Two points
+The average of points, I call that
+One as
+We call that one as I mentioned centroid
+We can call that one as
+The presentative
+Or prototype
+Okay?
+So here
+That's representative
+Is the centroid
+Is the average of the points
+And here is the answer, how to determine the nearness
+You can use
+By the
+Your question here
+Is the answer
+This is very common measure
+Okay, my question here
+Is that, what if our points
+Are not numeric
+In other words, our space
+Is not too clear
+Non-nuclear space
+Non-nuclear space
+Like sets
+Okay, can we apply this algorithm
+You know what, what's the question
+The question is that, what if our points
+Is not like this numeric
+Values
+Consider each point is one set
+Can we apply the same
+Algorithm, same idea
+Same, let's say
+Idea
+You can
+Yes?
+Okay, why we can?
+Because what we need is just a
+Distance between two points
+Rather than Euclidean distance
+We can use it different
+If you have two points
+Two sets
+The only thing you need is that
+How much these two points are close to each other
+Let's find the intersection over here
+Okay, I have two points
+Two points, two sets
+Right?
+Another two sets
+In one of those
+I see that's like too much overlap
+So they are close to each other
+Right, let's manage them together
+So, I mean that algorithm
+Is a general algorithm
+You can use that for both
+Euclidean space or non-euclidean space
+The only difference is going to be
+The distance function
+If it's a Euclidean space
+Apply Euclidean distance
+If it's non-euclidean
+Like the
+Like the sets
+Apply
+Non-euclidean
+Function
+Make sense?
+What would be the challenge?
+If for example
+Rather than numeric values
+We have the
+We have the sets
+Where you can see the challenge?
+The centroid
+How you want to take the average?
+Right?
+Suppose that you have a cluster
+And inside of that cluster
+You have three sets
+You want to find the centroid
+Can you take the average?
+You're not numeric
+To take the average
+For two sets
+Like we have hockey
+Soccer, cinema
+And then we have hockey
+I don't know
+Hockey, hockey
+Right?
+If you want to take the average of this
+What would be the hockey plus soccer
+Divided by two? No
+Right?
+So that's the only challenge we need to see
+The solution
+Is using the cluster
+Okay?
+The cluster is a
+A point inside of the cluster
+Which is closest
+To all the points
+For example
+If I have A
+I have B
+And I have C
+I have A, B, C
+If I have A
+I have B
+And I have C
+Okay?
+So suppose these are
+Not centroid
+If I want
+Your opinion is going to be
+Centroid
+Okay?
+Okay?
+This is called centroid
+Fine
+Suppose I have these three points
+And I want to find one
+Which one I need to consider
+The one which is closest
+To
+To most of them
+Right?
+For example
+If I want to consider
+This one
+This one is like this
+At this point
+Like this
+Right?
+I mean, of course
+This one is not the closest to others
+Right?
+But this point
+Or this point
+Is a better option
+Right? Because this point
+Is
+Distances from this one
+Right? That's why you can take this point
+Because
+Among all the points that we have
+This point is
+Kind of like
+Center
+Right? It's not exactly center
+But the point that
+Close to this
+Right? If I have one point here
+For example
+As B
+Which one is the centroid here?
+Which one is the close?
+Glossroid?
+Again C, right? Because C is
+Close to this, close to this, close to this
+And this one
+Is not close to this
+Is not close to this
+Right?
+This point is called cluster
+The difference between clusteroid
+And centroid is that
+Centroid
+Is artificial point
+Why we call artificial point?
+Because we are taking the average of the score
+From something here
+We don't have
+Probably don't have that point in our
+Data points
+But the clusteroid is the point
+That among these four
+Is we select one of those
+Which is closest to
+Everyone, which is close to everyone
+Make sense?
+So that's why centroid
+Is artificial points
+Clusteroid is one of those
+Four points
+We select the one which is
+Close to everyone
+But actually
+On the first one, we only have
+Two points
+In this situation, which one is
+Close to everyone
+You have two points?
+Which one is the close?
+In that term, you take one of those
+But those are the
+It's still fine, right?
+Yeah
+If you have two points, just take one of those
+After two points, check
+Which one is there?
+Okay
+So I think this one
+Exactly shows what I mean
+You see?
+Supposedly we have this cluster
+There are three points
+In this cluster
+So we have these
+Three points
+The centroid is the average of this
+But the clusteroid
+Is this
+Centroid
+In artificial
+Points
+This one is one of those
+Actual points
+Make sense?
+So that's why I care
+Clusteroid
+Can be used when our space
+Is non-nuclear
+Okay, so centroid is the average
+Of all the points
+Clusteroid is the existing
+Of one of the actual points
+Which is closest to all other points
+In that cluster
+Possible meaning of closest
+Means that smallest maximum distance
+To other point
+Smallest average distance to other points
+Smallest solid square distance
+To other point
+So if you get
+For each point, if you get
+What is the summation of
+For example
+Consider this point
+This distance is square
+This distance is square
+And then for this one
+It's going to be
+This distance is square
+This is plus this distance
+And for this one
+It's going to be
+Square root of this, square root of this
+So plus, square root of this
+So this is the indicator
+So I should just say that
+For each point
+Find the distance between
+That center
+And all other points
+Which you see in the cluster
+And
+Right
+One try for this point
+The other try for this point
+The other try for this point
+To get one in this band
+And which one is the
+Smallest going to be our
+Plus
+Intuitively check which point
+Is closest to
+All the points
+And this point is not
+Okay
+So, intuitively
+Here
+Is that if you
+You want to find the representative
+Of that cluster
+If it's a numeric
+Take average
+If it's not a numeric value
+Go with cluster
+Okay
+A cluster also can be useful here
+Any of the cluster
+For numeric space
+For non-Euclidean space
+You can use that
+Right
+I mean that's supposed to be for
+The Euclidean space
+Rather than finding the centroid
+And just take this one
+And put them in
+But centroid
+Cannot be used for
+Non-Euclidean
+The cluster can be used for
+Euclidean, non-Euclidean
+Space
+But centroid
+Can only be used for
+Euclidean space
+Okay, any question?
+Let me see that what else
+Do we have? Okay
+So, we have some
+Concept here, we call that
+Intracluster distance
+Okay, intracluster distance
+Means exactly this
+This is called
+Intracluster distance
+Distance between
+Each point and the
+Center, within the same cluster
+Okay
+So
+Like it's easy, suppose I do have
+Two clusters
+And then we have two concepts
+One is intracluster
+The other one is intercluster
+So intracluster means that
+How much the points
+Inside of one cluster are
+Close to each other
+Intracluster means that
+How much the two clusters
+Are close to each other
+Which one is good for us
+Which one we are looking for
+Intracluster
+Or intercluster
+Or both
+Yeah, what we require is
+That we want to see that
+The cluster should be compact
+When the clusters are compact
+What does it mean?
+Intracluster
+Are a small valley
+On the other hand
+We want to see that
+Two groups should be completely
+Far from each other
+It should be completely far from each other
+In other words
+At the same time
+Intercluster should be
+Higher
+In a sense
+The points inside of the cluster
+Should be compact
+But this cluster and this cluster
+Should be far from each other
+It shouldn't be close
+Because if they are close to each other
+They should be near
+That's why we have two concepts
+Intracluster
+And intercluster
+Intercluster should be
+Higher
+Intracluster should be
+Lowest
+Because the best
+Clustering is that
+Suppose in this class we have some people
+Which are similar to each other
+In terms of dating tricks
+So if we have some groups here
+It should be completely
+Different from that group
+Or this group
+To be
+Separated
+Otherwise we can merge them together
+That's important
+Within the cluster and
+Outside of the cluster
+Or intracluster and intercluster
+Make sense?
+Is it clear or not?
+Okay, good
+Take a break
+Go
+Take a break
+We can get back at
+20, 25
+Yeah, 25
+I don't know if I can talk about it later
+I don't know
+I don't know
+I don't know
+I don't know
+What's the first one?
+I've been studying other things
+I've been studying
+Embodied AI
+Which is
+I want to be a mechanical
+In training
+Yeah, training AI to grab that bottle
+To grab
+I don't know what you're talking about
+You can use Python
+You can write a algorithm
+Yeah, but
+It's not the bottom, it's the training
+You have to train it to grab that thing
+But you have to do the algorithm training first
+To really do this
+Yeah, maybe 99 hours of training
+In a virtual environment
+Then it will be 100% training
+It's like a robot
+Because I think
+Why is it so hard to get a job now?
+You can get clothes like that
+Make a stir-fry and get a cup of coffee
+It's just a trend
+Pure software
+I will definitely get a job
+I think it's a good idea to do it yourself
+Yeah, you can do it yourself
+Do it yourself and then go buy that chopper
+To train
+I've been learning a lot
+It's more expensive here
+I still want to buy here
+For example, 200 knives in China
+There are more than 390 machines here
+It's interesting
+Because I think pure software
+Will be replaced
+Yeah
+After three or four years
+Pure software will be replaced
+So your programmers have to turn into hardware
+That is to say
+It's harder to bring AI into real life
+Currently, AI has no way
+To interact with real life
+So maybe
+Interact with real life
+I think it's interesting
+I think it should lead to this
+Yeah, it's simple
+I haven't seen it in a while
+I don't know what it looks like
+I think it should be
+You need to have enough training
+You need to have enough training
+Where do you get this resource
+Yeah
+That's a backup
+That's a backup
+Because I'm not a software engineer
+I don't know what that is
+I'm a customer
+I don't know what that is
+I don't know what that is
+But if you want it, you need to have enough training
+You need to have a training
+You can't just look at it and say
+It's not that good
+I don't know what it is
+I don't know what it is
+I don't know what that is
+Well this market
+Some people are willing to come home
+In the future, I will learn English
+I will learn English
+Learning English is so important
+Learning English
+Learning English
+Yeah, I will learn English
+No matter what you do
+When your system is mature
+And your system
+You don't have to worry about people
+you only need to sell the products.
+How can you do that?
+Even if you can't do service,
+you can do it.
+But no matter what,
+for example, like me, Yasi,
+not only Yasi is much better,
+other people are doing the same thing,
+but he can sell it.
+Then you wonder why.
+Other people are doing the same thing,
+why can't they sell it?
+When you do service,
+it's hard for you to pull out and put on clothes,
+because you don't have any technical skills.
+You don't have anything that you can do,
+that others can't do.
+The only difference is that
+everything is different.
+It's very difficult.
+It's very difficult.
+For example,
+when I'm in the middle of something,
+I don't think I can do it.
+So I have to do two things.
+One is standard,
+and the other is special.
+You have to let me know.
+What about other people in the middle?
+I think it's better for me to put on clothes myself.
+He can change the clothes.
+Later,
+when he comes back,
+I'll take care of him.
+I think you can find that...
+Let's talk with Gao Yuzhe.
+Gao Yuzhe hasn't seen it yet.
+He's been asking me recently
+what ideas I can use to make my life better.
+He wants to do this.
+These two can find a heart, right?
+The center point,
+and then the center point.
+He drew a circle with this center point, right?
+It means he's a cross-tip.
+And this point is for these three, right?
+You can say that.
+Actually, you don't have to worry about it.
+Because they've already found a place.
+When you find it,
+you must use these two to find it.
+But I think this thing
+is not the center of these two points.
+Really?
+Because if you really count these two centers,
+then these two centers are 0.75 and 0.75.
+But it's a circle.
+So I think this circle
+is the heart of these three points.
+It's a triangle.
+Triangles can't make three lines.
+But if you have a high grade,
+I can't count these points.
+Then I can only take 50 points
+to calculate the center point.
+It's okay.
+Because it's actually very simple to calculate.
+Isn't it X, Y, Z?
+X, Y, Z.
+But it has several data samples, right?
+Several groups.
+What does it ask you to find?
+Find the center point.
+These two centers are no problem.
+I think it's like what you said.
+These three.
+You choose.
+Yes.
+Because this...
+I think it's like what you said.
+I forgot.
+Thank you.
+Because it should be like what you said.
+But at the very least...
+Several samples like this.
+And the most dense place is the median.
+Yes.
+It looks very similar.
+I'm not very interested.
+I haven't heard of it.
+Look at this cluster.
+This is the cluster.
+Different styles.
+It's like this.
+Last time I lost.
+Yes.
+Thank you.

@@ -1,0 +1,10 @@
+Hello World
+Hello Hadoop
+Hadoop MapReduce is a programming model
+MapReduce is used for processing large data sets
+Big Data Analytics with Hadoop
+Hello Big Data
+World of Big Data Analytics
+Hadoop is an open source framework
+MapReduce WordCount example
+This is a sample text file for WordCount
